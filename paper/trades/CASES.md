@@ -2,6 +2,13 @@
 
 _Newest first. Symptoms are percentiles in the universe (0 = lowest, 100 = highest), read at the close before each decision._
 
+## SGMART: 2026-11-03 -> 2026-11-30 (27 days), +6.3% (market +5.1%, excess +1.2%), Rs +277
+
+- **History (why bought):** momentum 94, delivery 61, delivery trend 87, lower wick 30, volatility 75, size 4.
+- **Course:** worst point -6.4%, best point +23.8%; **a stock-specific crash day** while the market was calm.
+- **What changed by the exit:** delivery trend 87 -> 3; lower wick 30 -> 4; volatility 75 -> 100.
+- **Diagnosis:** stock-specific crash.
+
 ## REDINGTON: 2026-11-06 -> 2026-11-27 (21 days), -6.9% (market +1.5%, excess -8.4%), Rs -338
 
 - **History (why bought):** momentum 82, delivery 31, delivery trend 98, lower wick 5, volatility 88, size 68.

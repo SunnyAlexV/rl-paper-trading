@@ -1,0 +1,25 @@
+{
+ "decided_after_close_of": "2026-11-30",
+ "created_utc": "2026-11-30T15:17:15.010645+00:00",
+ "orders": {
+  "BLACKBUCK": 0.05685313466489739,
+  "MANKIND": 0.0
+ },
+ "fills_today": [
+  {
+   "symbol": "SGMART",
+   "side": "sell",
+   "qty": 5,
+   "price": 943.47,
+   "costs": 20.52
+  },
+  {
+   "symbol": "ADANIPORTS",
+   "side": "buy",
+   "qty": 3,
+   "price": 1894.82,
+   "costs": 7.07
+  }
+ ],
+ "nav": 101389.46914277672
+}

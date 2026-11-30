@@ -2,6 +2,55 @@
 
 _Newest first. Symptoms are percentiles in the universe (0 = lowest, 100 = highest), read at the close before each decision._
 
+## FILATEX: 2026-11-27 -> 2026-11-30 (3 days), +2.6% (market +1.0%, excess +1.6%), Rs +127
+
+- **History (why bought):** momentum 92, delivery 35, delivery trend 77, lower wick 11, volatility 77, size 5.
+- **Course:** worst point +0.0%, best point +0.2%.
+- **What changed by the exit:** return 20d 79 -> 90; momentum 92 -> 93; delivery 35 -> 34.
+- **Diagnosis:** stock-specific drift.
+
+## SANSERA: 2026-11-27 -> 2026-11-30 (3 days), +1.5% (market +1.0%, excess +0.5%), Rs +71
+
+- **History (why bought):** momentum 100, delivery 57, delivery trend 89, lower wick 54, volatility 75, size 57.
+- **Course:** worst point +0.0%, best point +2.7%.
+- **What changed by the exit:** return 20d 62 -> 68; delivery 57 -> 58; delivery trend 89 -> 90.
+- **Diagnosis:** market-driven.
+
+## VINCOFE: 2026-11-23 -> 2026-11-30 (7 days), +1.7% (market +1.7%, excess +0.0%), Rs +3
+
+- **History (why bought):** momentum 44, delivery 41, delivery trend 100, lower wick 12, volatility 87, size 23.
+- **Course:** worst point +0.0%, best point +2.2%.
+- **What changed by the exit:** lower wick 12 -> 22; return 20d 20 -> 26; delivery 41 -> 43.
+- **Diagnosis:** market-driven.
+
+## VINCOFE: 2026-11-19 -> 2026-11-30 (11 days), +1.0% (market +0.5%, excess +0.5%), Rs +2
+
+- **History (why bought):** momentum 52, delivery 39, delivery trend 100, lower wick 12, volatility 89, size 23.
+- **Course:** worst point -2.8%, best point +0.0%.
+- **What changed by the exit:** return 20d 8 -> 26; lower wick 12 -> 22; momentum 52 -> 43.
+- **Diagnosis:** stock-specific drift.
+
+## CARBORUNIV: 2026-11-18 -> 2026-11-30 (12 days), -2.4% (market +1.5%, excess -3.9%), Rs -24
+
+- **History (why bought):** momentum 65, delivery 50, delivery trend 86, lower wick 72, volatility 80, size 7.
+- **Course:** worst point -2.1%, best point +3.6%.
+- **What changed by the exit:** volatility 80 -> 54; momentum 65 -> 74; delivery trend 86 -> 94.
+- **Diagnosis:** stock-specific drift.
+
+## SGLTL: 2026-11-17 -> 2026-11-30 (13 days), -0.9% (market +0.6%, excess -1.5%), Rs -3
+
+- **History (why bought):** momentum 95, delivery 91, delivery trend 95, lower wick 96, volatility 91, size 15.
+- **Course:** worst point -6.2%, best point +3.4%.
+- **What changed by the exit:** return 20d 36 -> 12; delivery trend 95 -> 88; size 15 -> 18.
+- **Diagnosis:** stock-specific drift.
+
+## VINCOFE: 2026-11-17 -> 2026-11-30 (13 days), -1.9% (market +0.6%, excess -2.5%), Rs -92
+
+- **History (why bought):** momentum 52, delivery 36, delivery trend 100, lower wick 4, volatility 90, size 23.
+- **Course:** worst point -4.0%, best point +0.0%.
+- **What changed by the exit:** lower wick 4 -> 22; return 20d 9 -> 26; momentum 52 -> 43.
+- **Diagnosis:** stock-specific drift.
+
 ## ADANIPORTS: 2026-11-26 -> 2026-11-27 (1 days), -1.5% (market +0.4%, excess -1.9%), Rs -58
 
 - **History (why bought):** momentum 65, delivery 92, delivery trend 60, lower wick 97, volatility 20, size 93.
@@ -162,52 +211,3 @@ _Newest first. Symptoms are percentiles in the universe (0 = lowest, 100 = highe
 - **Course:** worst point -18.4%, best point +8.0%; **a stock-specific crash day** while the market was calm.
 - **What changed by the exit:** delivery trend 77 -> 42; volatility 75 -> 85; lower wick 26 -> 23.
 - **Diagnosis:** stock-specific crash.
-
-## ABDL: 2026-11-20 -> 2026-11-23 (3 days), -1.7% (market -0.9%, excess -0.8%), Rs -84
-
-- **History (why bought):** momentum 66, delivery 41, delivery trend 69, lower wick 36, volatility 16, size 10.
-- **Course:** worst point +0.0%, best point +1.1%.
-- **What changed by the exit:** return 20d 86 -> 75; momentum 66 -> 59; volatility 16 -> 21.
-- **Diagnosis:** market-driven.
-
-## HONASA: 2026-11-20 -> 2026-11-23 (3 days), -0.1% (market -0.9%, excess +0.8%), Rs -5
-
-- **History (why bought):** momentum 86, delivery 46, delivery trend 63, lower wick 91, volatility 23, size 30.
-- **Course:** worst point +0.0%, best point +2.7%.
-- **What changed by the exit:** delivery trend 63 -> 56; return 20d 93 -> 88; lower wick 91 -> 94.
-- **Diagnosis:** market-driven.
-
-## SHYAMMETL: 2026-11-20 -> 2026-11-23 (3 days), +1.5% (market -0.9%, excess +2.4%), Rs +58
-
-- **History (why bought):** momentum 81, delivery 77, delivery trend 86, lower wick 37, volatility 28, size 38.
-- **Course:** worst point -2.9%, best point +0.0%.
-- **What changed by the exit:** lower wick 37 -> 30; delivery trend 86 -> 81; momentum 81 -> 79.
-- **Diagnosis:** stock-specific drift.
-
-## FSL: 2026-11-17 -> 2026-11-23 (6 days), -7.4% (market -1.1%, excess -6.3%), Rs -21
-
-- **History (why bought):** momentum 21, delivery 9, delivery trend 83, lower wick 33, volatility 21, size 15.
-- **Course:** worst point -4.6%, best point +0.0%.
-- **What changed by the exit:** return 20d 51 -> 21; volatility 21 -> 34; delivery trend 83 -> 93.
-- **Diagnosis:** stock-specific drift.
-
-## SAGILITY: 2026-11-17 -> 2026-11-23 (6 days), -12.2% (market -1.1%, excess -11.1%), Rs -11
-
-- **History (why bought):** momentum 31, delivery 46, delivery trend 97, lower wick 80, volatility 39, size 50.
-- **Course:** worst point +0.0%, best point +5.0%.
-- **What changed by the exit:** lower wick 80 -> 70; return 20d 23 -> 28; volatility 39 -> 43.
-- **Diagnosis:** stock-specific drift.
-
-## INDIANB: 2026-11-19 -> 2026-11-20 (1 days), +0.4% (market -0.2%, excess +0.6%), Rs +19
-
-- **History (why bought):** momentum 41, delivery 56, delivery trend 82, lower wick 64, volatility 10, size 62.
-- **Course:** worst point +0.0%, best point +0.3%.
-- **What changed by the exit:** return 20d 76 -> 68; lower wick 64 -> 58; momentum 41 -> 45.
-- **Diagnosis:** stock-specific drift.
-
-## SANSERA: 2026-11-19 -> 2026-11-20 (1 days), +3.0% (market -0.2%, excess +3.2%), Rs +136
-
-- **History (why bought):** momentum 98, delivery 55, delivery trend 86, lower wick 47, volatility 71, size 56.
-- **Course:** worst point +0.0%, best point +1.6%.
-- **What changed by the exit:** return 20d 73 -> 92; lower wick 47 -> 40; delivery trend 86 -> 83.
-- **Diagnosis:** stock-specific drift.

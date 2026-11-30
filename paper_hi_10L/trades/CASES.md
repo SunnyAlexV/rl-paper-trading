@@ -2,6 +2,13 @@
 
 _Newest first. Symptoms are percentiles in the universe (0 = lowest, 100 = highest), read at the close before each decision._
 
+## SHYAMMETL: 2026-11-20 -> 2026-11-30 (10 days), +2.2% (market +0.7%, excess +1.5%), Rs +952
+
+- **History (why bought):** momentum 81, delivery 77, delivery trend 86, lower wick 37, volatility 28, size 38.
+- **Course:** worst point -2.9%, best point +0.4%.
+- **What changed by the exit:** lower wick 37 -> 66; delivery trend 86 -> 64; return 20d 60 -> 82.
+- **Diagnosis:** stock-specific drift.
+
 ## SGMART: 2026-11-17 -> 2026-11-27 (10 days), -11.0% (market -0.4%, excess -10.6%), Rs -4,312
 
 - **History (why bought):** momentum 95, delivery 66, delivery trend 77, lower wick 26, volatility 75, size 2.

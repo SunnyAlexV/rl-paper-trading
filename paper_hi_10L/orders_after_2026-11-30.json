@@ -1,0 +1,34 @@
+{
+ "decided_after_close_of": "2026-11-30",
+ "created_utc": "2026-11-30T15:17:20.805981+00:00",
+ "orders": {
+  "BLACKBUCK": 0.04128457771839006,
+  "HONASA": 0.04128457771839006,
+  "JUBLFOOD": 0.0,
+  "MANKIND": 0.0
+ },
+ "fills_today": [
+  {
+   "symbol": "SHYAMMETL",
+   "side": "sell",
+   "qty": 33,
+   "price": 1318.06,
+   "costs": 59.97
+  },
+  {
+   "symbol": "ADANIPORTS",
+   "side": "buy",
+   "qty": 20,
+   "price": 1894.88,
+   "costs": 45.1
+  },
+  {
+   "symbol": "PAISALO",
+   "side": "buy",
+   "qty": 539,
+   "price": 73.37,
+   "costs": 47.41
+  }
+ ],
+ "nav": 996277.1531135452
+}
