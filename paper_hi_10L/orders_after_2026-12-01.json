@@ -1,0 +1,45 @@
+{
+ "decided_after_close_of": "2026-12-01",
+ "created_utc": "2026-12-01T15:16:42.889000+00:00",
+ "orders": {
+  "63MOONS": 0.04057714998535175,
+  "COROMANDEL": 0.0,
+  "IIFLSEC": 0.04057714998535175,
+  "IPCALAB": 0.04057714998535175,
+  "KPRMILL": 0.04057714998535175,
+  "KRN": 0.0,
+  "MPHASIS": 0.0,
+  "VINCOFE": 0.0
+ },
+ "fills_today": [
+  {
+   "symbol": "JUBLFOOD",
+   "side": "sell",
+   "qty": 93,
+   "price": 427.72,
+   "costs": 56.83
+  },
+  {
+   "symbol": "MANKIND",
+   "side": "sell",
+   "qty": 15,
+   "price": 2745.29,
+   "costs": 57.88
+  },
+  {
+   "symbol": "BLACKBUCK",
+   "side": "buy",
+   "qty": 80,
+   "price": 513.42,
+   "costs": 48.7
+  },
+  {
+   "symbol": "HONASA",
+   "side": "buy",
+   "qty": 77,
+   "price": 534.25,
+   "costs": 48.71
+  }
+ ],
+ "nav": 992614.475858102
+}

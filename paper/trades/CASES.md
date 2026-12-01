@@ -2,6 +2,13 @@
 
 _Newest first. Symptoms are percentiles in the universe (0 = lowest, 100 = highest), read at the close before each decision._
 
+## MANKIND: 2026-11-03 -> 2026-12-01 (28 days), +9.2% (market +5.5%, excess +3.7%), Rs +462
+
+- **History (why bought):** momentum 47, delivery 84, delivery trend 63, lower wick 15, volatility 69, size 56.
+- **Course:** worst point +0.0%, best point +11.1%.
+- **What changed by the exit:** volatility 69 -> 10; lower wick 15 -> 51; delivery trend 63 -> 31.
+- **Diagnosis:** market-driven.
+
 ## SGMART: 2026-11-03 -> 2026-11-30 (27 days), +6.3% (market +5.1%, excess +1.2%), Rs +277
 
 - **History (why bought):** momentum 94, delivery 61, delivery trend 87, lower wick 30, volatility 75, size 4.

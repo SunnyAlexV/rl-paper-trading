@@ -2,6 +2,20 @@
 
 _Newest first. Symptoms are percentiles in the universe (0 = lowest, 100 = highest), read at the close before each decision._
 
+## JUBLFOOD: 2026-11-17 -> 2026-12-01 (14 days), -0.7% (market +0.9%, excess -1.6%), Rs -296
+
+- **History (why bought):** momentum 10, delivery 37, delivery trend 91, lower wick 60, volatility 48, size 51.
+- **Course:** worst point -1.5%, best point +0.5%.
+- **What changed by the exit:** lower wick 60 -> 29; return 20d 50 -> 35; delivery trend 91 -> 77.
+- **Diagnosis:** stock-specific drift.
+
+## MANKIND: 2026-11-17 -> 2026-12-01 (14 days), +4.2% (market +0.9%, excess +3.3%), Rs +1,637
+
+- **History (why bought):** momentum 46, delivery 81, delivery trend 32, lower wick 8, volatility 60, size 57.
+- **Course:** worst point +0.0%, best point +5.3%.
+- **What changed by the exit:** volatility 60 -> 10; lower wick 8 -> 51; return 20d 86 -> 66.
+- **Diagnosis:** stock-specific drift.
+
 ## SHYAMMETL: 2026-11-20 -> 2026-11-30 (10 days), +2.2% (market +0.7%, excess +1.5%), Rs +952
 
 - **History (why bought):** momentum 81, delivery 77, delivery trend 86, lower wick 37, volatility 28, size 38.

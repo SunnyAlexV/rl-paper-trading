@@ -1,0 +1,182 @@
+{
+ "decided_after_close_of": "2026-12-01",
+ "created_utc": "2026-12-01T15:16:40.151258+00:00",
+ "orders": {
+  "63MOONS": 0.05,
+  "ADANIGREEN": 0.0,
+  "ADANIPORTS": 0.05,
+  "AJANTPHARM": 0.05,
+  "BAJAJ-AUTO": 0.05,
+  "BLACKBUCK": 0.05,
+  "CARBORUNIV": 0.0,
+  "CIPLA": 0.0,
+  "COROMANDEL": 0.0,
+  "FSL": 0.05,
+  "GLAND": 0.05,
+  "GOODLUCK": 0.05,
+  "HCLTECH": 0.0,
+  "HONASA": 0.05,
+  "IIFLSEC": 0.05,
+  "INDIANB": 0.05,
+  "IPCALAB": 0.05,
+  "KPRMILL": 0.05,
+  "LALPATHLAB": 0.05,
+  "LGEINDIA": 0.05,
+  "PAISALO": 0.05,
+  "PVRINOX": 0.05,
+  "SAGILITY": 0.0,
+  "SGLTL": 0.05,
+  "TATACOMM": 0.05,
+  "THELEELA": 0.05
+ },
+ "fills_today": [
+  {
+   "symbol": "AJANTPHARM",
+   "side": "sell",
+   "qty": 14,
+   "price": 3395.6,
+   "costs": 65.12
+  },
+  {
+   "symbol": "CARBORUNIV",
+   "side": "sell",
+   "qty": 1,
+   "price": 1036.23,
+   "costs": 16.38
+  },
+  {
+   "symbol": "HONASA",
+   "side": "sell",
+   "qty": 2,
+   "price": 533.62,
+   "costs": 16.38
+  },
+  {
+   "symbol": "INDIANB",
+   "side": "sell",
+   "qty": 53,
+   "price": 953.56,
+   "costs": 68.23
+  },
+  {
+   "symbol": "JUBLFOOD",
+   "side": "sell",
+   "qty": 116,
+   "price": 427.71,
+   "costs": 67.2
+  },
+  {
+   "symbol": "LALPATHLAB",
+   "side": "sell",
+   "qty": 24,
+   "price": 2004.8,
+   "costs": 65.14
+  },
+  {
+   "symbol": "NAZARA",
+   "side": "sell",
+   "qty": 131,
+   "price": 389.21,
+   "costs": 68.25
+  },
+  {
+   "symbol": "ONESOURCE",
+   "side": "sell",
+   "qty": 32,
+   "price": 1552.18,
+   "costs": 67.2
+  },
+  {
+   "symbol": "PAISALO",
+   "side": "sell",
+   "qty": 3,
+   "price": 74.44,
+   "costs": 15.35
+  },
+  {
+   "symbol": "SGLTL",
+   "side": "sell",
+   "qty": 7,
+   "price": 389.77,
+   "costs": 18.44
+  },
+  {
+   "symbol": "TATACOMM",
+   "side": "sell",
+   "qty": 1,
+   "price": 1749.06,
+   "costs": 17.41
+  },
+  {
+   "symbol": "THELEELA",
+   "side": "sell",
+   "qty": 3,
+   "price": 720.6,
+   "costs": 17.42
+  },
+  {
+   "symbol": "63MOONS",
+   "side": "buy",
+   "qty": 58,
+   "price": 854.73,
+   "costs": 59.29
+  },
+  {
+   "symbol": "ADANIGREEN",
+   "side": "buy",
+   "qty": 39,
+   "price": 1269.42,
+   "costs": 59.28
+  },
+  {
+   "symbol": "BLACKBUCK",
+   "side": "buy",
+   "qty": 98,
+   "price": 513.44,
+   "costs": 59.43
+  },
+  {
+   "symbol": "CIPLA",
+   "side": "buy",
+   "qty": 34,
+   "price": 1456.5,
+   "costs": 59.28
+  },
+  {
+   "symbol": "FSL",
+   "side": "buy",
+   "qty": 5,
+   "price": 280.15,
+   "costs": 1.26
+  },
+  {
+   "symbol": "HCLTECH",
+   "side": "buy",
+   "qty": 35,
+   "price": 1435.05,
+   "costs": 59.41
+  },
+  {
+   "symbol": "IPCALAB",
+   "side": "buy",
+   "qty": 28,
+   "price": 1763.26,
+   "costs": 58.25
+  },
+  {
+   "symbol": "PVRINOX",
+   "side": "buy",
+   "qty": 1,
+   "price": 1645.96,
+   "costs": 2.31
+  },
+  {
+   "symbol": "SAGILITY",
+   "side": "buy",
+   "qty": 40,
+   "price": 45.42,
+   "costs": 2.34
+  }
+ ],
+ "nav": 997368.8433454038
+}

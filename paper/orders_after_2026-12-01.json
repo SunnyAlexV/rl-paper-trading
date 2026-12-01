@@ -1,0 +1,27 @@
+{
+ "decided_after_close_of": "2026-12-01",
+ "created_utc": "2026-12-01T15:16:37.727050+00:00",
+ "orders": {
+  "HONASA": 0.032877439631324,
+  "KPRMILL": 0.032877439631324,
+  "MPHASIS": 0.0,
+  "VINCOFE": 0.0
+ },
+ "fills_today": [
+  {
+   "symbol": "MANKIND",
+   "side": "sell",
+   "qty": 2,
+   "price": 2745.49,
+   "costs": 20.55
+  },
+  {
+   "symbol": "BLACKBUCK",
+   "side": "buy",
+   "qty": 11,
+   "price": 513.32,
+   "costs": 7.06
+  }
+ ],
+ "nav": 101658.87719599929
+}

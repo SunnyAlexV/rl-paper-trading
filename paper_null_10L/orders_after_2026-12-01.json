@@ -1,0 +1,15 @@
+{
+ "decided_after_close_of": "2026-12-01",
+ "created_utc": "2026-12-01T15:16:45.419283+00:00",
+ "orders": {},
+ "fills_today": [
+  {
+   "symbol": "TECHM",
+   "side": "buy",
+   "qty": 55,
+   "price": 950.84,
+   "costs": 61.8
+  }
+ ],
+ "nav": 1010371.3721574546
+}
