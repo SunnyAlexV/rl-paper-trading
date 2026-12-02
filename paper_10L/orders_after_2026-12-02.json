@@ -1,0 +1,39 @@
+{
+ "decided_after_close_of": "2026-12-02",
+ "created_utc": "2026-12-02T15:17:13.046923+00:00",
+ "orders": {
+  "BLACKBUCK": 0.05251998896718668,
+  "KRN": 0.0
+ },
+ "fills_today": [
+  {
+   "symbol": "MPHASIS",
+   "side": "sell",
+   "qty": 20,
+   "price": 2455.82,
+   "costs": 66.18
+  },
+  {
+   "symbol": "VINCOFE",
+   "side": "sell",
+   "qty": 322,
+   "price": 150.92,
+   "costs": 66.16
+  },
+  {
+   "symbol": "HONASA",
+   "side": "buy",
+   "qty": 96,
+   "price": 526.35,
+   "costs": 60.47
+  },
+  {
+   "symbol": "KPRMILL",
+   "side": "buy",
+   "qty": 42,
+   "price": 1205.96,
+   "costs": 60.49
+  }
+ ],
+ "nav": 999107.8112224323
+}

@@ -1,0 +1,153 @@
+{
+ "decided_after_close_of": "2026-12-02",
+ "created_utc": "2026-12-02T15:17:14.507792+00:00",
+ "orders": {
+  "63MOONS": 0.05,
+  "ADANIPORTS": 0.05,
+  "AJANTPHARM": 0.0,
+  "BAJAJ-AUTO": 0.05,
+  "BLACKBUCK": 0.05,
+  "CARBORUNIV": 0.05,
+  "CIPLA": 0.05,
+  "COROMANDEL": 0.05,
+  "FSL": 0.05,
+  "GLAND": 0.0,
+  "GOODLUCK": 0.05,
+  "HONASA": 0.05,
+  "IIFLSEC": 0.05,
+  "INDIANB": 0.05,
+  "IPCALAB": 0.0,
+  "KPRMILL": 0.05,
+  "LALPATHLAB": 0.05,
+  "LGEINDIA": 0.05,
+  "NAZARA": 0.05,
+  "PAISALO": 0.0,
+  "PVRINOX": 0.05,
+  "SAGILITY": 0.05,
+  "SGLTL": 0.0,
+  "TATACOMM": 0.05,
+  "THELEELA": 0.05
+ },
+ "fills_today": [
+  {
+   "symbol": "63MOONS",
+   "side": "sell",
+   "qty": 1,
+   "price": 864.53,
+   "costs": 16.37
+  },
+  {
+   "symbol": "ADANIGREEN",
+   "side": "sell",
+   "qty": 39,
+   "price": 1220.59,
+   "costs": 65.12
+  },
+  {
+   "symbol": "BLACKBUCK",
+   "side": "sell",
+   "qty": 2,
+   "price": 516.22,
+   "costs": 16.38
+  },
+  {
+   "symbol": "CARBORUNIV",
+   "side": "sell",
+   "qty": 48,
+   "price": 1057.13,
+   "costs": 68.24
+  },
+  {
+   "symbol": "CIPLA",
+   "side": "sell",
+   "qty": 34,
+   "price": 1450.5,
+   "costs": 66.18
+  },
+  {
+   "symbol": "COROMANDEL",
+   "side": "sell",
+   "qty": 25,
+   "price": 1952.61,
+   "costs": 66.17
+  },
+  {
+   "symbol": "HCLTECH",
+   "side": "sell",
+   "qty": 35,
+   "price": 1418.55,
+   "costs": 67.2
+  },
+  {
+   "symbol": "PVRINOX",
+   "side": "sell",
+   "qty": 1,
+   "price": 1667.03,
+   "costs": 17.4
+  },
+  {
+   "symbol": "SAGILITY",
+   "side": "sell",
+   "qty": 1107,
+   "price": 44.49,
+   "costs": 66.18
+  },
+  {
+   "symbol": "AJANTPHARM",
+   "side": "buy",
+   "qty": 14,
+   "price": 3347.49,
+   "costs": 55.78
+  },
+  {
+   "symbol": "GOODLUCK",
+   "side": "buy",
+   "qty": 95,
+   "price": 519.7,
+   "costs": 58.25
+  },
+  {
+   "symbol": "IIFLSEC",
+   "side": "buy",
+   "qty": 145,
+   "price": 343.58,
+   "costs": 59.34
+  },
+  {
+   "symbol": "INDIANB",
+   "side": "buy",
+   "qty": 53,
+   "price": 927.58,
+   "costs": 58.21
+  },
+  {
+   "symbol": "KPRMILL",
+   "side": "buy",
+   "qty": 41,
+   "price": 1205.96,
+   "costs": 58.27
+  },
+  {
+   "symbol": "LALPATHLAB",
+   "side": "buy",
+   "qty": 24,
+   "price": 2009.61,
+   "costs": 57.04
+  },
+  {
+   "symbol": "PAISALO",
+   "side": "buy",
+   "qty": 11,
+   "price": 72.64,
+   "costs": 1.15
+  },
+  {
+   "symbol": "SGLTL",
+   "side": "buy",
+   "qty": 2,
+   "price": 380.71,
+   "costs": 1.14
+  }
+ ],
+ "nav": 998184.1387985805
+}

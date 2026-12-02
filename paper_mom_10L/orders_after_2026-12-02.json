@@ -1,0 +1,31 @@
+{
+ "decided_after_close_of": "2026-12-02",
+ "created_utc": "2026-12-02T15:17:22.355054+00:00",
+ "orders": {
+  "SSWL": 0.04894415198626523
+ },
+ "fills_today": [
+  {
+   "symbol": "GANDHAR",
+   "side": "sell",
+   "qty": 192,
+   "price": 248.5,
+   "costs": 65.12
+  },
+  {
+   "symbol": "INDSWFTLAB",
+   "side": "sell",
+   "qty": 148,
+   "price": 316.56,
+   "costs": 64.09
+  },
+  {
+   "symbol": "SGLTL",
+   "side": "buy",
+   "qty": 135,
+   "price": 380.83,
+   "costs": 60.63
+  }
+ ],
+ "nav": 1033413.9704336337
+}

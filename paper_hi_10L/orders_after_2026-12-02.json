@@ -1,0 +1,64 @@
+{
+ "decided_after_close_of": "2026-12-02",
+ "created_utc": "2026-12-02T15:17:17.025901+00:00",
+ "orders": {},
+ "fills_today": [
+  {
+   "symbol": "COROMANDEL",
+   "side": "sell",
+   "qty": 22,
+   "price": 1952.63,
+   "costs": 59.95
+  },
+  {
+   "symbol": "KRN",
+   "side": "sell",
+   "qty": 41,
+   "price": 969.19,
+   "costs": 56.83
+  },
+  {
+   "symbol": "MPHASIS",
+   "side": "sell",
+   "qty": 16,
+   "price": 2455.85,
+   "costs": 55.81
+  },
+  {
+   "symbol": "VINCOFE",
+   "side": "sell",
+   "qty": 258,
+   "price": 150.93,
+   "costs": 55.8
+  },
+  {
+   "symbol": "63MOONS",
+   "side": "buy",
+   "qty": 46,
+   "price": 865.66,
+   "costs": 47.46
+  },
+  {
+   "symbol": "IIFLSEC",
+   "side": "buy",
+   "qty": 117,
+   "price": 343.57,
+   "costs": 47.53
+  },
+  {
+   "symbol": "IPCALAB",
+   "side": "buy",
+   "qty": 23,
+   "price": 1735.2,
+   "costs": 47.48
+  },
+  {
+   "symbol": "KPRMILL",
+   "side": "buy",
+   "qty": 33,
+   "price": 1205.93,
+   "costs": 47.46
+  }
+ ],
+ "nav": 993147.709085574
+}

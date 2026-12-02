@@ -2,6 +2,20 @@
 
 _Newest first. Symptoms are percentiles in the universe (0 = lowest, 100 = highest), read at the close before each decision._
 
+## MPHASIS: 2026-11-17 -> 2026-12-02 (15 days), +0.7% (market +0.2%, excess +0.5%), Rs +334
+
+- **History (why bought):** momentum 28, delivery 57, delivery trend 96, lower wick 22, volatility 34, size 65.
+- **Course:** worst point -3.6%, best point +3.6%.
+- **What changed by the exit:** lower wick 22 -> 95; delivery trend 96 -> 70; return 20d 39 -> 14.
+- **Diagnosis:** stock-specific drift.
+
+## VINCOFE: 2026-11-17 -> 2026-12-02 (15 days), -2.9% (market +0.2%, excess -3.1%), Rs -1,442
+
+- **History (why bought):** momentum 52, delivery 36, delivery trend 100, lower wick 4, volatility 90, size 23.
+- **Course:** worst point -4.0%, best point +0.0%.
+- **What changed by the exit:** momentum n/a; delivery n/a; delivery trend n/a.
+- **Diagnosis:** stock-specific drift.
+
 ## SGMART: 2026-11-17 -> 2026-11-30 (13 days), -4.0% (market +0.6%, excess -4.6%), Rs -1,978
 
 - **History (why bought):** momentum 95, delivery 66, delivery trend 77, lower wick 26, volatility 75, size 2.

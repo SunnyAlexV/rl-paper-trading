@@ -1,0 +1,118 @@
+{
+ "decided_after_close_of": "2026-12-02",
+ "created_utc": "2026-12-02T15:17:15.961789+00:00",
+ "orders": {
+  "63MOONS": 0.05,
+  "ADANIPORTS": 0.05,
+  "AJANTPHARM": 0.0,
+  "BLACKBUCK": 0.05,
+  "CARBORUNIV": 0.05,
+  "CIPLA": 0.05,
+  "COROMANDEL": 0.05,
+  "FSL": 0.05,
+  "GLAND": 0.0,
+  "GOODLUCK": 0.05,
+  "HONASA": 0.05,
+  "IIFLSEC": 0.05,
+  "INDGN": 0.05,
+  "INDIANB": 0.05,
+  "IPCALAB": 0.0,
+  "KPRMILL": 0.05,
+  "LALPATHLAB": 0.05,
+  "LGEINDIA": 0.05,
+  "NAZARA": 0.05,
+  "PAISALO": 0.0,
+  "PVRINOX": 0.05,
+  "SAGILITY": 0.05,
+  "SGLTL": 0.0,
+  "TATACOMM": 0.05,
+  "THELEELA": 0.05
+ },
+ "fills_today": [
+  {
+   "symbol": "ADANIGREEN",
+   "side": "sell",
+   "qty": 3,
+   "price": 1220.67,
+   "costs": 19.48
+  },
+  {
+   "symbol": "CIPLA",
+   "side": "sell",
+   "qty": 3,
+   "price": 1450.6,
+   "costs": 19.5
+  },
+  {
+   "symbol": "COROMANDEL",
+   "side": "sell",
+   "qty": 2,
+   "price": 1952.91,
+   "costs": 19.49
+  },
+  {
+   "symbol": "HCLTECH",
+   "side": "sell",
+   "qty": 3,
+   "price": 1418.62,
+   "costs": 19.5
+  },
+  {
+   "symbol": "PVRINOX",
+   "side": "sell",
+   "qty": 1,
+   "price": 1667.03,
+   "costs": 17.4
+  },
+  {
+   "symbol": "SAGILITY",
+   "side": "sell",
+   "qty": 109,
+   "price": 44.5,
+   "costs": 20.52
+  },
+  {
+   "symbol": "AJANTPHARM",
+   "side": "buy",
+   "qty": 1,
+   "price": 3346.96,
+   "costs": 3.63
+  },
+  {
+   "symbol": "IIFLSEC",
+   "side": "buy",
+   "qty": 14,
+   "price": 343.54,
+   "costs": 5.9
+  },
+  {
+   "symbol": "INDIANB",
+   "side": "buy",
+   "qty": 5,
+   "price": 927.51,
+   "costs": 5.87
+  },
+  {
+   "symbol": "KPRMILL",
+   "side": "buy",
+   "qty": 4,
+   "price": 1205.78,
+   "costs": 5.9
+  },
+  {
+   "symbol": "LALPATHLAB",
+   "side": "buy",
+   "qty": 2,
+   "price": 2009.32,
+   "costs": 4.75
+  },
+  {
+   "symbol": "PAISALO",
+   "side": "buy",
+   "qty": 2,
+   "price": 72.64,
+   "costs": 0.03
+  }
+ ],
+ "nav": 98820.46111046094
+}

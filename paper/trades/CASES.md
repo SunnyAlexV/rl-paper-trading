@@ -2,6 +2,20 @@
 
 _Newest first. Symptoms are percentiles in the universe (0 = lowest, 100 = highest), read at the close before each decision._
 
+## VINCOFE: 2026-11-11 -> 2026-12-02 (21 days), -4.5% (market -0.2%, excess -4.3%), Rs -190
+
+- **History (why bought):** momentum 57, delivery 34, delivery trend 100, lower wick 24, volatility 89, size 24.
+- **Course:** worst point -7.4%, best point +2.5%.
+- **What changed by the exit:** momentum n/a; delivery n/a; delivery trend n/a.
+- **Diagnosis:** stock-specific drift.
+
+## MPHASIS: 2026-11-03 -> 2026-12-02 (29 days), -5.9% (market +4.8%, excess -10.7%), Rs -151
+
+- **History (why bought):** momentum 17, delivery 56, delivery trend 96, lower wick 38, volatility 36, size 64.
+- **Course:** worst point -7.1%, best point +0.0%.
+- **What changed by the exit:** return 20d 95 -> 14; lower wick 38 -> 95; delivery trend 96 -> 70.
+- **Diagnosis:** stock-specific drift.
+
 ## MANKIND: 2026-11-03 -> 2026-12-01 (28 days), +9.2% (market +5.5%, excess +3.7%), Rs +462
 
 - **History (why bought):** momentum 47, delivery 84, delivery trend 63, lower wick 15, volatility 69, size 56.

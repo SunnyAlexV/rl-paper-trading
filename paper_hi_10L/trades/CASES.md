@@ -2,6 +2,34 @@
 
 _Newest first. Symptoms are percentiles in the universe (0 = lowest, 100 = highest), read at the close before each decision._
 
+## COROMANDEL: 2026-11-20 -> 2026-12-02 (12 days), -0.2% (market +0.4%, excess -0.6%), Rs -84
+
+- **History (why bought):** momentum 22, delivery 90, delivery trend 10, lower wick 75, volatility 52, size 11.
+- **Course:** worst point -3.0%, best point +0.0%.
+- **What changed by the exit:** lower wick 75 -> 38; return 20d 67 -> 76; delivery trend 10 -> 16.
+- **Diagnosis:** stock-specific drift.
+
+## KRN: 2026-11-17 -> 2026-12-02 (15 days), +0.6% (market +0.2%, excess +0.4%), Rs +247
+
+- **History (why bought):** momentum 81, delivery 80, delivery trend nan, lower wick 6, volatility 93, size nan.
+- **Course:** worst point -0.3%, best point +6.0%.
+- **What changed by the exit:** momentum 81 -> 75; delivery 80 -> 81; delivery trend n/a.
+- **Diagnosis:** stock-specific drift.
+
+## MPHASIS: 2026-11-17 -> 2026-12-02 (15 days), +0.7% (market +0.2%, excess +0.5%), Rs +266
+
+- **History (why bought):** momentum 28, delivery 57, delivery trend 96, lower wick 22, volatility 34, size 65.
+- **Course:** worst point -3.6%, best point +3.6%.
+- **What changed by the exit:** lower wick 22 -> 95; delivery trend 96 -> 70; return 20d 39 -> 14.
+- **Diagnosis:** stock-specific drift.
+
+## VINCOFE: 2026-11-17 -> 2026-12-02 (15 days), -2.9% (market +0.2%, excess -3.1%), Rs -1,156
+
+- **History (why bought):** momentum 52, delivery 36, delivery trend 100, lower wick 4, volatility 90, size 23.
+- **Course:** worst point -4.0%, best point +0.0%.
+- **What changed by the exit:** momentum n/a; delivery n/a; delivery trend n/a.
+- **Diagnosis:** stock-specific drift.
+
 ## JUBLFOOD: 2026-11-17 -> 2026-12-01 (14 days), -0.7% (market +0.9%, excess -1.6%), Rs -296
 
 - **History (why bought):** momentum 10, delivery 37, delivery trend 91, lower wick 60, volatility 48, size 51.

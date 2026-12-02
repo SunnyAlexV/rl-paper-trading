@@ -1,19 +1,20 @@
 # Learning ledger: paper_lo_10L
 
-_1 closed trades. Analysis only: patterns here are hypotheses, never changes to this account._
+_2 closed trades. Analysis only: patterns here are hypotheses, never changes to this account._
 
-Overall: 0% beat the market; mean return -2.1%, mean excess -2.7% (t nan); median holding 13 days.
+Overall: 0% beat the market; mean return -2.5%, mean excess -2.9% (t nan); median holding 14 days.
 
 ## By diagnosis
 
 | Diagnosis | Trades | Mean return | Mean excess | Mean worst point |
 |---|---|---|---|---|
-| stock-specific drift | 1 | -2.1% | -2.7% | -5.3% |
+| stock-specific drift | 2 | -2.5% | -2.9% | -4.7% |
 
 ## By symptom at entry (top vs bottom half of the universe)
 
 | Symptom at entry | High: n / mean excess | Low: n / mean excess | Difference (t) |
 |---|---|---|---|
+| size | 1 / -2.7% | 1 / -3.1% | +0.4 pts (nan) |
 
 ## Candidate hypotheses (n >= 30 and |t| >= 2)
 
