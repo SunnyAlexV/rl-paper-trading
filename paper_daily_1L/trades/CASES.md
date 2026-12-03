@@ -2,6 +2,62 @@
 
 _Newest first. Symptoms are percentiles in the universe (0 = lowest, 100 = highest), read at the close before each decision._
 
+## AJANTPHARM: 2026-12-02 -> 2026-12-03 (1 days), -0.9% (market +0.2%, excess -1.1%), Rs -31
+
+- **History (why bought):** momentum 79, delivery 83, delivery trend 98, lower wick 65, volatility 4, size 22.
+- **Course:** worst point +0.0%, best point +0.6%.
+- **What changed by the exit:** return 20d 10 -> 21; lower wick 65 -> 60; momentum 79 -> 81.
+- **Diagnosis:** stock-specific drift.
+
+## PAISALO: 2026-12-02 -> 2026-12-03 (1 days), +0.1% (market +0.2%, excess -0.1%), Rs +0
+
+- **History (why bought):** momentum 96, delivery 24, delivery trend 89, lower wick 96, volatility 9, size 55.
+- **Course:** worst point -0.3%, best point +0.0%.
+- **What changed by the exit:** delivery trend 89 -> 85; lower wick 96 -> 95; volatility 9 -> 8.
+- **Diagnosis:** market-driven.
+
+## IPCALAB: 2026-12-01 -> 2026-12-03 (2 days), +2.8% (market -0.5%, excess +3.3%), Rs +98
+
+- **History (why bought):** momentum 78, delivery 88, delivery trend 93, lower wick 31, volatility 1, size 37.
+- **Course:** worst point +0.0%, best point +5.4%.
+- **What changed by the exit:** volatility 1 -> 13; lower wick 31 -> 24; momentum 78 -> 77.
+- **Diagnosis:** stock-specific drift.
+
+## PAISALO: 2026-11-30 -> 2026-12-03 (3 days), -0.8% (market -0.2%, excess -0.6%), Rs -1
+
+- **History (why bought):** momentum 97, delivery 26, delivery trend 87, lower wick 97, volatility 8, size 56.
+- **Course:** worst point -0.6%, best point +0.0%.
+- **What changed by the exit:** delivery 26 -> 24; delivery trend 87 -> 85; lower wick 97 -> 95.
+- **Diagnosis:** stock-specific drift.
+
+## PAISALO: 2026-11-27 -> 2026-12-03 (6 days), -2.3% (market +0.8%, excess -3.1%), Rs -111
+
+- **History (why bought):** momentum 96, delivery 27, delivery trend 76, lower wick 99, volatility 4, size 56.
+- **Course:** worst point +0.0%, best point +1.6%.
+- **What changed by the exit:** return 20d 18 -> 7; delivery trend 76 -> 85; lower wick 99 -> 95.
+- **Diagnosis:** stock-specific drift.
+
+## SGLTL: 2026-11-23 -> 2026-12-03 (10 days), +7.5% (market +1.5%, excess +6.0%), Rs +27
+
+- **History (why bought):** momentum 94, delivery 90, delivery trend 95, lower wick 100, volatility 89, size 18.
+- **Course:** worst point -0.6%, best point +17.1%.
+- **What changed by the exit:** return 20d 55 -> 14; delivery trend 95 -> 78; lower wick 100 -> 87.
+- **Diagnosis:** winner.
+
+## GLAND: 2026-11-17 -> 2026-12-03 (16 days), +1.3% (market +0.4%, excess +0.9%), Rs +45
+
+- **History (why bought):** momentum 85, delivery 82, delivery trend 85, lower wick 71, volatility 24, size 66.
+- **Course:** worst point -0.6%, best point +8.0%.
+- **What changed by the exit:** delivery trend 85 -> 60; lower wick 71 -> 79; momentum 85 -> 92.
+- **Diagnosis:** stock-specific drift.
+
+## SGLTL: 2026-11-17 -> 2026-12-03 (16 days), +7.7% (market +0.4%, excess +7.3%), Rs +300
+
+- **History (why bought):** momentum 95, delivery 91, delivery trend 95, lower wick 96, volatility 91, size 15.
+- **Course:** worst point -6.2%, best point +10.5%.
+- **What changed by the exit:** return 20d 36 -> 14; delivery trend 95 -> 78; lower wick 96 -> 87.
+- **Diagnosis:** winner.
+
 ## ADANIGREEN: 2026-12-01 -> 2026-12-02 (1 days), -4.5% (market -0.7%, excess -3.8%), Rs -170
 
 - **History (why bought):** momentum 66, delivery 22, delivery trend 100, lower wick 27, volatility 39, size 84.
@@ -155,59 +211,3 @@ _Newest first. Symptoms are percentiles in the universe (0 = lowest, 100 = highe
 - **Course:** worst point +0.0%, best point +2.7%.
 - **What changed by the exit:** return 20d 62 -> 68; delivery 57 -> 58; delivery trend 89 -> 90.
 - **Diagnosis:** market-driven.
-
-## VINCOFE: 2026-11-23 -> 2026-11-30 (7 days), +1.7% (market +1.7%, excess +0.0%), Rs +3
-
-- **History (why bought):** momentum 44, delivery 41, delivery trend 100, lower wick 12, volatility 87, size 23.
-- **Course:** worst point +0.0%, best point +2.2%.
-- **What changed by the exit:** lower wick 12 -> 22; return 20d 20 -> 26; delivery 41 -> 43.
-- **Diagnosis:** market-driven.
-
-## VINCOFE: 2026-11-19 -> 2026-11-30 (11 days), +1.0% (market +0.5%, excess +0.5%), Rs +2
-
-- **History (why bought):** momentum 52, delivery 39, delivery trend 100, lower wick 12, volatility 89, size 23.
-- **Course:** worst point -2.8%, best point +0.0%.
-- **What changed by the exit:** return 20d 8 -> 26; lower wick 12 -> 22; momentum 52 -> 43.
-- **Diagnosis:** stock-specific drift.
-
-## CARBORUNIV: 2026-11-18 -> 2026-11-30 (12 days), -2.4% (market +1.5%, excess -3.9%), Rs -24
-
-- **History (why bought):** momentum 65, delivery 50, delivery trend 86, lower wick 72, volatility 80, size 7.
-- **Course:** worst point -2.1%, best point +3.6%.
-- **What changed by the exit:** volatility 80 -> 54; momentum 65 -> 74; delivery trend 86 -> 94.
-- **Diagnosis:** stock-specific drift.
-
-## SGLTL: 2026-11-17 -> 2026-11-30 (13 days), -0.9% (market +0.6%, excess -1.5%), Rs -3
-
-- **History (why bought):** momentum 95, delivery 91, delivery trend 95, lower wick 96, volatility 91, size 15.
-- **Course:** worst point -6.2%, best point +3.4%.
-- **What changed by the exit:** return 20d 36 -> 12; delivery trend 95 -> 88; size 15 -> 18.
-- **Diagnosis:** stock-specific drift.
-
-## VINCOFE: 2026-11-17 -> 2026-11-30 (13 days), -1.9% (market +0.6%, excess -2.5%), Rs -92
-
-- **History (why bought):** momentum 52, delivery 36, delivery trend 100, lower wick 4, volatility 90, size 23.
-- **Course:** worst point -4.0%, best point +0.0%.
-- **What changed by the exit:** lower wick 4 -> 22; return 20d 9 -> 26; momentum 52 -> 43.
-- **Diagnosis:** stock-specific drift.
-
-## ADANIPORTS: 2026-11-26 -> 2026-11-27 (1 days), -1.5% (market +0.4%, excess -1.9%), Rs -58
-
-- **History (why bought):** momentum 65, delivery 92, delivery trend 60, lower wick 97, volatility 20, size 93.
-- **Course:** worst point -1.6%, best point +0.0%.
-- **What changed by the exit:** delivery trend 60 -> 53; volatility 20 -> 23; momentum 65 -> 67.
-- **Diagnosis:** stock-specific drift.
-
-## HONASA: 2026-11-26 -> 2026-11-27 (1 days), -1.7% (market +0.4%, excess -2.1%), Rs -84
-
-- **History (why bought):** momentum 86, delivery 46, delivery trend 59, lower wick 92, volatility 23, size 31.
-- **Course:** worst point -3.9%, best point +0.0%.
-- **What changed by the exit:** lower wick 92 -> 97; volatility 23 -> 26; delivery trend 59 -> 57.
-- **Diagnosis:** stock-specific drift.
-
-## INDGN: 2026-11-26 -> 2026-11-27 (1 days), -0.5% (market +0.4%, excess -0.9%), Rs -24
-
-- **History (why bought):** momentum 65, delivery 88, delivery trend 94, lower wick 46, volatility 55, size 5.
-- **Course:** worst point +0.0%, best point +2.0%.
-- **What changed by the exit:** return 20d 55 -> 64; momentum 65 -> 69; lower wick 46 -> 44.
-- **Diagnosis:** stock-specific drift.

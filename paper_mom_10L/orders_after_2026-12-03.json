@@ -1,0 +1,15 @@
+{
+ "decided_after_close_of": "2026-12-03",
+ "created_utc": "2026-12-03T15:19:08.269465+00:00",
+ "orders": {},
+ "fills_today": [
+  {
+   "symbol": "SSWL",
+   "side": "buy",
+   "qty": 113,
+   "price": 445.35,
+   "costs": 59.43
+  }
+ ],
+ "nav": 1033488.4409927657
+}

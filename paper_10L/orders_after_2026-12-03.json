@@ -1,0 +1,22 @@
+{
+ "decided_after_close_of": "2026-12-03",
+ "created_utc": "2026-12-03T15:18:57.944399+00:00",
+ "orders": {},
+ "fills_today": [
+  {
+   "symbol": "KRN",
+   "side": "sell",
+   "qty": 52,
+   "price": 1014.49,
+   "costs": 70.31
+  },
+  {
+   "symbol": "BLACKBUCK",
+   "side": "buy",
+   "qty": 101,
+   "price": 520.55,
+   "costs": 62.85
+  }
+ ],
+ "nav": 1007048.4913175581
+}

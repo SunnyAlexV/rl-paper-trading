@@ -2,6 +2,20 @@
 
 _Newest first. Symptoms are percentiles in the universe (0 = lowest, 100 = highest), read at the close before each decision._
 
+## KAJARIACER: 2026-11-03 -> 2026-12-03 (30 days), +7.7% (market +4.9%, excess +2.8%), Rs +353
+
+- **History (why bought):** momentum 45, delivery 92, delivery trend 76, lower wick 40, volatility 4, size 16.
+- **Course:** worst point +0.0%, best point +9.0%.
+- **What changed by the exit:** return 20d 31 -> 65; delivery trend 76 -> 93; momentum 45 -> 54.
+- **Diagnosis:** market-driven.
+
+## KRN: 2026-11-03 -> 2026-12-03 (30 days), -3.9% (market +4.9%, excess -8.8%), Rs -163
+
+- **History (why bought):** momentum 82, delivery 82, delivery trend nan, lower wick 29, volatility 96, size nan.
+- **Course:** worst point -9.2%, best point +2.3%.
+- **What changed by the exit:** momentum 82 -> 70; delivery 82 -> 81; delivery trend n/a.
+- **Diagnosis:** stock-specific drift.
+
 ## VINCOFE: 2026-11-11 -> 2026-12-02 (21 days), -4.5% (market -0.2%, excess -4.3%), Rs -190
 
 - **History (why bought):** momentum 57, delivery 34, delivery trend 100, lower wick 24, volatility 89, size 24.

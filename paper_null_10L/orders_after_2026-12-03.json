@@ -1,0 +1,17 @@
+{
+ "decided_after_close_of": "2026-12-03",
+ "created_utc": "2026-12-03T15:19:05.717527+00:00",
+ "orders": {
+  "UNIONBANK": 0.05140008694166798
+ },
+ "fills_today": [
+  {
+   "symbol": "INDUSINDBK",
+   "side": "sell",
+   "qty": 54,
+   "price": 941.08,
+   "costs": 68.24
+  }
+ ],
+ "nav": 996400.5867897205
+}

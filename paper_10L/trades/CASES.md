@@ -2,6 +2,13 @@
 
 _Newest first. Symptoms are percentiles in the universe (0 = lowest, 100 = highest), read at the close before each decision._
 
+## KRN: 2026-11-17 -> 2026-12-03 (16 days), +5.3% (market +0.4%, excess +4.9%), Rs +2,669
+
+- **History (why bought):** momentum 81, delivery 80, delivery trend nan, lower wick 6, volatility 93, size nan.
+- **Course:** worst point -0.3%, best point +11.3%.
+- **What changed by the exit:** momentum 81 -> 70; delivery 80 -> 81; delivery trend n/a.
+- **Diagnosis:** stock-specific drift.
+
 ## MPHASIS: 2026-11-17 -> 2026-12-02 (15 days), +0.7% (market +0.2%, excess +0.5%), Rs +334
 
 - **History (why bought):** momentum 28, delivery 57, delivery trend 96, lower wick 22, volatility 34, size 65.

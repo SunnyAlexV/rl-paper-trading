@@ -1,3 +1,5 @@
 symbol,entry,exit,days,qty,entry_px,exit_px,return_pct,pnl_rs,worst_point_pct,best_point_pct,market_pct,crash_day,momentum_entry,momentum_exit,delivery_entry,delivery_exit,delivery_trend_entry,delivery_trend_exit,lower_wick_entry,lower_wick_exit,volatility_entry,volatility_exit,size_entry,size_exit,return_20d_entry,return_20d_exit,excess_pct,diagnosis
+KRN,2026-11-17,2026-12-03,16,69,960.69,1014.45,5.3,3543.0,-0.3,11.3,0.4,False,81.0,70.0,80.0,81.0,,,6.0,19.0,93.0,87.0,,,2.0,8.0,4.9,stock-specific drift
+MPHASIS,2026-11-17,2026-12-03,16,27,2432.93,2435.68,-0.1,-88.0,-3.6,3.6,0.4,False,28.0,41.0,57.0,55.0,96.0,61.0,22.0,96.0,34.0,29.0,65.0,65.0,39.0,12.0,-0.5,stock-specific drift
 REDINGTON,2026-11-17,2026-11-30,13,195,341.43,335.26,-2.1,-1365.0,-5.3,0.0,0.6,False,74.0,71.0,35.0,39.0,98.0,78.0,0.0,19.0,92.0,95.0,74.0,75.0,8.0,16.0,-2.7,stock-specific drift
 VINCOFE,2026-11-17,2026-12-02,15,430,155.02,150.91,-2.9,-1930.0,-4.0,0.0,0.2,False,52.0,,36.0,,100.0,,4.0,,90.0,,23.0,,9.0,,-3.1,stock-specific drift

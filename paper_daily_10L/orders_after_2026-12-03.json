@@ -1,0 +1,151 @@
+{
+ "decided_after_close_of": "2026-12-03",
+ "created_utc": "2026-12-03T15:18:59.369790+00:00",
+ "orders": {
+  "63MOONS": 0.0,
+  "ADANIPORTS": 0.05,
+  "BAJAJ-AUTO": 0.05,
+  "BLACKBUCK": 0.05,
+  "CARBORUNIV": 0.05,
+  "CIPLA": 0.0,
+  "COROMANDEL": 0.05,
+  "EMCURE": 0.05,
+  "FSL": 0.05,
+  "GLAND": 0.05,
+  "GOODLUCK": 0.05,
+  "HONASA": 0.05,
+  "IIFLSEC": 0.05,
+  "INDIANB": 0.05,
+  "IPCALAB": 0.05,
+  "KPRMILL": 0.05,
+  "LALPATHLAB": 0.05,
+  "LGEINDIA": 0.05,
+  "NAZARA": 0.05,
+  "PVRINOX": 0.05,
+  "SAGILITY": 0.0,
+  "TATACOMM": 0.05,
+  "THELEELA": 0.05
+ },
+ "fills_today": [
+  {
+   "symbol": "63MOONS",
+   "side": "sell",
+   "qty": 1,
+   "price": 890.52,
+   "costs": 16.37
+  },
+  {
+   "symbol": "AJANTPHARM",
+   "side": "sell",
+   "qty": 14,
+   "price": 3337.59,
+   "costs": 64.09
+  },
+  {
+   "symbol": "GLAND",
+   "side": "sell",
+   "qty": 14,
+   "price": 3447.78,
+   "costs": 65.15
+  },
+  {
+   "symbol": "HONASA",
+   "side": "sell",
+   "qty": 2,
+   "price": 538.72,
+   "costs": 16.38
+  },
+  {
+   "symbol": "IIFLSEC",
+   "side": "sell",
+   "qty": 1,
+   "price": 346.42,
+   "costs": 15.35
+  },
+  {
+   "symbol": "IPCALAB",
+   "side": "sell",
+   "qty": 28,
+   "price": 1823.7,
+   "costs": 68.25
+  },
+  {
+   "symbol": "PAISALO",
+   "side": "sell",
+   "qty": 686,
+   "price": 73.04,
+   "costs": 67.21
+  },
+  {
+   "symbol": "SGLTL",
+   "side": "sell",
+   "qty": 130,
+   "price": 383.57,
+   "costs": 67.21
+  },
+  {
+   "symbol": "CARBORUNIV",
+   "side": "buy",
+   "qty": 48,
+   "price": 1041.75,
+   "costs": 59.37
+  },
+  {
+   "symbol": "CIPLA",
+   "side": "buy",
+   "qty": 34,
+   "price": 1438.49,
+   "costs": 58.17
+  },
+  {
+   "symbol": "COROMANDEL",
+   "side": "buy",
+   "qty": 25,
+   "price": 1934.39,
+   "costs": 57.06
+  },
+  {
+   "symbol": "FSL",
+   "side": "buy",
+   "qty": 3,
+   "price": 274.15,
+   "costs": 1.15
+  },
+  {
+   "symbol": "GOODLUCK",
+   "side": "buy",
+   "qty": 2,
+   "price": 516.29,
+   "costs": 1.19
+  },
+  {
+   "symbol": "INDIANB",
+   "side": "buy",
+   "qty": 1,
+   "price": 925.14,
+   "costs": 1.17
+  },
+  {
+   "symbol": "NAZARA",
+   "side": "buy",
+   "qty": 128,
+   "price": 390.29,
+   "costs": 59.36
+  },
+  {
+   "symbol": "SAGILITY",
+   "side": "buy",
+   "qty": 1146,
+   "price": 43.73,
+   "costs": 59.39
+  },
+  {
+   "symbol": "TATACOMM",
+   "side": "buy",
+   "qty": 1,
+   "price": 1726.83,
+   "costs": 2.32
+  }
+ ],
+ "nav": 1001100.4863005981
+}

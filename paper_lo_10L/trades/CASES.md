@@ -2,6 +2,20 @@
 
 _Newest first. Symptoms are percentiles in the universe (0 = lowest, 100 = highest), read at the close before each decision._
 
+## KRN: 2026-11-17 -> 2026-12-03 (16 days), +5.3% (market +0.4%, excess +4.9%), Rs +3,543
+
+- **History (why bought):** momentum 81, delivery 80, delivery trend nan, lower wick 6, volatility 93, size nan.
+- **Course:** worst point -0.3%, best point +11.3%.
+- **What changed by the exit:** momentum 81 -> 70; delivery 80 -> 81; delivery trend n/a.
+- **Diagnosis:** stock-specific drift.
+
+## MPHASIS: 2026-11-17 -> 2026-12-03 (16 days), -0.1% (market +0.4%, excess -0.5%), Rs -88
+
+- **History (why bought):** momentum 28, delivery 57, delivery trend 96, lower wick 22, volatility 34, size 65.
+- **Course:** worst point -3.6%, best point +3.6%.
+- **What changed by the exit:** lower wick 22 -> 96; delivery trend 96 -> 61; return 20d 39 -> 12.
+- **Diagnosis:** stock-specific drift.
+
 ## VINCOFE: 2026-11-17 -> 2026-12-02 (15 days), -2.9% (market +0.2%, excess -3.1%), Rs -1,930
 
 - **History (why bought):** momentum 52, delivery 36, delivery trend 100, lower wick 4, volatility 90, size 23.
