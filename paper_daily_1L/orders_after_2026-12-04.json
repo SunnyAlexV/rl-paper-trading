@@ -1,0 +1,102 @@
+{
+ "decided_after_close_of": "2026-12-04",
+ "created_utc": "2026-12-04T15:16:35.979827+00:00",
+ "orders": {
+  "ADANIPORTS": 0.05,
+  "AJANTPHARM": 0.0,
+  "BLACKBUCK": 0.05,
+  "CARBORUNIV": 0.05,
+  "COROMANDEL": 0.05,
+  "EMCURE": 0.05,
+  "FSL": 0.0,
+  "GABRIEL": 0.05,
+  "GLAND": 0.05,
+  "GOODLUCK": 0.05,
+  "HONASA": 0.05,
+  "IIFLSEC": 0.05,
+  "INDIANB": 0.0,
+  "IPCALAB": 0.05,
+  "KPRMILL": 0.05,
+  "LALPATHLAB": 0.05,
+  "LGEINDIA": 0.05,
+  "NAZARA": 0.05,
+  "PVRINOX": 0.05,
+  "SGLTL": 0.05,
+  "SYNGENE": 0.05,
+  "TATACOMM": 0.05,
+  "THELEELA": 0.05
+ },
+ "fills_today": [
+  {
+   "symbol": "63MOONS",
+   "side": "sell",
+   "qty": 5,
+   "price": 888.28,
+   "costs": 19.51
+  },
+  {
+   "symbol": "CIPLA",
+   "side": "sell",
+   "qty": 3,
+   "price": 1469.59,
+   "costs": 19.5
+  },
+  {
+   "symbol": "FSL",
+   "side": "sell",
+   "qty": 1,
+   "price": 287.5,
+   "costs": 15.35
+  },
+  {
+   "symbol": "INDGN",
+   "side": "sell",
+   "qty": 7,
+   "price": 695.55,
+   "costs": 20.52
+  },
+  {
+   "symbol": "SAGILITY",
+   "side": "sell",
+   "qty": 113,
+   "price": 43.97,
+   "costs": 20.53
+  },
+  {
+   "symbol": "AJANTPHARM",
+   "side": "buy",
+   "qty": 1,
+   "price": 3356.88,
+   "costs": 3.63
+  },
+  {
+   "symbol": "EMCURE",
+   "side": "buy",
+   "qty": 2,
+   "price": 2220.24,
+   "costs": 4.83
+  },
+  {
+   "symbol": "GLAND",
+   "side": "buy",
+   "qty": 1,
+   "price": 3472.87,
+   "costs": 3.65
+  },
+  {
+   "symbol": "IPCALAB",
+   "side": "buy",
+   "qty": 2,
+   "price": 1832.12,
+   "costs": 4.69
+  },
+  {
+   "symbol": "THELEELA",
+   "side": "buy",
+   "qty": 1,
+   "price": 685.21,
+   "costs": 1.13
+  }
+ ],
+ "nav": 98983.46826362137
+}

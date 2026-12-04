@@ -1,0 +1,27 @@
+{
+ "decided_after_close_of": "2026-12-04",
+ "created_utc": "2026-12-04T15:16:37.533777+00:00",
+ "orders": {
+  "COROMANDEL": 0.03985988250558109,
+  "FSL": 0.0,
+  "GOODLUCK": 0.03985988250558109,
+  "PAISALO": 0.0
+ },
+ "fills_today": [
+  {
+   "symbol": "UNOMINDA",
+   "side": "sell",
+   "qty": 29,
+   "price": 1438.23,
+   "costs": 58.9
+  },
+  {
+   "symbol": "EMCURE",
+   "side": "buy",
+   "qty": 19,
+   "price": 2220.5,
+   "costs": 49.91
+  }
+ ],
+ "nav": 1001924.7561164709
+}

@@ -2,6 +2,13 @@
 
 _Newest first. Symptoms are percentiles in the universe (0 = lowest, 100 = highest), read at the close before each decision._
 
+## UNOMINDA: 2026-11-26 -> 2026-12-04 (8 days), +4.1% (market +1.0%, excess +3.1%), Rs +1,634
+
+- **History (why bought):** momentum 27, delivery 66, delivery trend 55, lower wick 13, volatility 81, size 53.
+- **Course:** worst point -2.6%, best point +2.9%.
+- **What changed by the exit:** delivery trend 55 -> 40; lower wick 13 -> 26; volatility 81 -> 86.
+- **Diagnosis:** stock-specific drift.
+
 ## COROMANDEL: 2026-11-20 -> 2026-12-02 (12 days), -0.2% (market +0.4%, excess -0.6%), Rs -84
 
 - **History (why bought):** momentum 22, delivery 90, delivery trend 10, lower wick 75, volatility 52, size 11.

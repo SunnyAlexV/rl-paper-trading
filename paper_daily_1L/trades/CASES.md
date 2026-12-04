@@ -2,6 +2,41 @@
 
 _Newest first. Symptoms are percentiles in the universe (0 = lowest, 100 = highest), read at the close before each decision._
 
+## CIPLA: 2026-12-03 -> 2026-12-04 (1 days), +1.6% (market -0.2%, excess +1.8%), Rs +69
+
+- **History (why bought):** momentum 38, delivery 91, delivery trend 87, lower wick 85, volatility 2, size 70.
+- **Course:** worst point +0.0%, best point +0.4%.
+- **What changed by the exit:** return 20d 43 -> 50; lower wick 85 -> 80; momentum 38 -> 36.
+- **Diagnosis:** stock-specific drift.
+
+## INDGN: 2026-12-03 -> 2026-12-04 (1 days), +2.8% (market -0.2%, excess +3.0%), Rs +134
+
+- **History (why bought):** momentum 65, delivery 89, delivery trend 91, lower wick 37, volatility 43, size 5.
+- **Course:** worst point -0.4%, best point +0.0%.
+- **What changed by the exit:** return 20d 61 -> 78; delivery trend 91 -> 85; lower wick 37 -> 42.
+- **Diagnosis:** stock-specific drift.
+
+## SAGILITY: 2026-12-03 -> 2026-12-04 (1 days), +0.0% (market -0.2%, excess +0.2%), Rs +2
+
+- **History (why bought):** momentum 32, delivery 55, delivery trend 99, lower wick 68, volatility 20, size 49.
+- **Course:** worst point +0.0%, best point +2.5%.
+- **What changed by the exit:** return 20d 35 -> 47; momentum 32 -> 29; delivery 55 -> 56.
+- **Diagnosis:** stock-specific drift.
+
+## 63MOONS: 2026-11-26 -> 2026-12-04 (8 days), -0.0% (market +1.0%, excess -1.0%), Rs -0
+
+- **History (why bought):** momentum 69, delivery 27, delivery trend 84, lower wick 45, volatility 70, size 8.
+- **Course:** worst point -1.1%, best point +3.4%.
+- **What changed by the exit:** lower wick 45 -> 20; momentum 69 -> 77; size 8 -> 13.
+- **Diagnosis:** stock-specific drift.
+
+## FSL: 2026-11-17 -> 2026-12-04 (17 days), -5.2% (market +0.2%, excess -5.4%), Rs -15
+
+- **History (why bought):** momentum 21, delivery 9, delivery trend 83, lower wick 33, volatility 21, size 15.
+- **Course:** worst point -4.8%, best point +2.1%.
+- **What changed by the exit:** volatility 21 -> 50; return 20d 51 -> 27; lower wick 33 -> 13.
+- **Diagnosis:** stock-specific drift.
+
 ## AJANTPHARM: 2026-12-02 -> 2026-12-03 (1 days), -0.9% (market +0.2%, excess -1.1%), Rs -31
 
 - **History (why bought):** momentum 79, delivery 83, delivery trend 98, lower wick 65, volatility 4, size 22.
@@ -175,39 +210,4 @@ _Newest first. Symptoms are percentiles in the universe (0 = lowest, 100 = highe
 - **History (why bought):** momentum 69, delivery 75, delivery trend 89, lower wick 37, volatility 8, size 22.
 - **Course:** worst point -1.3%, best point +2.2%.
 - **What changed by the exit:** lower wick 37 -> 62; return 20d 42 -> 23; momentum 69 -> 79.
-- **Diagnosis:** market-driven.
-
-## LALPATHLAB: 2026-11-17 -> 2026-12-01 (14 days), -0.3% (market +0.9%, excess -1.2%), Rs -10
-
-- **History (why bought):** momentum 67, delivery 87, delivery trend 96, lower wick 77, volatility 15, size 37.
-- **Course:** worst point -0.9%, best point +3.0%.
-- **What changed by the exit:** delivery trend 96 -> 49; lower wick 77 -> 31; return 20d 67 -> 48.
-- **Diagnosis:** stock-specific drift.
-
-## SGLTL: 2026-11-17 -> 2026-12-01 (14 days), +5.6% (market +0.9%, excess +4.7%), Rs +20
-
-- **History (why bought):** momentum 95, delivery 91, delivery trend 95, lower wick 96, volatility 91, size 15.
-- **Course:** worst point -6.2%, best point +4.7%.
-- **What changed by the exit:** return 20d 36 -> 12; delivery trend 95 -> 82; lower wick 96 -> 92.
-- **Diagnosis:** stock-specific drift.
-
-## THELEELA: 2026-11-17 -> 2026-12-01 (14 days), +4.5% (market +0.9%, excess +3.6%), Rs +30
-
-- **History (why bought):** momentum 76, delivery 70, delivery trend 27, lower wick 23, volatility 71, size 4.
-- **Course:** worst point +0.0%, best point +5.4%.
-- **What changed by the exit:** delivery trend 27 -> 80; lower wick 23 -> 49; volatility 71 -> 48.
-- **Diagnosis:** stock-specific drift.
-
-## FILATEX: 2026-11-27 -> 2026-11-30 (3 days), +2.6% (market +1.0%, excess +1.6%), Rs +127
-
-- **History (why bought):** momentum 92, delivery 35, delivery trend 77, lower wick 11, volatility 77, size 5.
-- **Course:** worst point +0.0%, best point +0.2%.
-- **What changed by the exit:** return 20d 79 -> 90; momentum 92 -> 93; delivery 35 -> 34.
-- **Diagnosis:** stock-specific drift.
-
-## SANSERA: 2026-11-27 -> 2026-11-30 (3 days), +1.5% (market +1.0%, excess +0.5%), Rs +71
-
-- **History (why bought):** momentum 100, delivery 57, delivery trend 89, lower wick 54, volatility 75, size 57.
-- **Course:** worst point +0.0%, best point +2.7%.
-- **What changed by the exit:** return 20d 62 -> 68; delivery 57 -> 58; delivery trend 89 -> 90.
 - **Diagnosis:** market-driven.

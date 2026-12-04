@@ -2,6 +2,48 @@
 
 _Newest first. Symptoms are percentiles in the universe (0 = lowest, 100 = highest), read at the close before each decision._
 
+## CIPLA: 2026-12-03 -> 2026-12-04 (1 days), +1.9% (market -0.2%, excess +2.1%), Rs +929
+
+- **History (why bought):** momentum 38, delivery 91, delivery trend 87, lower wick 85, volatility 2, size 70.
+- **Course:** worst point +0.0%, best point +0.4%.
+- **What changed by the exit:** return 20d 43 -> 50; lower wick 85 -> 80; momentum 38 -> 36.
+- **Diagnosis:** stock-specific drift.
+
+## SAGILITY: 2026-12-03 -> 2026-12-04 (1 days), +0.3% (market -0.2%, excess +0.5%), Rs +137
+
+- **History (why bought):** momentum 32, delivery 55, delivery trend 99, lower wick 68, volatility 20, size 49.
+- **Course:** worst point +0.0%, best point +2.5%.
+- **What changed by the exit:** return 20d 35 -> 47; momentum 32 -> 29; delivery 55 -> 56.
+- **Diagnosis:** stock-specific drift.
+
+## 63MOONS: 2026-12-01 -> 2026-12-04 (3 days), +3.6% (market -0.7%, excess +4.3%), Rs +1,744
+
+- **History (why bought):** momentum 76, delivery 27, delivery trend 86, lower wick 42, volatility 69, size 10.
+- **Course:** worst point +0.0%, best point +3.2%.
+- **What changed by the exit:** lower wick 42 -> 20; return 20d 9 -> 14; delivery trend 86 -> 83.
+- **Diagnosis:** stock-specific drift.
+
+## HONASA: 2026-11-30 -> 2026-12-04 (4 days), +3.0% (market -0.3%, excess +3.3%), Rs +16
+
+- **History (why bought):** momentum 87, delivery 48, delivery trend 64, lower wick 96, volatility 42, size 30.
+- **Course:** worst point -1.5%, best point +4.3%.
+- **What changed by the exit:** lower wick 96 -> 65; delivery trend 64 -> 77; return 20d 79 -> 92.
+- **Diagnosis:** stock-specific drift.
+
+## FSL: 2026-11-17 -> 2026-12-04 (17 days), -0.6% (market +0.2%, excess -0.8%), Rs -14
+
+- **History (why bought):** momentum 21, delivery 9, delivery trend 83, lower wick 33, volatility 21, size 15.
+- **Course:** worst point -4.8%, best point +2.1%.
+- **What changed by the exit:** volatility 21 -> 50; return 20d 51 -> 27; lower wick 33 -> 13.
+- **Diagnosis:** stock-specific drift.
+
+## TATACOMM: 2026-11-17 -> 2026-12-04 (17 days), -7.3% (market +0.2%, excess -7.5%), Rs -137
+
+- **History (why bought):** momentum 31, delivery 76, delivery trend 66, lower wick 81, volatility 30, size 35.
+- **Course:** worst point -5.8%, best point +0.0%.
+- **What changed by the exit:** lower wick 81 -> 41; return 20d 63 -> 25; delivery trend 66 -> 86.
+- **Diagnosis:** stock-specific drift.
+
 ## AJANTPHARM: 2026-12-02 -> 2026-12-03 (1 days), -0.6% (market +0.2%, excess -0.8%), Rs -258
 
 - **History (why bought):** momentum 79, delivery 83, delivery trend 98, lower wick 65, volatility 4, size 22.
@@ -169,45 +211,3 @@ _Newest first. Symptoms are percentiles in the universe (0 = lowest, 100 = highe
 - **Course:** worst point -2.0%, best point +0.0%.
 - **What changed by the exit:** return 20d 71 -> 59; delivery trend 71 -> 82; lower wick 20 -> 23.
 - **Diagnosis:** market-driven.
-
-## SAGILITY: 2026-11-26 -> 2026-12-02 (6 days), -3.2% (market +1.0%, excess -4.2%), Rs -10
-
-- **History (why bought):** momentum 30, delivery 49, delivery trend 100, lower wick 75, volatility 41, size 51.
-- **Course:** worst point -6.6%, best point +0.0%.
-- **What changed by the exit:** volatility 41 -> 12; lower wick 75 -> 87; momentum 30 -> 36.
-- **Diagnosis:** stock-specific drift.
-
-## CARBORUNIV: 2026-11-23 -> 2026-12-02 (9 days), +5.3% (market +1.3%, excess +4.0%), Rs +53
-
-- **History (why bought):** momentum 69, delivery 53, delivery trend 94, lower wick 74, volatility 82, size 7.
-- **Course:** worst point -0.2%, best point +8.8%.
-- **What changed by the exit:** volatility 82 -> 56; lower wick 74 -> 51; return 20d 13 -> 32.
-- **Diagnosis:** stock-specific drift.
-
-## COROMANDEL: 2026-11-20 -> 2026-12-02 (12 days), -0.2% (market +0.4%, excess -0.6%), Rs -95
-
-- **History (why bought):** momentum 22, delivery 90, delivery trend 10, lower wick 75, volatility 52, size 11.
-- **Course:** worst point -3.0%, best point +0.0%.
-- **What changed by the exit:** lower wick 75 -> 38; return 20d 67 -> 76; delivery trend 10 -> 16.
-- **Diagnosis:** stock-specific drift.
-
-## SAGILITY: 2026-11-20 -> 2026-12-02 (12 days), -0.6% (market +0.4%, excess -1.0%), Rs -4
-
-- **History (why bought):** momentum 29, delivery 47, delivery trend 98, lower wick 79, volatility 44, size 50.
-- **Course:** worst point -3.8%, best point +3.0%.
-- **What changed by the exit:** volatility 44 -> 12; return 20d 34 -> 43; lower wick 79 -> 87.
-- **Diagnosis:** stock-specific drift.
-
-## CARBORUNIV: 2026-11-18 -> 2026-12-02 (14 days), +4.2% (market +1.2%, excess +3.0%), Rs +2,000
-
-- **History (why bought):** momentum 65, delivery 50, delivery trend 86, lower wick 72, volatility 80, size 7.
-- **Course:** worst point -2.1%, best point +6.8%.
-- **What changed by the exit:** volatility 80 -> 56; lower wick 72 -> 51; return 20d 16 -> 32.
-- **Diagnosis:** stock-specific drift.
-
-## SAGILITY: 2026-11-17 -> 2026-12-02 (15 days), +2.5% (market +0.2%, excess +2.3%), Rs +1,134
-
-- **History (why bought):** momentum 31, delivery 46, delivery trend 97, lower wick 80, volatility 39, size 50.
-- **Course:** worst point -0.8%, best point +6.2%.
-- **What changed by the exit:** volatility 39 -> 12; return 20d 23 -> 43; delivery 46 -> 54.
-- **Diagnosis:** stock-specific drift.
