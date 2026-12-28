@@ -2,6 +2,20 @@
 
 _Newest first. Symptoms are percentiles in the universe (0 = lowest, 100 = highest), read at the close before each decision._
 
+## PAISALO: 2026-11-30 -> 2026-12-28 (28 days), +2.1% (market -2.3%, excess +4.4%), Rs +834
+
+- **History (why bought):** momentum 97, delivery 26, delivery trend 87, lower wick 97, volatility 8, size 56.
+- **Course:** worst point -4.3%, best point +3.1%.
+- **What changed by the exit:** return 20d 9 -> 68; volatility 8 -> 61; delivery trend 87 -> 41.
+- **Diagnosis:** stock-specific drift.
+
+## FSL: 2026-11-17 -> 2026-12-28 (41 days), +1.8% (market -1.7%, excess +3.5%), Rs +716
+
+- **History (why bought):** momentum 21, delivery 9, delivery trend 83, lower wick 33, volatility 21, size 15.
+- **Course:** worst point -4.8%, best point +6.5%.
+- **What changed by the exit:** volatility 21 -> 61; return 20d 51 -> 65; delivery trend 83 -> 95.
+- **Diagnosis:** stock-specific drift.
+
 ## UNOMINDA: 2026-11-26 -> 2026-12-04 (8 days), +4.1% (market +1.0%, excess +3.1%), Rs +1,634
 
 - **History (why bought):** momentum 27, delivery 66, delivery trend 55, lower wick 13, volatility 81, size 53.

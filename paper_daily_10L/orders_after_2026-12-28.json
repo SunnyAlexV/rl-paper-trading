@@ -1,0 +1,168 @@
+{
+ "decided_after_close_of": "2026-12-28",
+ "created_utc": "2026-12-28T15:18:16.580080+00:00",
+ "orders": {
+  "63MOONS": 0.05,
+  "ADANIPORTS": 0.0,
+  "BAJAJ-AUTO": 0.0,
+  "BALRAMCHIN": 0.05,
+  "BLACKBUCK": 0.0,
+  "BSOFT": 0.05,
+  "CARBORUNIV": 0.0,
+  "COROMANDEL": 0.0,
+  "CYIENTDLM": 0.05,
+  "EMCURE": 0.0,
+  "GABRIEL": 0.0,
+  "GENUSPOWER": 0.05,
+  "GLAND": 0.05,
+  "GOODLUCK": 0.0,
+  "HONASA": 0.05,
+  "ICICIBANK": 0.05,
+  "IPCALAB": 0.05,
+  "KPRMILL": 0.0,
+  "LALPATHLAB": 0.0,
+  "LGEINDIA": 0.0,
+  "NAZARA": 0.05,
+  "PAYTM": 0.05,
+  "PVRINOX": 0.05,
+  "SAILIFE": 0.05,
+  "SAMMAANCAP": 0.05,
+  "SGLTL": 0.0,
+  "SHYAMMETL": 0.05,
+  "SYNGENE": 0.0,
+  "TATACOMM": 0.05,
+  "TFCILTD": 0.05,
+  "THELEELA": 0.05,
+  "TIPSMUSIC": 0.05,
+  "WHIRLPOOL": 0.05
+ },
+ "fills_today": [
+  {
+   "symbol": "BLACKBUCK",
+   "side": "sell",
+   "qty": 8,
+   "price": 523.28,
+   "costs": 19.5
+  },
+  {
+   "symbol": "CARBORUNIV",
+   "side": "sell",
+   "qty": 2,
+   "price": 1011.93,
+   "costs": 17.42
+  },
+  {
+   "symbol": "COROMANDEL",
+   "side": "sell",
+   "qty": 2,
+   "price": 2061.14,
+   "costs": 19.49
+  },
+  {
+   "symbol": "EMCURE",
+   "side": "sell",
+   "qty": 1,
+   "price": 2234.48,
+   "costs": 17.42
+  },
+  {
+   "symbol": "FSL",
+   "side": "sell",
+   "qty": 174,
+   "price": 292.66,
+   "costs": 68.24
+  },
+  {
+   "symbol": "GLAND",
+   "side": "sell",
+   "qty": 14,
+   "price": 3360.82,
+   "costs": 64.1
+  },
+  {
+   "symbol": "GOODLUCK",
+   "side": "sell",
+   "qty": 9,
+   "price": 529.4,
+   "costs": 20.52
+  },
+  {
+   "symbol": "HONASA",
+   "side": "sell",
+   "qty": 9,
+   "price": 576.38,
+   "costs": 20.53
+  },
+  {
+   "symbol": "INDIANB",
+   "side": "sell",
+   "qty": 55,
+   "price": 868.67,
+   "costs": 65.13
+  },
+  {
+   "symbol": "IPCALAB",
+   "side": "sell",
+   "qty": 1,
+   "price": 1795.04,
+   "costs": 17.41
+  },
+  {
+   "symbol": "KPRMILL",
+   "side": "sell",
+   "qty": 3,
+   "price": 1229.61,
+   "costs": 19.48
+  },
+  {
+   "symbol": "LALPATHLAB",
+   "side": "sell",
+   "qty": 1,
+   "price": 1940.16,
+   "costs": 17.41
+  },
+  {
+   "symbol": "NAZARA",
+   "side": "sell",
+   "qty": 2,
+   "price": 373.95,
+   "costs": 16.37
+  },
+  {
+   "symbol": "TATACOMM",
+   "side": "sell",
+   "qty": 1,
+   "price": 1715.67,
+   "costs": 17.4
+  },
+  {
+   "symbol": "THELEELA",
+   "side": "sell",
+   "qty": 10,
+   "price": 742.16,
+   "costs": 22.62
+  },
+  {
+   "symbol": "GABRIEL",
+   "side": "buy",
+   "qty": 33,
+   "price": 1407.05,
+   "costs": 54.7
+  },
+  {
+   "symbol": "SGLTL",
+   "side": "buy",
+   "qty": 83,
+   "price": 569.42,
+   "costs": 55.86
+  },
+  {
+   "symbol": "SYNGENE",
+   "side": "buy",
+   "qty": 106,
+   "price": 447.94,
+   "costs": 55.9
+  }
+ ],
+ "nav": 948557.3586866606
+}

@@ -13,7 +13,7 @@ _Newest first. Symptoms are percentiles in the universe (0 = lowest, 100 = highe
 
 - **History (why bought):** momentum 82, delivery 82, delivery trend nan, lower wick 29, volatility 96, size nan.
 - **Course:** worst point -9.2%, best point +2.3%.
-- **What changed by the exit:** momentum 82 -> 70; delivery 82 -> 81; delivery trend n/a.
+- **What changed by the exit:** momentum 82 -> 71; delivery 82 -> 81; delivery trend n/a.
 - **Diagnosis:** stock-specific drift.
 
 ## VINCOFE: 2026-11-11 -> 2026-12-02 (21 days), -4.5% (market -0.2%, excess -4.3%), Rs -190

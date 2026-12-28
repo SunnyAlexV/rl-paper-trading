@@ -2,11 +2,18 @@
 
 _Newest first. Symptoms are percentiles in the universe (0 = lowest, 100 = highest), read at the close before each decision._
 
+## SGMART: 2026-11-17 -> 2026-12-28 (41 days), -18.4% (market -1.7%, excess -16.7%), Rs -12,265
+
+- **History (why bought):** momentum 95, delivery 66, delivery trend 77, lower wick 26, volatility 75, size 2.
+- **Course:** worst point -25.1%, best point +8.0%; **a stock-specific crash day** while the market was calm.
+- **What changed by the exit:** return 20d 99 -> 18; delivery trend 77 -> 8; lower wick 26 -> 63.
+- **Diagnosis:** stock-specific crash.
+
 ## KRN: 2026-11-17 -> 2026-12-03 (16 days), +5.3% (market +0.4%, excess +4.9%), Rs +3,543
 
 - **History (why bought):** momentum 81, delivery 80, delivery trend nan, lower wick 6, volatility 93, size nan.
 - **Course:** worst point -0.3%, best point +11.3%.
-- **What changed by the exit:** momentum 81 -> 70; delivery 80 -> 81; delivery trend n/a.
+- **What changed by the exit:** momentum 81 -> 71; delivery 80 -> 81; delivery trend n/a.
 - **Diagnosis:** stock-specific drift.
 
 ## MPHASIS: 2026-11-17 -> 2026-12-03 (16 days), -0.1% (market +0.4%, excess -0.5%), Rs -88
