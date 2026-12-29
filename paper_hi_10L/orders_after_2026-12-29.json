@@ -1,0 +1,130 @@
+{
+ "decided_after_close_of": "2026-12-29",
+ "created_utc": "2026-12-29T15:18:33.333760+00:00",
+ "orders": {
+  "IPCALAB": 0.0,
+  "LEMONTREE": 0.043851965747035315
+ },
+ "fills_today": [
+  {
+   "symbol": "BAJAJ-AUTO",
+   "side": "sell",
+   "qty": 4,
+   "price": 10367.68,
+   "costs": 57.89
+  },
+  {
+   "symbol": "CIPLA",
+   "side": "sell",
+   "qty": 28,
+   "price": 1544.49,
+   "costs": 59.96
+  },
+  {
+   "symbol": "COROMANDEL",
+   "side": "sell",
+   "qty": 18,
+   "price": 2088.58,
+   "costs": 54.75
+  },
+  {
+   "symbol": "INDGN",
+   "side": "sell",
+   "qty": 61,
+   "price": 706.54,
+   "costs": 59.95
+  },
+  {
+   "symbol": "INDIANB",
+   "side": "sell",
+   "qty": 42,
+   "price": 871.69,
+   "costs": 53.71
+  },
+  {
+   "symbol": "LALPATHLAB",
+   "side": "sell",
+   "qty": 20,
+   "price": 1933.63,
+   "costs": 55.79
+  },
+  {
+   "symbol": "LGEINDIA",
+   "side": "sell",
+   "qty": 23,
+   "price": 1625.97,
+   "costs": 53.74
+  },
+  {
+   "symbol": "SAGILITY",
+   "side": "sell",
+   "qty": 924,
+   "price": 40.06,
+   "costs": 53.72
+  },
+  {
+   "symbol": "BALRAMCHIN",
+   "side": "buy",
+   "qty": 55,
+   "price": 641.29,
+   "costs": 41.61
+  },
+  {
+   "symbol": "BSOFT",
+   "side": "buy",
+   "qty": 136,
+   "price": 261.53,
+   "costs": 42.67
+  },
+  {
+   "symbol": "CYIENTDLM",
+   "side": "buy",
+   "qty": 56,
+   "price": 631.54,
+   "costs": 41.63
+  },
+  {
+   "symbol": "GENUSPOWER",
+   "side": "buy",
+   "qty": 164,
+   "price": 216.78,
+   "costs": 42.66
+  },
+  {
+   "symbol": "PAYTM",
+   "side": "buy",
+   "qty": 22,
+   "price": 1611.38,
+   "costs": 41.64
+  },
+  {
+   "symbol": "SAMMAANCAP",
+   "side": "buy",
+   "qty": 303,
+   "price": 117.08,
+   "costs": 41.65
+  },
+  {
+   "symbol": "SHYAMMETL",
+   "side": "buy",
+   "qty": 28,
+   "price": 1254.22,
+   "costs": 41.58
+  },
+  {
+   "symbol": "TFCILTD",
+   "side": "buy",
+   "qty": 220,
+   "price": 161.56,
+   "costs": 42.66
+  },
+  {
+   "symbol": "WHIRLPOOL",
+   "side": "buy",
+   "qty": 47,
+   "price": 746.78,
+   "costs": 41.58
+  }
+ ],
+ "nav": 969249.1191743793
+}

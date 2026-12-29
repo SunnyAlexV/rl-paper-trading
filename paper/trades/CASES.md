@@ -2,6 +2,27 @@
 
 _Newest first. Symptoms are percentiles in the universe (0 = lowest, 100 = highest), read at the close before each decision._
 
+## COROMANDEL: 2026-12-03 -> 2026-12-29 (26 days), +7.4% (market -2.5%, excess +9.9%), Rs +285
+
+- **History (why bought):** momentum 18, delivery 88, delivery trend 10, lower wick 55, volatility 55, size 10.
+- **Course:** worst point -0.4%, best point +8.2%.
+- **What changed by the exit:** lower wick 55 -> 83; delivery 88 -> 72; delivery trend 10 -> 1.
+- **Diagnosis:** winner.
+
+## INDIANB: 2026-12-03 -> 2026-12-29 (26 days), -6.3% (market -2.5%, excess -3.8%), Rs -292
+
+- **History (why bought):** momentum 52, delivery 61, delivery trend 90, lower wick 13, volatility 30, size 63.
+- **Course:** worst point -6.4%, best point +2.6%.
+- **What changed by the exit:** delivery trend 90 -> 48; volatility 30 -> 62; return 20d 54 -> 28.
+- **Diagnosis:** stock-specific drift.
+
+## INDGN: 2026-11-26 -> 2026-12-29 (33 days), +7.0% (market -1.4%, excess +8.4%), Rs +416
+
+- **History (why bought):** momentum 65, delivery 88, delivery trend 94, lower wick 46, volatility 55, size 5.
+- **Course:** worst point +0.0%, best point +10.2%.
+- **What changed by the exit:** delivery trend 94 -> 42; return 20d 55 -> 81; volatility 55 -> 42.
+- **Diagnosis:** winner.
+
 ## KAJARIACER: 2026-11-03 -> 2026-12-03 (30 days), +7.7% (market +4.9%, excess +2.8%), Rs +353
 
 - **History (why bought):** momentum 45, delivery 92, delivery trend 76, lower wick 40, volatility 4, size 16.

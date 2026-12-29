@@ -2,6 +2,27 @@
 
 _Newest first. Symptoms are percentiles in the universe (0 = lowest, 100 = highest), read at the close before each decision._
 
+## INDGN: 2026-11-17 -> 2026-12-29 (42 days), +7.7% (market -2.1%, excess +9.8%), Rs +3,824
+
+- **History (why bought):** momentum 58, delivery 88, delivery trend 98, lower wick 48, volatility 60, size 5.
+- **Course:** worst point -0.5%, best point +11.7%.
+- **What changed by the exit:** delivery trend 98 -> 42; volatility 60 -> 42; lower wick 48 -> 35.
+- **Diagnosis:** winner.
+
+## INDIANB: 2026-11-17 -> 2026-12-29 (42 days), -6.6% (market -2.1%, excess -4.5%), Rs -3,265
+
+- **History (why bought):** momentum 42, delivery 54, delivery trend 68, lower wick 54, volatility 11, size 62.
+- **Course:** worst point -9.4%, best point +2.7%.
+- **What changed by the exit:** return 20d 85 -> 28; volatility 11 -> 62; lower wick 54 -> 28.
+- **Diagnosis:** stock-specific drift.
+
+## JUBLFOOD: 2026-11-17 -> 2026-12-29 (42 days), -5.1% (market -2.1%, excess -3.0%), Rs -2,565
+
+- **History (why bought):** momentum 10, delivery 37, delivery trend 91, lower wick 60, volatility 48, size 51.
+- **Course:** worst point -5.3%, best point +0.6%.
+- **What changed by the exit:** delivery trend 91 -> 62; lower wick 60 -> 48; volatility 48 -> 40.
+- **Diagnosis:** stock-specific drift.
+
 ## KRN: 2026-11-17 -> 2026-12-03 (16 days), +5.3% (market +0.4%, excess +4.9%), Rs +2,669
 
 - **History (why bought):** momentum 81, delivery 80, delivery trend nan, lower wick 6, volatility 93, size nan.

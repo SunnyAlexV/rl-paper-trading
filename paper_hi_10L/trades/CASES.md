@@ -2,6 +2,62 @@
 
 _Newest first. Symptoms are percentiles in the universe (0 = lowest, 100 = highest), read at the close before each decision._
 
+## COROMANDEL: 2026-12-28 -> 2026-12-29 (1 days), +0.9% (market -0.4%, excess +1.3%), Rs +349
+
+- **History (why bought):** momentum 17, delivery 72, delivery trend 1, lower wick 89, volatility 45, size 12.
+- **Course:** worst point -1.2%, best point +0.0%.
+- **What changed by the exit:** lower wick 89 -> 83; size 12 -> 15; momentum 17 -> 18.
+- **Diagnosis:** stock-specific drift.
+
+## LGEINDIA: 2026-11-23 -> 2026-12-29 (36 days), -6.9% (market -1.1%, excess -5.8%), Rs -2,750
+
+- **History (why bought):** momentum 49, delivery 88, delivery trend 56, lower wick 1, volatility 30, size 50.
+- **Course:** worst point -8.8%, best point +2.3%.
+- **What changed by the exit:** lower wick 1 -> 56; return 20d 45 -> 22; volatility 30 -> 46.
+- **Diagnosis:** stock-specific drift.
+
+## BAJAJ-AUTO: 2026-11-19 -> 2026-12-29 (40 days), -1.1% (market -2.2%, excess +1.1%), Rs -454
+
+- **History (why bought):** momentum 64, delivery 76, delivery trend 87, lower wick 93, volatility 2, size 90.
+- **Course:** worst point -7.3%, best point +0.5%.
+- **What changed by the exit:** delivery trend 87 -> 58; volatility 2 -> 21; lower wick 93 -> 84.
+- **Diagnosis:** market-driven.
+
+## CIPLA: 2026-11-17 -> 2026-12-29 (42 days), +10.8% (market -2.1%, excess +12.9%), Rs +4,206
+
+- **History (why bought):** momentum 27, delivery 88, delivery trend 88, lower wick 91, volatility 0, size 70.
+- **Course:** worst point +0.0%, best point +14.5%.
+- **What changed by the exit:** lower wick 91 -> 20; volatility 0 -> 47; delivery trend 88 -> 55.
+- **Diagnosis:** winner.
+
+## INDGN: 2026-11-17 -> 2026-12-29 (42 days), +7.7% (market -2.1%, excess +9.8%), Rs +3,069
+
+- **History (why bought):** momentum 58, delivery 88, delivery trend 98, lower wick 48, volatility 60, size 5.
+- **Course:** worst point -0.5%, best point +11.7%.
+- **What changed by the exit:** delivery trend 98 -> 42; volatility 60 -> 42; lower wick 48 -> 35.
+- **Diagnosis:** winner.
+
+## INDIANB: 2026-11-17 -> 2026-12-29 (42 days), -6.6% (market -2.1%, excess -4.5%), Rs -2,590
+
+- **History (why bought):** momentum 42, delivery 54, delivery trend 68, lower wick 54, volatility 11, size 62.
+- **Course:** worst point -9.4%, best point +2.7%.
+- **What changed by the exit:** return 20d 85 -> 28; volatility 11 -> 62; lower wick 54 -> 28.
+- **Diagnosis:** stock-specific drift.
+
+## LALPATHLAB: 2026-11-17 -> 2026-12-29 (42 days), -3.5% (market -2.1%, excess -1.4%), Rs -1,398
+
+- **History (why bought):** momentum 67, delivery 87, delivery trend 96, lower wick 77, volatility 15, size 37.
+- **Course:** worst point -2.2%, best point +3.3%.
+- **What changed by the exit:** lower wick 77 -> 17; delivery trend 96 -> 75; return 20d 67 -> 50.
+- **Diagnosis:** market-driven.
+
+## SAGILITY: 2026-11-17 -> 2026-12-29 (42 days), -7.7% (market -2.1%, excess -5.6%), Rs -3,076
+
+- **History (why bought):** momentum 31, delivery 46, delivery trend 97, lower wick 80, volatility 39, size 50.
+- **Course:** worst point -8.9%, best point +7.3%.
+- **What changed by the exit:** volatility 39 -> 63; return 20d 23 -> 6; delivery 46 -> 60.
+- **Diagnosis:** stock-specific drift.
+
 ## PAISALO: 2026-11-30 -> 2026-12-28 (28 days), +2.1% (market -2.3%, excess +4.4%), Rs +834
 
 - **History (why bought):** momentum 97, delivery 26, delivery trend 87, lower wick 97, volatility 8, size 56.
