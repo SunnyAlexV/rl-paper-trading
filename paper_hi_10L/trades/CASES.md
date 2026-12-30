@@ -2,6 +2,13 @@
 
 _Newest first. Symptoms are percentiles in the universe (0 = lowest, 100 = highest), read at the close before each decision._
 
+## IPCALAB: 2026-12-02 -> 2026-12-30 (28 days), +3.4% (market -3.9%, excess +7.3%), Rs +1,355
+
+- **History (why bought):** momentum 77, delivery 88, delivery trend 94, lower wick 28, volatility 1, size 36.
+- **Course:** worst point -2.9%, best point +3.5%.
+- **What changed by the exit:** return 20d 4 -> 76; volatility 1 -> 64; lower wick 28 -> 46.
+- **Diagnosis:** winner.
+
 ## COROMANDEL: 2026-12-28 -> 2026-12-29 (1 days), +0.9% (market -0.4%, excess +1.3%), Rs +349
 
 - **History (why bought):** momentum 17, delivery 72, delivery trend 1, lower wick 89, volatility 45, size 12.

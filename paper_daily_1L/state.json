@@ -1,5 +1,5 @@
 {
- "cash": 11058.570677215484,
+ "cash": 7442.95742533143,
  "shares": {
   "TATACOMM": 2,
   "THELEELA": 6,
@@ -8,20 +8,20 @@
   "IIFLSEC": 14,
   "NAZARA": 12,
   "GLAND": 1,
-  "IPCALAB": 2,
-  "63MOONS": 5,
   "BALRAMCHIN": 7,
   "BSOFT": 17,
   "CYIENTDLM": 7,
-  "GENUSPOWER": 21,
-  "ICICIBANK": 2,
-  "PAYTM": 2,
   "SAILIFE": 2,
-  "SAMMAANCAP": 40,
+  "SAMMAANCAP": 38,
   "SHYAMMETL": 3,
   "TFCILTD": 29,
   "TIPSMUSIC": 6,
-  "WHIRLPOOL": 6
+  "WHIRLPOOL": 6,
+  "EMAMILTD": 10,
+  "ITCHOTELS": 23,
+  "LEMONTREE": 41,
+  "NCC": 42,
+  "RATNAVEER": 20
  },
  "lots": {
   "TATACOMM": [
@@ -83,20 +83,6 @@
     3472.868859267781
    ]
   ],
-  "IPCALAB": [
-   [
-    "2026-12-04",
-    2,
-    1832.1185181247934
-   ]
-  ],
-  "63MOONS": [
-   [
-    "2026-12-29",
-    5,
-    828.4970368892393
-   ]
-  ],
   "BALRAMCHIN": [
    [
     "2026-12-29",
@@ -118,27 +104,6 @@
     631.393183973523
    ]
   ],
-  "GENUSPOWER": [
-   [
-    "2026-12-29",
-    21,
-    216.74069499681517
-   ]
-  ],
-  "ICICIBANK": [
-   [
-    "2026-12-29",
-    2,
-    1650.427015093311
-   ]
-  ],
-  "PAYTM": [
-   [
-    "2026-12-29",
-    2,
-    1611.3274748169915
-   ]
-  ],
   "SAILIFE": [
    [
     "2026-12-29",
@@ -149,7 +114,7 @@
   "SAMMAANCAP": [
    [
     "2026-12-29",
-    40,
+    38,
     117.0645522273492
    ]
   ],
@@ -180,6 +145,41 @@
     6,
     746.5959029394028
    ]
+  ],
+  "EMAMILTD": [
+   [
+    "2026-12-30",
+    10,
+    427.37400248813105
+   ]
+  ],
+  "ITCHOTELS": [
+   [
+    "2026-12-30",
+    23,
+    197.58832966905936
+   ]
+  ],
+  "LEMONTREE": [
+   [
+    "2026-12-30",
+    41,
+    112.56583116578527
+   ]
+  ],
+  "NCC": [
+   [
+    "2026-12-30",
+    42,
+    111.1230353638948
+   ]
+  ],
+  "RATNAVEER": [
+   [
+    "2026-12-30",
+    20,
+    228.27182765933378
+   ]
   ]
  },
  "entry": {
@@ -190,52 +190,51 @@
   "IIFLSEC": "2026-12-02",
   "NAZARA": "2026-12-03",
   "GLAND": "2026-12-04",
-  "IPCALAB": "2026-12-04",
-  "63MOONS": "2026-12-29",
   "BALRAMCHIN": "2026-12-29",
   "BSOFT": "2026-12-29",
   "CYIENTDLM": "2026-12-29",
-  "GENUSPOWER": "2026-12-29",
-  "ICICIBANK": "2026-12-29",
-  "PAYTM": "2026-12-29",
   "SAILIFE": "2026-12-29",
   "SAMMAANCAP": "2026-12-29",
   "SHYAMMETL": "2026-12-29",
   "TFCILTD": "2026-12-29",
   "TIPSMUSIC": "2026-12-29",
-  "WHIRLPOOL": "2026-12-29"
+  "WHIRLPOOL": "2026-12-29",
+  "EMAMILTD": "2026-12-30",
+  "ITCHOTELS": "2026-12-30",
+  "LEMONTREE": "2026-12-30",
+  "NCC": "2026-12-30",
+  "RATNAVEER": "2026-12-30"
  },
  "orders": {
-  "63MOONS": 0.0,
   "BALRAMCHIN": 0.05,
   "BSOFT": 0.05,
-  "CYIENTDLM": 0.05,
+  "CARBORUNIV": 0.05,
+  "CYIENTDLM": 0.0,
   "EMAMILTD": 0.05,
-  "GENUSPOWER": 0.0,
   "GLAND": 0.05,
-  "HONASA": 0.05,
-  "ICICIBANK": 0.0,
-  "IPCALAB": 0.0,
-  "ITCHOTELS": 0.05,
+  "HONASA": 0.0,
+  "ICICIBANK": 0.05,
+  "ITCHOTELS": 0.0,
   "LEMONTREE": 0.05,
   "NAZARA": 0.05,
   "NCC": 0.05,
-  "PAYTM": 0.0,
-  "PVRINOX": 0.05,
+  "PAYTM": 0.05,
+  "PVRINOX": 0.0,
   "RATNAVEER": 0.05,
   "SAILIFE": 0.05,
   "SAMMAANCAP": 0.05,
   "SHYAMMETL": 0.05,
   "TATACOMM": 0.05,
+  "TATACONSUM": 0.05,
   "TFCILTD": 0.05,
   "THELEELA": 0.05,
   "TIPSMUSIC": 0.05,
   "WHIRLPOOL": 0.05
  },
- "st": 413.9030750699832,
+ "st": 488.45524382966335,
  "lt": 0.0,
  "cf_st": [],
  "cf_lt": [],
  "fy": 2026,
- "last": "2026-12-29"
+ "last": "2026-12-30"
 }

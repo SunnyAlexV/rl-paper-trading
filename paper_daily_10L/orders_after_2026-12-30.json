@@ -1,0 +1,152 @@
+{
+ "decided_after_close_of": "2026-12-30",
+ "created_utc": "2026-12-30T15:18:36.798185+00:00",
+ "orders": {
+  "BALRAMCHIN": 0.05,
+  "BSOFT": 0.05,
+  "CARBORUNIV": 0.05,
+  "CYIENTDLM": 0.0,
+  "EMAMILTD": 0.05,
+  "GLAND": 0.05,
+  "HONASA": 0.0,
+  "ICICIBANK": 0.05,
+  "ITCHOTELS": 0.0,
+  "LEMONTREE": 0.05,
+  "NAZARA": 0.05,
+  "NCC": 0.05,
+  "PAYTM": 0.05,
+  "PVRINOX": 0.0,
+  "RATNAVEER": 0.05,
+  "SAILIFE": 0.05,
+  "SAMMAANCAP": 0.05,
+  "SHYAMMETL": 0.05,
+  "TATACOMM": 0.05,
+  "TATACONSUM": 0.05,
+  "TFCILTD": 0.05,
+  "THELEELA": 0.05,
+  "TIPSMUSIC": 0.05,
+  "WHIRLPOOL": 0.05
+ },
+ "fills_today": [
+  {
+   "symbol": "63MOONS",
+   "side": "sell",
+   "qty": 57,
+   "price": 836.3,
+   "costs": 65.12
+  },
+  {
+   "symbol": "BSOFT",
+   "side": "sell",
+   "qty": 1,
+   "price": 261.86,
+   "costs": 15.35
+  },
+  {
+   "symbol": "GENUSPOWER",
+   "side": "sell",
+   "qty": 218,
+   "price": 220.1,
+   "costs": 65.13
+  },
+  {
+   "symbol": "ICICIBANK",
+   "side": "sell",
+   "qty": 28,
+   "price": 1646.53,
+   "costs": 63.06
+  },
+  {
+   "symbol": "IPCALAB",
+   "side": "sell",
+   "qty": 26,
+   "price": 1798.68,
+   "costs": 64.09
+  },
+  {
+   "symbol": "PAYTM",
+   "side": "sell",
+   "qty": 29,
+   "price": 1625.49,
+   "costs": 64.1
+  },
+  {
+   "symbol": "SAMMAANCAP",
+   "side": "sell",
+   "qty": 15,
+   "price": 121.24,
+   "costs": 17.41
+  },
+  {
+   "symbol": "WHIRLPOOL",
+   "side": "sell",
+   "qty": 1,
+   "price": 751.75,
+   "costs": 16.37
+  },
+  {
+   "symbol": "EMAMILTD",
+   "side": "buy",
+   "qty": 110,
+   "price": 427.48,
+   "costs": 55.81
+  },
+  {
+   "symbol": "HONASA",
+   "side": "buy",
+   "qty": 1,
+   "price": 565.29,
+   "costs": 1.11
+  },
+  {
+   "symbol": "ITCHOTELS",
+   "side": "buy",
+   "qty": 239,
+   "price": 197.61,
+   "costs": 55.85
+  },
+  {
+   "symbol": "LEMONTREE",
+   "side": "buy",
+   "qty": 419,
+   "price": 112.59,
+   "costs": 55.84
+  },
+  {
+   "symbol": "NCC",
+   "side": "buy",
+   "qty": 425,
+   "price": 111.15,
+   "costs": 55.85
+  },
+  {
+   "symbol": "RATNAVEER",
+   "side": "buy",
+   "qty": 206,
+   "price": 228.3,
+   "costs": 55.81
+  },
+  {
+   "symbol": "SHYAMMETL",
+   "side": "buy",
+   "qty": 1,
+   "price": 1235.97,
+   "costs": 1.23
+  },
+  {
+   "symbol": "TFCILTD",
+   "side": "buy",
+   "qty": 8,
+   "price": 156.51,
+   "costs": 1.23
+  },
+  {
+   "symbol": "TIPSMUSIC",
+   "side": "buy",
+   "qty": 1,
+   "price": 761.21,
+   "costs": 1.14
+  }
+ ],
+ "nav": 933296.4948649195
+}

@@ -186,11 +186,20 @@
   "SAMMAANCAP": "2026-12-29",
   "TFCILTD": "2026-12-29"
  },
- "orders": null,
+ "orders": {
+  "AJANTPHARM": 0.0,
+  "ICICIBANK": 0.0480722449411734,
+  "KPRMILL": 0.0,
+  "LALPATHLAB": 0.0,
+  "LGEINDIA": 0.0,
+  "RATNAVEER": 0.0480722449411734,
+  "SAILIFE": 0.0480722449411734,
+  "WHIRLPOOL": 0.0480722449411734
+ },
  "st": -3516.016832637491,
  "lt": 0.0,
  "cf_st": [],
  "cf_lt": [],
  "fy": 2026,
- "last": "2026-12-29"
+ "last": "2026-12-30"
 }

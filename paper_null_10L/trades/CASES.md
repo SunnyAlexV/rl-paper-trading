@@ -2,6 +2,20 @@
 
 _Newest first. Symptoms are percentiles in the universe (0 = lowest, 100 = highest), read at the close before each decision._
 
+## CGPOWER: 2026-11-17 -> 2026-12-30 (43 days), -4.8% (market -3.7%, excess -1.1%), Rs -2,371
+
+- **History (why bought):** momentum 62, delivery 37, delivery trend 14, lower wick 93, volatility 52, size 83.
+- **Course:** worst point -8.3%, best point +3.4%.
+- **What changed by the exit:** delivery trend 14 -> 79; lower wick 93 -> 37; volatility 52 -> 13.
+- **Diagnosis:** market-driven.
+
+## DLF: 2026-11-17 -> 2026-12-30 (43 days), +3.1% (market -3.7%, excess +6.8%), Rs +1,539
+
+- **History (why bought):** momentum 28, delivery 63, delivery trend 46, lower wick 28, volatility 10, size 82.
+- **Course:** worst point -0.2%, best point +5.8%.
+- **What changed by the exit:** lower wick 28 -> 97; return 20d 88 -> 51; delivery trend 46 -> 78.
+- **Diagnosis:** winner.
+
 ## BHEL: 2026-11-17 -> 2026-12-29 (42 days), +5.3% (market -2.1%, excess +7.4%), Rs +2,633
 
 - **History (why bought):** momentum 89, delivery 27, delivery trend 44, lower wick 82, volatility 44, size 93.
