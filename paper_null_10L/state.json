@@ -1,5 +1,5 @@
 {
- "cash": 49851.09335025462,
+ "cash": 5.6626385930067045,
  "shares": {
   "ADANIPOWER": 244,
   "BAJFINANCE": 45,
@@ -19,7 +19,8 @@
   "UNIONBANK": 261,
   "ADANIPORTS": 27,
   "APLAPOLLO": 30,
-  "ASHOKLEY": 370
+  "ASHOKLEY": 370,
+  "GMRAIRPORT": 546
  },
  "lots": {
   "ADANIPOWER": [
@@ -154,6 +155,13 @@
     370,
     135.15578333432657
    ]
+  ],
+  "GMRAIRPORT": [
+   [
+    "2026-12-31",
+    546,
+    91.18333424489329
+   ]
   ]
  },
  "entry": {
@@ -175,15 +183,17 @@
   "UNIONBANK": "2026-12-28",
   "ADANIPORTS": "2026-12-29",
   "APLAPOLLO": "2026-12-29",
-  "ASHOKLEY": "2026-12-30"
+  "ASHOKLEY": "2026-12-30",
+  "GMRAIRPORT": "2026-12-31"
  },
  "orders": {
-  "GMRAIRPORT": 0.05055361964486116
+  "LTF": 0.0,
+  "POWERGRID": 0.047039791803508924
  },
  "st": -1279.9855754119428,
  "lt": 0.0,
  "cf_st": [],
  "cf_lt": [],
  "fy": 2026,
- "last": "2026-12-30"
+ "last": "2026-12-31"
 }

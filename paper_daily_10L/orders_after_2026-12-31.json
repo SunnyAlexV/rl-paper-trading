@@ -1,0 +1,182 @@
+{
+ "decided_after_close_of": "2026-12-31",
+ "created_utc": "2026-12-31T15:18:22.556047+00:00",
+ "orders": {
+  "BALRAMCHIN": 0.0,
+  "BSOFT": 0.0,
+  "CARBORUNIV": 0.0,
+  "DCBBANK": 0.05,
+  "EMAMILTD": 0.05,
+  "ENTERO": 0.05,
+  "GLAND": 0.05,
+  "ICICIBANK": 0.05,
+  "ITCHOTELS": 0.05,
+  "LEMONTREE": 0.0,
+  "NAZARA": 0.0,
+  "NCC": 0.05,
+  "PAYTM": 0.05,
+  "PRICOLLTD": 0.05,
+  "RATNAVEER": 0.05,
+  "SAILIFE": 0.05,
+  "SAMMAANCAP": 0.05,
+  "SGMART": 0.05,
+  "SHYAMMETL": 0.05,
+  "TATACOMM": 0.05,
+  "TATACONSUM": 0.0,
+  "TFCILTD": 0.05,
+  "THELEELA": 0.05,
+  "TIPSMUSIC": 0.05,
+  "TRENT": 0.05,
+  "WHIRLPOOL": 0.05
+ },
+ "fills_today": [
+  {
+   "symbol": "BALRAMCHIN",
+   "side": "sell",
+   "qty": 1,
+   "price": 645.11,
+   "costs": 16.36
+  },
+  {
+   "symbol": "CYIENTDLM",
+   "side": "sell",
+   "qty": 75,
+   "price": 629.43,
+   "costs": 64.11
+  },
+  {
+   "symbol": "EMAMILTD",
+   "side": "sell",
+   "qty": 2,
+   "price": 427.45,
+   "costs": 16.37
+  },
+  {
+   "symbol": "GLAND",
+   "side": "sell",
+   "qty": 1,
+   "price": 3372.47,
+   "costs": 18.47
+  },
+  {
+   "symbol": "HONASA",
+   "side": "sell",
+   "qty": 83,
+   "price": 575.61,
+   "costs": 65.13
+  },
+  {
+   "symbol": "ITCHOTELS",
+   "side": "sell",
+   "qty": 239,
+   "price": 200.87,
+   "costs": 65.14
+  },
+  {
+   "symbol": "LEMONTREE",
+   "side": "sell",
+   "qty": 8,
+   "price": 112.94,
+   "costs": 16.37
+  },
+  {
+   "symbol": "NAZARA",
+   "side": "sell",
+   "qty": 1,
+   "price": 369.81,
+   "costs": 15.35
+  },
+  {
+   "symbol": "PVRINOX",
+   "side": "sell",
+   "qty": 29,
+   "price": 1616.36,
+   "costs": 64.09
+  },
+  {
+   "symbol": "SAILIFE",
+   "side": "sell",
+   "qty": 1,
+   "price": 2242.59,
+   "costs": 17.42
+  },
+  {
+   "symbol": "SHYAMMETL",
+   "side": "sell",
+   "qty": 1,
+   "price": 1247.82,
+   "costs": 16.39
+  },
+  {
+   "symbol": "THELEELA",
+   "side": "sell",
+   "qty": 1,
+   "price": 774.59,
+   "costs": 16.37
+  },
+  {
+   "symbol": "TIPSMUSIC",
+   "side": "sell",
+   "qty": 1,
+   "price": 759.59,
+   "costs": 16.37
+  },
+  {
+   "symbol": "CARBORUNIV",
+   "side": "buy",
+   "qty": 46,
+   "price": 1002.52,
+   "costs": 54.64
+  },
+  {
+   "symbol": "ICICIBANK",
+   "side": "buy",
+   "qty": 28,
+   "price": 1622.36,
+   "costs": 53.51
+  },
+  {
+   "symbol": "NCC",
+   "side": "buy",
+   "qty": 8,
+   "price": 107.48,
+   "costs": 1.16
+  },
+  {
+   "symbol": "PAYTM",
+   "side": "buy",
+   "qty": 27,
+   "price": 1688.52,
+   "costs": 54.54
+  },
+  {
+   "symbol": "RATNAVEER",
+   "side": "buy",
+   "qty": 8,
+   "price": 216.87,
+   "costs": 2.33
+  },
+  {
+   "symbol": "TATACOMM",
+   "side": "buy",
+   "qty": 1,
+   "price": 1646.79,
+   "costs": 2.31
+  },
+  {
+   "symbol": "TATACONSUM",
+   "side": "buy",
+   "qty": 43,
+   "price": 1070.62,
+   "costs": 54.63
+  },
+  {
+   "symbol": "TFCILTD",
+   "side": "buy",
+   "qty": 68,
+   "price": 126.04,
+   "costs": 10.61
+  }
+ ],
+ "nav": 926538.0108091502
+}

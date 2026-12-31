@@ -1,0 +1,119 @@
+{
+ "decided_after_close_of": "2026-12-31",
+ "created_utc": "2026-12-31T15:18:25.146359+00:00",
+ "orders": {
+  "BALRAMCHIN": 0.0,
+  "BSOFT": 0.0,
+  "CARBORUNIV": 0.0,
+  "DCBBANK": 0.05,
+  "EMAMILTD": 0.05,
+  "ENTERO": 0.05,
+  "GLAND": 0.05,
+  "ICICIBANK": 0.05,
+  "ITCHOTELS": 0.05,
+  "LEMONTREE": 0.0,
+  "NAZARA": 0.0,
+  "NCC": 0.05,
+  "PAYTM": 0.05,
+  "PRICOLLTD": 0.05,
+  "RATNAVEER": 0.05,
+  "SAILIFE": 0.05,
+  "SAMMAANCAP": 0.05,
+  "SGMART": 0.05,
+  "SHYAMMETL": 0.05,
+  "TATACOMM": 0.05,
+  "TATACONSUM": 0.0,
+  "TFCILTD": 0.05,
+  "THELEELA": 0.05,
+  "TIPSMUSIC": 0.05,
+  "TRENT": 0.05,
+  "WHIRLPOOL": 0.05
+ },
+ "fills_today": [
+  {
+   "symbol": "CYIENTDLM",
+   "side": "sell",
+   "qty": 7,
+   "price": 629.61,
+   "costs": 19.5
+  },
+  {
+   "symbol": "HONASA",
+   "side": "sell",
+   "qty": 8,
+   "price": 575.68,
+   "costs": 20.51
+  },
+  {
+   "symbol": "ITCHOTELS",
+   "side": "sell",
+   "qty": 23,
+   "price": 200.89,
+   "costs": 20.51
+  },
+  {
+   "symbol": "LEMONTREE",
+   "side": "sell",
+   "qty": 1,
+   "price": 112.94,
+   "costs": 15.34
+  },
+  {
+   "symbol": "PVRINOX",
+   "side": "sell",
+   "qty": 2,
+   "price": 1616.53,
+   "costs": 18.46
+  },
+  {
+   "symbol": "THELEELA",
+   "side": "sell",
+   "qty": 1,
+   "price": 774.59,
+   "costs": 16.37
+  },
+  {
+   "symbol": "CARBORUNIV",
+   "side": "buy",
+   "qty": 4,
+   "price": 1002.3,
+   "costs": 4.75
+  },
+  {
+   "symbol": "ICICIBANK",
+   "side": "buy",
+   "qty": 2,
+   "price": 1622.32,
+   "costs": 3.61
+  },
+  {
+   "symbol": "PAYTM",
+   "side": "buy",
+   "qty": 2,
+   "price": 1688.45,
+   "costs": 3.63
+  },
+  {
+   "symbol": "RATNAVEER",
+   "side": "buy",
+   "qty": 1,
+   "price": 216.86,
+   "costs": 0.04
+  },
+  {
+   "symbol": "TATACONSUM",
+   "side": "buy",
+   "qty": 4,
+   "price": 1070.51,
+   "costs": 4.8
+  },
+  {
+   "symbol": "TFCILTD",
+   "side": "buy",
+   "qty": 7,
+   "price": 126.03,
+   "costs": 1.17
+  }
+ ],
+ "nav": 91632.71306140609
+}

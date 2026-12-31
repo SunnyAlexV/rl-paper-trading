@@ -1,0 +1,76 @@
+{
+ "decided_after_close_of": "2026-12-31",
+ "created_utc": "2026-12-31T15:18:28.228477+00:00",
+ "orders": {
+  "BLACKBUCK": 0.0,
+  "EMAMILTD": 0.04215953670544276,
+  "GOODLUCK": 0.0,
+  "TIPSMUSIC": 0.04215953670544276
+ },
+ "fills_today": [
+  {
+   "symbol": "ADANIPORTS",
+   "side": "sell",
+   "qty": 20,
+   "price": 1825.42,
+   "costs": 53.71
+  },
+  {
+   "symbol": "AJANTPHARM",
+   "side": "sell",
+   "qty": 11,
+   "price": 3324.31,
+   "costs": 53.71
+  },
+  {
+   "symbol": "CYIENTDLM",
+   "side": "sell",
+   "qty": 56,
+   "price": 629.47,
+   "costs": 51.66
+  },
+  {
+   "symbol": "KPRMILL",
+   "side": "sell",
+   "qty": 33,
+   "price": 1216.55,
+   "costs": 56.84
+  },
+  {
+   "symbol": "ICICIBANK",
+   "side": "buy",
+   "qty": 23,
+   "price": 1622.36,
+   "costs": 43.99
+  },
+  {
+   "symbol": "NCC",
+   "side": "buy",
+   "qty": 356,
+   "price": 107.51,
+   "costs": 45.17
+  },
+  {
+   "symbol": "RATNAVEER",
+   "side": "buy",
+   "qty": 176,
+   "price": 216.91,
+   "costs": 45.15
+  },
+  {
+   "symbol": "SAILIFE",
+   "side": "buy",
+   "qty": 17,
+   "price": 2243.97,
+   "costs": 45.15
+  },
+  {
+   "symbol": "TATACONSUM",
+   "side": "buy",
+   "qty": 35,
+   "price": 1070.6,
+   "costs": 44.02
+  }
+ ],
+ "nav": 954068.065231212
+}

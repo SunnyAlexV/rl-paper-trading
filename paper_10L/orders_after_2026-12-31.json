@@ -1,0 +1,69 @@
+{
+ "decided_after_close_of": "2026-12-31",
+ "created_utc": "2026-12-31T15:18:19.865873+00:00",
+ "orders": {
+  "CIPLA": 0.0,
+  "SAGILITY": 0.0,
+  "SHYAMMETL": 0.050678877080295226,
+  "TIPSMUSIC": 0.050678877080295226
+ },
+ "fills_today": [
+  {
+   "symbol": "AJANTPHARM",
+   "side": "sell",
+   "qty": 14,
+   "price": 3324.21,
+   "costs": 64.08
+  },
+  {
+   "symbol": "KPRMILL",
+   "side": "sell",
+   "qty": 42,
+   "price": 1216.52,
+   "costs": 68.25
+  },
+  {
+   "symbol": "LALPATHLAB",
+   "side": "sell",
+   "qty": 25,
+   "price": 1963.25,
+   "costs": 66.18
+  },
+  {
+   "symbol": "LGEINDIA",
+   "side": "sell",
+   "qty": 28,
+   "price": 1642.32,
+   "costs": 63.06
+  },
+  {
+   "symbol": "ICICIBANK",
+   "side": "buy",
+   "qty": 29,
+   "price": 1622.36,
+   "costs": 55.82
+  },
+  {
+   "symbol": "RATNAVEER",
+   "side": "buy",
+   "qty": 222,
+   "price": 216.91,
+   "costs": 57.02
+  },
+  {
+   "symbol": "SAILIFE",
+   "side": "buy",
+   "qty": 21,
+   "price": 2243.99,
+   "costs": 55.83
+  },
+  {
+   "symbol": "WHIRLPOOL",
+   "side": "buy",
+   "qty": 65,
+   "price": 743.24,
+   "costs": 57.05
+  }
+ ],
+ "nav": 1001259.2376619611
+}

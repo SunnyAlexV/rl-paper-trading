@@ -2,6 +2,34 @@
 
 _Newest first. Symptoms are percentiles in the universe (0 = lowest, 100 = highest), read at the close before each decision._
 
+## KPRMILL: 2026-12-02 -> 2026-12-31 (29 days), +0.1% (market -3.1%, excess +3.2%), Rs +2
+
+- **History (why bought):** momentum 48, delivery 61, delivery trend 99, lower wick 27, volatility 13, size 8.
+- **Course:** worst point +0.0%, best point +5.2%.
+- **What changed by the exit:** lower wick 27 -> 97; delivery trend 99 -> 67; return 20d 51 -> 78.
+- **Diagnosis:** stock-specific drift.
+
+## LGEINDIA: 2026-11-23 -> 2026-12-31 (38 days), -6.2% (market -1.8%, excess -4.4%), Rs -322
+
+- **History (why bought):** momentum 49, delivery 88, delivery trend 56, lower wick 1, volatility 30, size 50.
+- **Course:** worst point -8.8%, best point +2.3%.
+- **What changed by the exit:** lower wick 1 -> 43; volatility 30 -> 51; momentum 49 -> 55.
+- **Diagnosis:** stock-specific drift.
+
+## AJANTPHARM: 2026-11-03 -> 2026-12-31 (58 days), -4.0% (market +1.5%, excess -5.5%), Rs -139
+
+- **History (why bought):** momentum 81, delivery 69, delivery trend 80, lower wick 39, volatility 27, size 23.
+- **Course:** worst point -1.7%, best point +1.9%.
+- **What changed by the exit:** return 20d 41 -> 72; lower wick 39 -> 17; delivery 69 -> 90.
+- **Diagnosis:** stock-specific drift.
+
+## LALPATHLAB: 2026-11-03 -> 2026-12-31 (58 days), +3.3% (market +1.5%, excess +1.8%), Rs +126
+
+- **History (why bought):** momentum 71, delivery 87, delivery trend 97, lower wick 83, volatility 9, size 36.
+- **Course:** worst point +0.0%, best point +6.2%.
+- **What changed by the exit:** lower wick 83 -> 26; return 20d 37 -> 66; delivery trend 97 -> 76.
+- **Diagnosis:** stock-specific drift.
+
 ## COROMANDEL: 2026-12-03 -> 2026-12-29 (26 days), +7.4% (market -2.5%, excess +9.9%), Rs +285
 
 - **History (why bought):** momentum 18, delivery 88, delivery trend 10, lower wick 55, volatility 55, size 10.

@@ -2,6 +2,34 @@
 
 _Newest first. Symptoms are percentiles in the universe (0 = lowest, 100 = highest), read at the close before each decision._
 
+## CYIENTDLM: 2026-12-29 -> 2026-12-31 (2 days), -0.6% (market -0.8%, excess +0.2%), Rs -209
+
+- **History (why bought):** momentum 91, delivery 33, delivery trend 91, lower wick 4, volatility 99, size 35.
+- **Course:** worst point +0.0%, best point +5.1%.
+- **What changed by the exit:** return 20d 34 -> 2; delivery trend 91 -> 78; lower wick 4 -> 15.
+- **Diagnosis:** market-driven.
+
+## KPRMILL: 2026-12-02 -> 2026-12-31 (29 days), +0.6% (market -3.1%, excess +3.7%), Rs +246
+
+- **History (why bought):** momentum 48, delivery 61, delivery trend 99, lower wick 27, volatility 13, size 8.
+- **Course:** worst point +0.0%, best point +5.2%.
+- **What changed by the exit:** lower wick 27 -> 97; delivery trend 99 -> 67; return 20d 51 -> 78.
+- **Diagnosis:** stock-specific drift.
+
+## ADANIPORTS: 2026-11-30 -> 2026-12-31 (31 days), -3.9% (market -3.4%, excess -0.5%), Rs -1,488
+
+- **History (why bought):** momentum 66, delivery 92, delivery trend 72, lower wick 98, volatility 27, size 93.
+- **Course:** worst point -3.1%, best point +3.7%.
+- **What changed by the exit:** lower wick 98 -> 36; volatility 27 -> 5; delivery trend 72 -> 57.
+- **Diagnosis:** market-driven.
+
+## AJANTPHARM: 2026-11-17 -> 2026-12-31 (44 days), -1.4% (market -2.9%, excess +1.5%), Rs -531
+
+- **History (why bought):** momentum 69, delivery 75, delivery trend 89, lower wick 37, volatility 8, size 22.
+- **Course:** worst point -1.5%, best point +2.2%.
+- **What changed by the exit:** return 20d 42 -> 72; lower wick 37 -> 17; delivery 75 -> 90.
+- **Diagnosis:** market-driven.
+
 ## IPCALAB: 2026-12-02 -> 2026-12-30 (28 days), +3.4% (market -3.9%, excess +7.3%), Rs +1,355
 
 - **History (why bought):** momentum 77, delivery 88, delivery trend 94, lower wick 28, volatility 1, size 36.
