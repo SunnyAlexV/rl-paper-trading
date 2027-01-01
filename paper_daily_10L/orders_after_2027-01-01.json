@@ -1,0 +1,177 @@
+{
+ "decided_after_close_of": "2027-01-01",
+ "created_utc": "2027-01-01T15:18:56.342005+00:00",
+ "orders": {
+  "ADANIPORTS": 0.05,
+  "ANURAS": 0.05,
+  "APOLLOTYRE": 0.05,
+  "BSOFT": 0.05,
+  "DCBBANK": 0.0,
+  "EMAMILTD": 0.0,
+  "ENTERO": 0.0,
+  "FSL": 0.05,
+  "GLAND": 0.05,
+  "ICICIBANK": 0.05,
+  "ITCHOTELS": 0.0,
+  "LOTUSDEV": 0.05,
+  "NCC": 0.0,
+  "PAYTM": 0.05,
+  "PRICOLLTD": 0.0,
+  "RATNAVEER": 0.05,
+  "SAILIFE": 0.05,
+  "SAMMAANCAP": 0.0,
+  "SAREGAMA": 0.05,
+  "SGLTL": 0.05,
+  "SGMART": 0.05,
+  "SHYAMMETL": 0.05,
+  "TATACOMM": 0.05,
+  "TFCILTD": 0.05,
+  "THELEELA": 0.05,
+  "TIPSMUSIC": 0.05,
+  "TRENT": 0.05,
+  "WHIRLPOOL": 0.0
+ },
+ "fills_today": [
+  {
+   "symbol": "BALRAMCHIN",
+   "side": "sell",
+   "qty": 71,
+   "price": 676.62,
+   "costs": 65.14
+  },
+  {
+   "symbol": "BSOFT",
+   "side": "sell",
+   "qty": 179,
+   "price": 259.82,
+   "costs": 64.08
+  },
+  {
+   "symbol": "CARBORUNIV",
+   "side": "sell",
+   "qty": 46,
+   "price": 1039.52,
+   "costs": 65.13
+  },
+  {
+   "symbol": "EMAMILTD",
+   "side": "sell",
+   "qty": 3,
+   "price": 436.54,
+   "costs": 16.39
+  },
+  {
+   "symbol": "ICICIBANK",
+   "side": "sell",
+   "qty": 1,
+   "price": 1625.58,
+   "costs": 17.4
+  },
+  {
+   "symbol": "LEMONTREE",
+   "side": "sell",
+   "qty": 407,
+   "price": 112.31,
+   "costs": 63.05
+  },
+  {
+   "symbol": "NAZARA",
+   "side": "sell",
+   "qty": 124,
+   "price": 371.46,
+   "costs": 63.06
+  },
+  {
+   "symbol": "NCC",
+   "side": "sell",
+   "qty": 11,
+   "price": 108.52,
+   "costs": 16.38
+  },
+  {
+   "symbol": "PAYTM",
+   "side": "sell",
+   "qty": 1,
+   "price": 1691.96,
+   "costs": 17.4
+  },
+  {
+   "symbol": "TATACONSUM",
+   "side": "sell",
+   "qty": 43,
+   "price": 1081.68,
+   "costs": 64.08
+  },
+  {
+   "symbol": "THELEELA",
+   "side": "sell",
+   "qty": 1,
+   "price": 778.04,
+   "costs": 16.37
+  },
+  {
+   "symbol": "WHIRLPOOL",
+   "side": "sell",
+   "qty": 1,
+   "price": 744.31,
+   "costs": 16.37
+  },
+  {
+   "symbol": "DCBBANK",
+   "side": "buy",
+   "qty": 237,
+   "price": 191.31,
+   "costs": 53.5
+  },
+  {
+   "symbol": "ENTERO",
+   "side": "buy",
+   "qty": 27,
+   "price": 1664.78,
+   "costs": 53.42
+  },
+  {
+   "symbol": "ITCHOTELS",
+   "side": "buy",
+   "qty": 227,
+   "price": 200.08,
+   "costs": 53.51
+  },
+  {
+   "symbol": "PRICOLLTD",
+   "side": "buy",
+   "qty": 79,
+   "price": 570.48,
+   "costs": 53.45
+  },
+  {
+   "symbol": "RATNAVEER",
+   "side": "buy",
+   "qty": 8,
+   "price": 206.02,
+   "costs": 2.31
+  },
+  {
+   "symbol": "SGMART",
+   "side": "buy",
+   "qty": 57,
+   "price": 794.58,
+   "costs": 53.49
+  },
+  {
+   "symbol": "TFCILTD",
+   "side": "buy",
+   "qty": 140,
+   "price": 89.94,
+   "costs": 15.36
+  },
+  {
+   "symbol": "TRENT",
+   "side": "buy",
+   "qty": 13,
+   "price": 3362.11,
+   "costs": 52.19
+  }
+ ],
+ "nav": 914925.4170479486
+}

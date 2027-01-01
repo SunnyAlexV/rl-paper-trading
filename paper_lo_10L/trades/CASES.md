@@ -2,6 +2,20 @@
 
 _Newest first. Symptoms are percentiles in the universe (0 = lowest, 100 = highest), read at the close before each decision._
 
+## KPRMILL: 2026-12-03 -> 2027-01-01 (29 days), +3.4% (market -3.1%, excess +6.5%), Rs +2,232
+
+- **History (why bought):** momentum 53, delivery 62, delivery trend 99, lower wick 29, volatility 16, size 8.
+- **Course:** worst point -0.5%, best point +3.4%.
+- **What changed by the exit:** lower wick 29 -> 96; delivery trend 99 -> 61; return 20d 51 -> 81.
+- **Diagnosis:** winner.
+
+## INDGN: 2026-11-17 -> 2027-01-01 (45 days), +9.5% (market -2.7%, excess +12.2%), Rs +6,265
+
+- **History (why bought):** momentum 58, delivery 88, delivery trend 98, lower wick 48, volatility 60, size 5.
+- **Course:** worst point -0.5%, best point +11.7%.
+- **What changed by the exit:** delivery trend 98 -> 37; lower wick 48 -> 28; volatility 60 -> 45.
+- **Diagnosis:** winner.
+
 ## AFFLE: 2026-12-18 -> 2026-12-29 (11 days), +5.1% (market -2.7%, excess +7.8%), Rs +3,479
 
 - **History (why bought):** momentum 38, delivery 59, delivery trend 85, lower wick 75, volatility 20, size 5.

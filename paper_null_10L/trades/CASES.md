@@ -2,6 +2,13 @@
 
 _Newest first. Symptoms are percentiles in the universe (0 = lowest, 100 = highest), read at the close before each decision._
 
+## LTF: 2026-11-17 -> 2027-01-01 (45 days), -7.3% (market -2.7%, excess -4.6%), Rs -3,636
+
+- **History (why bought):** momentum 37, delivery 36, delivery trend 52, lower wick 86, volatility 53, size 69.
+- **Course:** worst point -9.0%, best point +1.3%.
+- **What changed by the exit:** lower wick 86 -> 38; return 20d 68 -> 45; momentum 37 -> 27.
+- **Diagnosis:** stock-specific drift.
+
 ## CGPOWER: 2026-11-17 -> 2026-12-30 (43 days), -4.8% (market -3.7%, excess -1.1%), Rs -2,371
 
 - **History (why bought):** momentum 62, delivery 37, delivery trend 14, lower wick 93, volatility 52, size 83.

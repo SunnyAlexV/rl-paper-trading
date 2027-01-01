@@ -1,0 +1,149 @@
+{
+ "decided_after_close_of": "2027-01-01",
+ "created_utc": "2027-01-01T15:19:00.214212+00:00",
+ "orders": {
+  "ADANIPORTS": 0.05,
+  "ANURAS": 0.05,
+  "APOLLOTYRE": 0.05,
+  "BSOFT": 0.05,
+  "DCBBANK": 0.0,
+  "EMAMILTD": 0.0,
+  "ENTERO": 0.0,
+  "FSL": 0.05,
+  "GLAND": 0.05,
+  "ICICIBANK": 0.05,
+  "ITCHOTELS": 0.0,
+  "LOTUSDEV": 0.05,
+  "NCC": 0.0,
+  "PAYTM": 0.05,
+  "PRICOLLTD": 0.0,
+  "RATNAVEER": 0.05,
+  "SAILIFE": 0.05,
+  "SAMMAANCAP": 0.0,
+  "SAREGAMA": 0.05,
+  "SGLTL": 0.05,
+  "SGMART": 0.05,
+  "SHYAMMETL": 0.05,
+  "TATACOMM": 0.05,
+  "TFCILTD": 0.05,
+  "THELEELA": 0.05,
+  "TIPSMUSIC": 0.05,
+  "TRENT": 0.05,
+  "WHIRLPOOL": 0.0
+ },
+ "fills_today": [
+  {
+   "symbol": "BALRAMCHIN",
+   "side": "sell",
+   "qty": 6,
+   "price": 676.72,
+   "costs": 19.49
+  },
+  {
+   "symbol": "BSOFT",
+   "side": "sell",
+   "qty": 17,
+   "price": 259.85,
+   "costs": 19.51
+  },
+  {
+   "symbol": "CARBORUNIV",
+   "side": "sell",
+   "qty": 4,
+   "price": 1039.76,
+   "costs": 19.5
+  },
+  {
+   "symbol": "LEMONTREE",
+   "side": "sell",
+   "qty": 39,
+   "price": 112.33,
+   "costs": 19.5
+  },
+  {
+   "symbol": "NAZARA",
+   "side": "sell",
+   "qty": 12,
+   "price": 371.53,
+   "costs": 19.51
+  },
+  {
+   "symbol": "NCC",
+   "side": "sell",
+   "qty": 2,
+   "price": 108.52,
+   "costs": 15.35
+  },
+  {
+   "symbol": "TATACONSUM",
+   "side": "sell",
+   "qty": 4,
+   "price": 1081.78,
+   "costs": 19.5
+  },
+  {
+   "symbol": "WHIRLPOOL",
+   "side": "sell",
+   "qty": 1,
+   "price": 744.31,
+   "costs": 16.37
+  },
+  {
+   "symbol": "DCBBANK",
+   "side": "buy",
+   "qty": 23,
+   "price": 191.28,
+   "costs": 4.82
+  },
+  {
+   "symbol": "ENTERO",
+   "side": "buy",
+   "qty": 2,
+   "price": 1664.33,
+   "costs": 3.62
+  },
+  {
+   "symbol": "ITCHOTELS",
+   "side": "buy",
+   "qty": 22,
+   "price": 200.06,
+   "costs": 4.82
+  },
+  {
+   "symbol": "PRICOLLTD",
+   "side": "buy",
+   "qty": 7,
+   "price": 570.34,
+   "costs": 4.75
+  },
+  {
+   "symbol": "RATNAVEER",
+   "side": "buy",
+   "qty": 1,
+   "price": 206.02,
+   "costs": 0.04
+  },
+  {
+   "symbol": "SGMART",
+   "side": "buy",
+   "qty": 5,
+   "price": 794.45,
+   "costs": 4.74
+  },
+  {
+   "symbol": "TFCILTD",
+   "side": "buy",
+   "qty": 14,
+   "price": 89.93,
+   "costs": 1.24
+  },
+  {
+   "symbol": "TRENT",
+   "side": "buy",
+   "qty": 1,
+   "price": 3361.92,
+   "costs": 3.63
+  }
+ ],
+ "nav": 89348.3500407814
+}

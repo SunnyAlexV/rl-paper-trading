@@ -1,0 +1,17 @@
+{
+ "decided_after_close_of": "2027-01-01",
+ "created_utc": "2027-01-01T15:19:11.012670+00:00",
+ "orders": {
+  "YESBANK": 0.04940275596048527
+ },
+ "fills_today": [
+  {
+   "symbol": "LTF",
+   "side": "sell",
+   "qty": 179,
+   "price": 259.28,
+   "costs": 63.08
+  }
+ ],
+ "nav": 941962.8508440936
+}

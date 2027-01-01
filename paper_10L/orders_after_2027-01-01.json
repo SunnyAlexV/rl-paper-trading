@@ -1,0 +1,16 @@
+{
+ "decided_after_close_of": "2027-01-01",
+ "created_utc": "2027-01-01T15:18:53.476248+00:00",
+ "orders": {
+  "BLACKBUCK": 0.0,
+  "FILATEX": 0.0,
+  "LOTUSDEV": 0.051999242074247304,
+  "SAILIFE": 0.051999242074247304,
+  "SAMMAANCAP": 0.0,
+  "SGMART": 0.051999242074247304,
+  "TRENT": 0.051999242074247304,
+  "WHIRLPOOL": 0.0
+ },
+ "fills_today": [],
+ "nav": 1017191.3209318304
+}

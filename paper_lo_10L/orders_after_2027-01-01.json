@@ -1,0 +1,39 @@
+{
+ "decided_after_close_of": "2027-01-01",
+ "created_utc": "2027-01-01T15:19:07.850374+00:00",
+ "orders": {
+  "LALPATHLAB": 0.0,
+  "LOTUSDEV": 0.06635844588870388
+ },
+ "fills_today": [
+  {
+   "symbol": "INDGN",
+   "side": "sell",
+   "qty": 101,
+   "price": 718.22,
+   "costs": 91.05
+  },
+  {
+   "symbol": "KPRMILL",
+   "side": "sell",
+   "qty": 55,
+   "price": 1242.46,
+   "costs": 85.9
+  },
+  {
+   "symbol": "PAYTM",
+   "side": "buy",
+   "qty": 41,
+   "price": 1692.95,
+   "costs": 82.01
+  },
+  {
+   "symbol": "RATNAVEER",
+   "side": "buy",
+   "qty": 338,
+   "price": 206.08,
+   "costs": 83.05
+  }
+ ],
+ "nav": 1002446.9196755905
+}
