@@ -1,54 +1,32 @@
 {
  "decided_after_close_of": "2026-12-28",
- "created_utc": "2026-12-28T15:18:19.580552+00:00",
+ "created_utc": "2027-01-01T07:09:25.059140+00:00",
  "orders": {
-  "BAJAJ-AUTO": 0.0,
-  "BALRAMCHIN": 0.03667169607572751,
-  "BSOFT": 0.03667169607572751,
-  "CIPLA": 0.0,
-  "COROMANDEL": 0.0,
-  "CYIENTDLM": 0.03667169607572751,
-  "GENUSPOWER": 0.03667169607572751,
-  "INDGN": 0.0,
-  "INDIANB": 0.0,
-  "LALPATHLAB": 0.0,
-  "LGEINDIA": 0.0,
-  "PAYTM": 0.03667169607572751,
-  "SAGILITY": 0.0,
-  "SAMMAANCAP": 0.03667169607572751,
-  "SHYAMMETL": 0.03667169607572751,
-  "TFCILTD": 0.03667169607572751,
-  "WHIRLPOOL": 0.03667169607572751
+  "NAZARA": 0.040457426846888356,
+  "ONESOURCE": 0.0
  },
  "fills_today": [
   {
-   "symbol": "FSL",
+   "symbol": "LALPATHLAB",
    "side": "sell",
-   "qty": 139,
-   "price": 292.67,
+   "qty": 21,
+   "price": 1939.92,
    "costs": 57.86
   },
   {
-   "symbol": "PAISALO",
-   "side": "sell",
-   "qty": 539,
-   "price": 75.11,
-   "costs": 56.85
+   "symbol": "63MOONS",
+   "side": "buy",
+   "qty": 48,
+   "price": 844.83,
+   "costs": 48.6
   },
   {
-   "symbol": "COROMANDEL",
+   "symbol": "GABRIEL",
    "side": "buy",
-   "qty": 18,
-   "price": 2063.71,
-   "costs": 43.96
-  },
-  {
-   "symbol": "GOODLUCK",
-   "side": "buy",
-   "qty": 73,
-   "price": 530.72,
-   "costs": 46.26
+   "qty": 28,
+   "price": 1407.03,
+   "costs": 46.38
   }
  ],
- "nav": 970183.90308271
+ "nav": 977228.3234069439
 }

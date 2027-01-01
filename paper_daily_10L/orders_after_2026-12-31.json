@@ -1,6 +1,6 @@
 {
  "decided_after_close_of": "2026-12-31",
- "created_utc": "2026-12-31T15:18:22.556047+00:00",
+ "created_utc": "2027-01-01T07:10:54.691542+00:00",
  "orders": {
   "BALRAMCHIN": 0.0,
   "BSOFT": 0.0,
@@ -40,9 +40,9 @@
   {
    "symbol": "CYIENTDLM",
    "side": "sell",
-   "qty": 75,
+   "qty": 74,
    "price": 629.43,
-   "costs": 64.11
+   "costs": 64.08
   },
   {
    "symbol": "EMAMILTD",
@@ -52,25 +52,18 @@
    "costs": 16.37
   },
   {
-   "symbol": "GLAND",
-   "side": "sell",
-   "qty": 1,
-   "price": 3372.47,
-   "costs": 18.47
-  },
-  {
    "symbol": "HONASA",
    "side": "sell",
-   "qty": 83,
+   "qty": 82,
    "price": 575.61,
-   "costs": 65.13
+   "costs": 64.11
   },
   {
    "symbol": "ITCHOTELS",
    "side": "sell",
-   "qty": 239,
+   "qty": 236,
    "price": 200.87,
-   "costs": 65.14
+   "costs": 64.11
   },
   {
    "symbol": "LEMONTREE",
@@ -94,13 +87,6 @@
    "costs": 64.09
   },
   {
-   "symbol": "SAILIFE",
-   "side": "sell",
-   "qty": 1,
-   "price": 2242.59,
-   "costs": 17.42
-  },
-  {
    "symbol": "SHYAMMETL",
    "side": "sell",
    "qty": 1,
@@ -120,6 +106,13 @@
    "qty": 1,
    "price": 759.59,
    "costs": 16.37
+  },
+  {
+   "symbol": "BSOFT",
+   "side": "buy",
+   "qty": 1,
+   "price": 257.33,
+   "costs": 0.05
   },
   {
    "symbol": "CARBORUNIV",
@@ -157,13 +150,6 @@
    "costs": 2.33
   },
   {
-   "symbol": "TATACOMM",
-   "side": "buy",
-   "qty": 1,
-   "price": 1646.79,
-   "costs": 2.31
-  },
-  {
    "symbol": "TATACONSUM",
    "side": "buy",
    "qty": 43,
@@ -173,10 +159,10 @@
   {
    "symbol": "TFCILTD",
    "side": "buy",
-   "qty": 68,
+   "qty": 67,
    "price": 126.04,
-   "costs": 10.61
+   "costs": 9.58
   }
  ],
- "nav": 926538.0108091502
+ "nav": 917308.7155261718
 }

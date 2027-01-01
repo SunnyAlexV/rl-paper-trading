@@ -1,0 +1,22 @@
+{
+ "decided_after_close_of": "2026-12-08",
+ "created_utc": "2027-01-01T07:02:16.663241+00:00",
+ "orders": {},
+ "fills_today": [
+  {
+   "symbol": "JUBLFOOD",
+   "side": "sell",
+   "qty": 116,
+   "price": 410.52,
+   "costs": 65.12
+  },
+  {
+   "symbol": "EMCURE",
+   "side": "buy",
+   "qty": 21,
+   "price": 2248.54,
+   "costs": 55.85
+  }
+ ],
+ "nav": 1008956.3106124935
+}

@@ -1,0 +1,209 @@
+{
+ "decided_after_close_of": "2026-12-29",
+ "created_utc": "2026-12-29T15:18:29.483193+00:00",
+ "orders": {
+  "63MOONS": 0.0,
+  "BALRAMCHIN": 0.05,
+  "BSOFT": 0.05,
+  "CYIENTDLM": 0.05,
+  "EMAMILTD": 0.05,
+  "GENUSPOWER": 0.0,
+  "GLAND": 0.05,
+  "HONASA": 0.05,
+  "ICICIBANK": 0.0,
+  "IPCALAB": 0.0,
+  "ITCHOTELS": 0.05,
+  "LEMONTREE": 0.05,
+  "NAZARA": 0.05,
+  "NCC": 0.05,
+  "PAYTM": 0.0,
+  "PVRINOX": 0.05,
+  "RATNAVEER": 0.05,
+  "SAILIFE": 0.05,
+  "SAMMAANCAP": 0.05,
+  "SHYAMMETL": 0.05,
+  "TATACOMM": 0.05,
+  "TFCILTD": 0.05,
+  "THELEELA": 0.05,
+  "TIPSMUSIC": 0.05,
+  "WHIRLPOOL": 0.05
+ },
+ "fills_today": [
+  {
+   "symbol": "ADANIPORTS",
+   "side": "sell",
+   "qty": 2,
+   "price": 1826.21,
+   "costs": 19.48
+  },
+  {
+   "symbol": "BLACKBUCK",
+   "side": "sell",
+   "qty": 8,
+   "price": 528.87,
+   "costs": 19.5
+  },
+  {
+   "symbol": "CARBORUNIV",
+   "side": "sell",
+   "qty": 4,
+   "price": 1012.5,
+   "costs": 19.49
+  },
+  {
+   "symbol": "COROMANDEL",
+   "side": "sell",
+   "qty": 2,
+   "price": 2088.83,
+   "costs": 19.5
+  },
+  {
+   "symbol": "EMCURE",
+   "side": "sell",
+   "qty": 2,
+   "price": 2209.36,
+   "costs": 19.51
+  },
+  {
+   "symbol": "GABRIEL",
+   "side": "sell",
+   "qty": 3,
+   "price": 1442.17,
+   "costs": 19.5
+  },
+  {
+   "symbol": "GOODLUCK",
+   "side": "sell",
+   "qty": 8,
+   "price": 496.7,
+   "costs": 19.49
+  },
+  {
+   "symbol": "KPRMILL",
+   "side": "sell",
+   "qty": 3,
+   "price": 1229.31,
+   "costs": 19.48
+  },
+  {
+   "symbol": "LALPATHLAB",
+   "side": "sell",
+   "qty": 2,
+   "price": 1933.84,
+   "costs": 19.48
+  },
+  {
+   "symbol": "LGEINDIA",
+   "side": "sell",
+   "qty": 2,
+   "price": 1626.12,
+   "costs": 18.46
+  },
+  {
+   "symbol": "SGLTL",
+   "side": "sell",
+   "qty": 8,
+   "price": 555.68,
+   "costs": 19.51
+  },
+  {
+   "symbol": "SYNGENE",
+   "side": "sell",
+   "qty": 10,
+   "price": 445.39,
+   "costs": 19.51
+  },
+  {
+   "symbol": "63MOONS",
+   "side": "buy",
+   "qty": 5,
+   "price": 828.5,
+   "costs": 4.78
+  },
+  {
+   "symbol": "BALRAMCHIN",
+   "side": "buy",
+   "qty": 7,
+   "price": 641.21,
+   "costs": 4.84
+  },
+  {
+   "symbol": "BSOFT",
+   "side": "buy",
+   "qty": 17,
+   "price": 261.5,
+   "costs": 4.83
+  },
+  {
+   "symbol": "CYIENTDLM",
+   "side": "buy",
+   "qty": 7,
+   "price": 631.39,
+   "costs": 4.83
+  },
+  {
+   "symbol": "GENUSPOWER",
+   "side": "buy",
+   "qty": 21,
+   "price": 216.74,
+   "costs": 5.85
+  },
+  {
+   "symbol": "ICICIBANK",
+   "side": "buy",
+   "qty": 2,
+   "price": 1650.43,
+   "costs": 3.62
+  },
+  {
+   "symbol": "PAYTM",
+   "side": "buy",
+   "qty": 2,
+   "price": 1611.33,
+   "costs": 3.6
+  },
+  {
+   "symbol": "SAILIFE",
+   "side": "buy",
+   "qty": 2,
+   "price": 2230.23,
+   "costs": 4.84
+  },
+  {
+   "symbol": "SAMMAANCAP",
+   "side": "buy",
+   "qty": 40,
+   "price": 117.06,
+   "costs": 5.88
+  },
+  {
+   "symbol": "SHYAMMETL",
+   "side": "buy",
+   "qty": 3,
+   "price": 1254.02,
+   "costs": 4.71
+  },
+  {
+   "symbol": "TFCILTD",
+   "side": "buy",
+   "qty": 29,
+   "price": 161.55,
+   "costs": 5.88
+  },
+  {
+   "symbol": "TIPSMUSIC",
+   "side": "buy",
+   "qty": 6,
+   "price": 765.95,
+   "costs": 5.86
+  },
+  {
+   "symbol": "WHIRLPOOL",
+   "side": "buy",
+   "qty": 6,
+   "price": 746.6,
+   "costs": 4.84
+  }
+ ],
+ "nav": 93392.86067721547
+}

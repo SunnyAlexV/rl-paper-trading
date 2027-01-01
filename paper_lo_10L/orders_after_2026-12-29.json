@@ -1,7 +1,17 @@
 {
  "decided_after_close_of": "2026-12-29",
- "created_utc": "2026-12-29T15:18:36.687345+00:00",
- "orders": {},
- "fills_today": [],
- "nav": 1017233.131332902
+ "created_utc": "2027-01-01T07:09:57.451332+00:00",
+ "orders": {
+  "TFCILTD": 0.070534260142052
+ },
+ "fills_today": [
+  {
+   "symbol": "AFFLE",
+   "side": "sell",
+   "qty": 47,
+   "price": 1540.23,
+   "costs": 90.05
+  }
+ ],
+ "nav": 1027571.5489480748
 }

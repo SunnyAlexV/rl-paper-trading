@@ -1,0 +1,39 @@
+{
+ "decided_after_close_of": "2026-12-07",
+ "created_utc": "2027-01-01T07:01:51.402640+00:00",
+ "orders": {
+  "FSL": 0.044418256690984315,
+  "SAGILITY": 0.0
+ },
+ "fills_today": [
+  {
+   "symbol": "FSL",
+   "side": "sell",
+   "qty": 139,
+   "price": 293.73,
+   "costs": 57.87
+  },
+  {
+   "symbol": "PAISALO",
+   "side": "sell",
+   "qty": 539,
+   "price": 73.01,
+   "costs": 55.81
+  },
+  {
+   "symbol": "COROMANDEL",
+   "side": "buy",
+   "qty": 20,
+   "price": 1962.37,
+   "costs": 46.36
+  },
+  {
+   "symbol": "GOODLUCK",
+   "side": "buy",
+   "qty": 79,
+   "price": 503.44,
+   "costs": 47.45
+  }
+ ],
+ "nav": 1006548.7403194985
+}

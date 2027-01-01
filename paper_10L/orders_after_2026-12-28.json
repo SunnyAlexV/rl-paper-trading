@@ -1,14 +1,57 @@
 {
  "decided_after_close_of": "2026-12-28",
- "created_utc": "2026-12-28T15:18:15.444387+00:00",
- "orders": {
-  "INDGN": 0.0,
-  "INDIANB": 0.0,
-  "JUBLFOOD": 0.0,
-  "PAYTM": 0.048155803613946,
-  "SAMMAANCAP": 0.048155803613946,
-  "TFCILTD": 0.048155803613946
- },
- "fills_today": [],
- "nav": 1022896.101317558
+ "created_utc": "2027-01-01T07:09:21.320778+00:00",
+ "orders": {},
+ "fills_today": [
+  {
+   "symbol": "INDGN",
+   "side": "sell",
+   "qty": 76,
+   "price": 705.63,
+   "costs": 71.35
+  },
+  {
+   "symbol": "LALPATHLAB",
+   "side": "sell",
+   "qty": 25,
+   "price": 1939.89,
+   "costs": 65.15
+  },
+  {
+   "symbol": "LGEINDIA",
+   "side": "sell",
+   "qty": 28,
+   "price": 1657.53,
+   "costs": 63.08
+  },
+  {
+   "symbol": "GABRIEL",
+   "side": "buy",
+   "qty": 35,
+   "price": 1407.06,
+   "costs": 58.23
+  },
+  {
+   "symbol": "GENUSPOWER",
+   "side": "buy",
+   "qty": 229,
+   "price": 220.24,
+   "costs": 59.45
+  },
+  {
+   "symbol": "SAMMAANCAP",
+   "side": "buy",
+   "qty": 426,
+   "price": 118.6,
+   "costs": 60.47
+  },
+  {
+   "symbol": "TFCILTD",
+   "side": "buy",
+   "qty": 312,
+   "price": 162.06,
+   "costs": 60.48
+  }
+ ],
+ "nav": 1033612.0705638303
 }

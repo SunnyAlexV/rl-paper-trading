@@ -1,0 +1,17 @@
+{
+ "decided_after_close_of": "2026-12-08",
+ "created_utc": "2027-01-01T07:02:20.122622+00:00",
+ "orders": {
+  "ABDL": 0.04437413810466828
+ },
+ "fills_today": [
+  {
+   "symbol": "SAGILITY",
+   "side": "sell",
+   "qty": 924,
+   "price": 46.97,
+   "costs": 59.96
+  }
+ ],
+ "nav": 1003503.346066868
+}

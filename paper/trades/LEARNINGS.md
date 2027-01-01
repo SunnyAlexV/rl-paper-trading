@@ -1,29 +1,29 @@
 # Learning ledger: paper
 
-_25 closed trades. Analysis only: patterns here are hypotheses, never changes to this account._
+_29 closed trades. Analysis only: patterns here are hypotheses, never changes to this account._
 
-Overall: 52% beat the market; mean return +1.7%, mean excess -0.7% (t -0.5); median holding 23 days.
+Overall: 55% beat the market; mean return +2.0%, mean excess -0.6% (t -0.5); median holding 22 days.
 
 ## By diagnosis
 
 | Diagnosis | Trades | Mean return | Mean excess | Mean worst point |
 |---|---|---|---|---|
-| market-driven | 5 | +7.4% | +2.7% | +0.0% |
+| market-driven | 8 | +5.2% | +1.7% | -1.2% |
 | stock-specific crash | 1 | +6.3% | +1.2% | -6.4% |
-| stock-specific drift | 15 | -2.7% | -4.5% | -3.6% |
-| winner | 4 | +9.8% | +9.1% | -0.3% |
+| stock-specific drift | 15 | -2.4% | -4.8% | -3.4% |
+| winner | 5 | +9.3% | +8.2% | -0.9% |
 
 ## By symptom at entry (top vs bottom half of the universe)
 
 | Symptom at entry | High: n / mean excess | Low: n / mean excess | Difference (t) |
 |---|---|---|---|
-| momentum | 16 / -2.0% | 9 / +1.7% | -3.8 pts (-1.5) |
-| delivery | 20 / +0.2% | 5 / -4.2% | +4.4 pts (2.1) |
-| delivery trend | 22 / -0.9% | 2 / +5.2% | -6.1 pts (-1.2) |
-| lower wick | 7 / +2.7% | 18 / -2.0% | +4.7 pts (1.7) |
-| volatility | 14 / -0.9% | 11 / -0.4% | -0.5 pts (-0.2) |
-| size | 7 / -2.8% | 17 / +0.7% | -3.5 pts (-1.3) |
-| return 20d | 10 / +0.9% | 15 / -1.7% | +2.6 pts (0.9) |
+| momentum | 18 / -1.8% | 11 / +1.4% | -3.2 pts (-1.5) |
+| delivery | 22 / -0.1% | 7 / -2.0% | +1.8 pts (0.8) |
+| delivery trend | 25 / -0.4% | 3 / +0.8% | -1.2 pts (-0.9) |
+| lower wick | 10 / +1.3% | 19 / -1.6% | +2.9 pts (1.2) |
+| volatility | 15 / -0.9% | 14 / -0.2% | -0.7 pts (-0.3) |
+| size | 8 / -1.2% | 20 / +0.1% | -1.3 pts (-0.5) |
+| return 20d | 11 / +0.5% | 18 / -1.3% | +1.8 pts (0.7) |
 
 ## Candidate hypotheses (n >= 30 and |t| >= 2)
 

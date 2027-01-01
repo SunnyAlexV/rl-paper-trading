@@ -2,20 +2,6 @@
 
 _Newest first. Symptoms are percentiles in the universe (0 = lowest, 100 = highest), read at the close before each decision._
 
-## KPRMILL: 2026-12-02 -> 2026-12-31 (29 days), +0.1% (market -3.1%, excess +3.2%), Rs +2
-
-- **History (why bought):** momentum 48, delivery 61, delivery trend 99, lower wick 27, volatility 13, size 8.
-- **Course:** worst point +0.0%, best point +5.2%.
-- **What changed by the exit:** lower wick 27 -> 97; delivery trend 99 -> 67; return 20d 51 -> 78.
-- **Diagnosis:** stock-specific drift.
-
-## LGEINDIA: 2026-11-23 -> 2026-12-31 (38 days), -6.2% (market -1.8%, excess -4.4%), Rs -322
-
-- **History (why bought):** momentum 49, delivery 88, delivery trend 56, lower wick 1, volatility 30, size 50.
-- **Course:** worst point -8.8%, best point +2.3%.
-- **What changed by the exit:** lower wick 1 -> 43; volatility 30 -> 51; momentum 49 -> 55.
-- **Diagnosis:** stock-specific drift.
-
 ## AJANTPHARM: 2026-11-03 -> 2026-12-31 (58 days), -4.0% (market +1.5%, excess -5.5%), Rs -139
 
 - **History (why bought):** momentum 81, delivery 69, delivery trend 80, lower wick 39, volatility 27, size 23.
@@ -23,33 +9,75 @@ _Newest first. Symptoms are percentiles in the universe (0 = lowest, 100 = highe
 - **What changed by the exit:** return 20d 41 -> 72; lower wick 39 -> 17; delivery 69 -> 90.
 - **Diagnosis:** stock-specific drift.
 
-## LALPATHLAB: 2026-11-03 -> 2026-12-31 (58 days), +3.3% (market +1.5%, excess +1.8%), Rs +126
-
-- **History (why bought):** momentum 71, delivery 87, delivery trend 97, lower wick 83, volatility 9, size 36.
-- **Course:** worst point +0.0%, best point +6.2%.
-- **What changed by the exit:** lower wick 83 -> 26; return 20d 37 -> 66; delivery trend 97 -> 76.
-- **Diagnosis:** stock-specific drift.
-
-## COROMANDEL: 2026-12-03 -> 2026-12-29 (26 days), +7.4% (market -2.5%, excess +9.9%), Rs +285
-
-- **History (why bought):** momentum 18, delivery 88, delivery trend 10, lower wick 55, volatility 55, size 10.
-- **Course:** worst point -0.4%, best point +8.2%.
-- **What changed by the exit:** lower wick 55 -> 83; delivery 88 -> 72; delivery trend 10 -> 1.
-- **Diagnosis:** winner.
-
-## INDIANB: 2026-12-03 -> 2026-12-29 (26 days), -6.3% (market -2.5%, excess -3.8%), Rs -292
-
-- **History (why bought):** momentum 52, delivery 61, delivery trend 90, lower wick 13, volatility 30, size 63.
-- **Course:** worst point -6.4%, best point +2.6%.
-- **What changed by the exit:** delivery trend 90 -> 48; volatility 30 -> 62; return 20d 54 -> 28.
-- **Diagnosis:** stock-specific drift.
-
-## INDGN: 2026-11-26 -> 2026-12-29 (33 days), +7.0% (market -1.4%, excess +8.4%), Rs +416
+## INDGN: 2026-11-26 -> 2026-12-28 (32 days), +6.9% (market -1.0%, excess +7.9%), Rs +408
 
 - **History (why bought):** momentum 65, delivery 88, delivery trend 94, lower wick 46, volatility 55, size 5.
 - **Course:** worst point +0.0%, best point +10.2%.
-- **What changed by the exit:** delivery trend 94 -> 42; return 20d 55 -> 81; volatility 55 -> 42.
+- **What changed by the exit:** delivery trend 94 -> 43; return 20d 55 -> 83; lower wick 46 -> 25.
 - **Diagnosis:** winner.
+
+## LGEINDIA: 2026-11-23 -> 2026-12-28 (35 days), -5.3% (market -0.7%, excess -4.6%), Rs -276
+
+- **History (why bought):** momentum 49, delivery 88, delivery trend 56, lower wick 1, volatility 30, size 50.
+- **Course:** worst point -8.4%, best point +2.3%.
+- **What changed by the exit:** lower wick 1 -> 58; volatility 30 -> 44; return 20d 45 -> 31.
+- **Diagnosis:** stock-specific drift.
+
+## LALPATHLAB: 2026-11-03 -> 2026-12-28 (55 days), +2.1% (market +2.7%, excess -0.6%), Rs +80
+
+- **History (why bought):** momentum 71, delivery 87, delivery trend 97, lower wick 83, volatility 9, size 36.
+- **Course:** worst point +0.0%, best point +6.2%.
+- **What changed by the exit:** lower wick 83 -> 4; delivery trend 97 -> 69; delivery 87 -> 95.
+- **Diagnosis:** market-driven.
+
+## KPRMILL: 2026-12-02 -> 2026-12-24 (22 days), +3.1% (market -1.7%, excess +4.8%), Rs +74
+
+- **History (why bought):** momentum 48, delivery 61, delivery trend 99, lower wick 27, volatility 13, size 8.
+- **Course:** worst point +0.0%, best point +5.2%.
+- **What changed by the exit:** lower wick 27 -> 99; delivery trend 99 -> 68; return 20d 51 -> 77.
+- **Diagnosis:** stock-specific drift.
+
+## INDIANB: 2026-12-03 -> 2026-12-21 (18 days), -0.6% (market -0.8%, excess +0.2%), Rs -28
+
+- **History (why bought):** momentum 52, delivery 61, delivery trend 90, lower wick 13, volatility 30, size 63.
+- **Course:** worst point -3.5%, best point +2.6%.
+- **What changed by the exit:** lower wick 13 -> 41; delivery trend 90 -> 76; return 20d 54 -> 42.
+- **Diagnosis:** market-driven.
+
+## CARBORUNIV: 2026-11-19 -> 2026-12-17 (28 days), +8.6% (market +0.0%, excess +8.6%), Rs +343
+
+- **History (why bought):** momentum 66, delivery 52, delivery trend 85, lower wick 72, volatility 81, size 7.
+- **Course:** worst point -2.7%, best point +9.8%.
+- **What changed by the exit:** return 20d 15 -> 83; delivery trend 85 -> 18; volatility 81 -> 51.
+- **Diagnosis:** winner.
+
+## FSL: 2026-11-04 -> 2026-12-17 (43 days), +3.3% (market +2.4%, excess +0.9%), Rs +668
+
+- **History (why bought):** momentum 17, delivery 7, delivery trend 43, lower wick 17, volatility 48, size 17.
+- **Course:** worst point -6.2%, best point +3.2%.
+- **What changed by the exit:** delivery trend 43 -> 76; lower wick 17 -> 38; volatility 48 -> 69.
+- **Diagnosis:** market-driven.
+
+## COROMANDEL: 2026-12-03 -> 2026-12-10 (7 days), +1.2% (market +0.3%, excess +0.9%), Rs +45
+
+- **History (why bought):** momentum 18, delivery 88, delivery trend 10, lower wick 55, volatility 55, size 10.
+- **Course:** worst point -0.4%, best point +3.5%.
+- **What changed by the exit:** lower wick 55 -> 87; volatility 55 -> 32; return 20d 72 -> 65.
+- **Diagnosis:** stock-specific drift.
+
+## SAGILITY: 2026-11-13 -> 2026-12-10 (27 days), +6.3% (market -0.1%, excess +6.4%), Rs +320
+
+- **History (why bought):** momentum 25, delivery 44, delivery trend 92, lower wick 69, volatility 43, size 50.
+- **Course:** worst point -1.1%, best point +7.4%.
+- **What changed by the exit:** return 20d 31 -> 63; delivery 44 -> 53; delivery trend 92 -> 97.
+- **Diagnosis:** winner.
+
+## USHAMART: 2026-11-03 -> 2026-12-08 (35 days), -3.2% (market +5.9%, excess -9.1%), Rs -147
+
+- **History (why bought):** momentum 54, delivery 80, delivery trend 84, lower wick 92, volatility 42, size 9.
+- **Course:** worst point -2.5%, best point +7.0%.
+- **What changed by the exit:** delivery trend 84 -> 23; return 20d 34 -> 14; momentum 54 -> 61.
+- **Diagnosis:** stock-specific drift.
 
 ## KAJARIACER: 2026-11-03 -> 2026-12-03 (30 days), +7.7% (market +4.9%, excess +2.8%), Rs +353
 

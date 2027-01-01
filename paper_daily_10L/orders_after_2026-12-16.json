@@ -1,0 +1,182 @@
+{
+ "decided_after_close_of": "2026-12-16",
+ "created_utc": "2027-01-01T07:05:46.894675+00:00",
+ "orders": {
+  "63MOONS": 0.0,
+  "ABDL": 0.05,
+  "ADANIPORTS": 0.05,
+  "AFFLE": 0.05,
+  "BLACKBUCK": 0.0,
+  "CONCOR": 0.05,
+  "EMCURE": 0.05,
+  "ENTERO": 0.05,
+  "FILATEX": 0.05,
+  "GENUSPOWER": 0.0,
+  "GLAND": 0.05,
+  "HONASA": 0.05,
+  "ICICIBANK": 0.05,
+  "IPCALAB": 0.05,
+  "KPRMILL": 0.05,
+  "LEMONTREE": 0.05,
+  "LGEINDIA": 0.05,
+  "ONESOURCE": 0.05,
+  "SHREEJISPG": 0.05,
+  "SHRIPISTON": 0.0,
+  "SHYAMMETL": 0.0,
+  "THELEELA": 0.05,
+  "TIPSMUSIC": 0.05,
+  "USHAMART": 0.0,
+  "VENUSPIPES": 0.05,
+  "WHIRLPOOL": 0.05
+ },
+ "fills_today": [
+  {
+   "symbol": "GABRIEL",
+   "side": "sell",
+   "qty": 32,
+   "price": 1468.01,
+   "costs": 64.1
+  },
+  {
+   "symbol": "GMRINFRA",
+   "side": "sell",
+   "qty": 515,
+   "price": 92.93,
+   "costs": 65.13
+  },
+  {
+   "symbol": "INDIANB",
+   "side": "sell",
+   "qty": 52,
+   "price": 917.66,
+   "costs": 65.12
+  },
+  {
+   "symbol": "KARURVYSYA",
+   "side": "sell",
+   "qty": 150,
+   "price": 319.18,
+   "costs": 65.13
+  },
+  {
+   "symbol": "LALPATHLAB",
+   "side": "sell",
+   "qty": 23,
+   "price": 2041.01,
+   "costs": 64.1
+  },
+  {
+   "symbol": "LGEINDIA",
+   "side": "sell",
+   "qty": 1,
+   "price": 1769.07,
+   "costs": 17.41
+  },
+  {
+   "symbol": "PAYTM",
+   "side": "sell",
+   "qty": 28,
+   "price": 1641.49,
+   "costs": 63.06
+  },
+  {
+   "symbol": "SSWL",
+   "side": "sell",
+   "qty": 109,
+   "price": 454.64,
+   "costs": 67.19
+  },
+  {
+   "symbol": "TATACOMM",
+   "side": "sell",
+   "qty": 25,
+   "price": 1821.66,
+   "costs": 63.04
+  },
+  {
+   "symbol": "63MOONS",
+   "side": "buy",
+   "qty": 51,
+   "price": 919.73,
+   "costs": 55.79
+  },
+  {
+   "symbol": "ABDL",
+   "side": "buy",
+   "qty": 59,
+   "price": 799.76,
+   "costs": 55.84
+  },
+  {
+   "symbol": "ADANIPORTS",
+   "side": "buy",
+   "qty": 1,
+   "price": 1828.48,
+   "costs": 2.34
+  },
+  {
+   "symbol": "AFFLE",
+   "side": "buy",
+   "qty": 31,
+   "price": 1497.19,
+   "costs": 54.7
+  },
+  {
+   "symbol": "BLACKBUCK",
+   "side": "buy",
+   "qty": 93,
+   "price": 506.66,
+   "costs": 55.83
+  },
+  {
+   "symbol": "CONCOR",
+   "side": "buy",
+   "qty": 119,
+   "price": 399.78,
+   "costs": 56.92
+  },
+  {
+   "symbol": "GENUSPOWER",
+   "side": "buy",
+   "qty": 195,
+   "price": 243.01,
+   "costs": 55.88
+  },
+  {
+   "symbol": "KPRMILL",
+   "side": "buy",
+   "qty": 1,
+   "price": 1242.66,
+   "costs": 1.23
+  },
+  {
+   "symbol": "LEMONTREE",
+   "side": "buy",
+   "qty": 386,
+   "price": 123.19,
+   "costs": 56.91
+  },
+  {
+   "symbol": "SHRIPISTON",
+   "side": "buy",
+   "qty": 10,
+   "price": 4703.84,
+   "costs": 55.82
+  },
+  {
+   "symbol": "USHAMART",
+   "side": "buy",
+   "qty": 1,
+   "price": 428.23,
+   "costs": 0.08
+  },
+  {
+   "symbol": "WHIRLPOOL",
+   "side": "buy",
+   "qty": 1,
+   "price": 804.55,
+   "costs": 1.15
+  }
+ ],
+ "nav": 954415.044828823
+}

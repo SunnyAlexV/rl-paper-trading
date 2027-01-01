@@ -1,0 +1,31 @@
+{
+ "decided_after_close_of": "2026-12-10",
+ "created_utc": "2027-01-01T07:03:31.191587+00:00",
+ "orders": {
+  "SAMMAANCAP": 0.0693006536577443
+ },
+ "fills_today": [
+  {
+   "symbol": "COROMANDEL",
+   "side": "sell",
+   "qty": 2,
+   "price": 1968.88,
+   "costs": 19.49
+  },
+  {
+   "symbol": "SAGILITY",
+   "side": "sell",
+   "qty": 117,
+   "price": 46.67,
+   "costs": 20.54
+  },
+  {
+   "symbol": "IPCALAB",
+   "side": "buy",
+   "qty": 2,
+   "price": 1832.32,
+   "costs": 4.69
+  }
+ ],
+ "nav": 103431.6832587523
+}

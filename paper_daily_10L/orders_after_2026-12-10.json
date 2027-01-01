@@ -1,0 +1,209 @@
+{
+ "decided_after_close_of": "2026-12-10",
+ "created_utc": "2027-01-01T07:03:33.699044+00:00",
+ "orders": {
+  "ADANIPORTS": 0.05,
+  "AJANTPHARM": 0.0,
+  "BLACKBUCK": 0.0,
+  "CARBORUNIV": 0.05,
+  "DIVISLAB": 0.0,
+  "EMCURE": 0.05,
+  "FSL": 0.0,
+  "GLAND": 0.05,
+  "GOODLUCK": 0.05,
+  "HONASA": 0.05,
+  "IIFLCAPS": 0.05,
+  "INDIANB": 0.05,
+  "IPCALAB": 0.05,
+  "KPRMILL": 0.05,
+  "LALPATHLAB": 0.05,
+  "LENSKART": 0.0,
+  "LGEINDIA": 0.05,
+  "MANKIND": 0.05,
+  "NAZARA": 0.05,
+  "NCC": 0.05,
+  "POONAWALLA": 0.05,
+  "SAMMAANCAP": 0.05,
+  "TATACOMM": 0.05,
+  "THELEELA": 0.05,
+  "UNITDSPR": 0.05
+ },
+ "fills_today": [
+  {
+   "symbol": "ABDL",
+   "side": "sell",
+   "qty": 57,
+   "price": 840.33,
+   "costs": 65.13
+  },
+  {
+   "symbol": "ADANIPORTS",
+   "side": "sell",
+   "qty": 2,
+   "price": 1908.48,
+   "costs": 19.48
+  },
+  {
+   "symbol": "AJANTPHARM",
+   "side": "sell",
+   "qty": 1,
+   "price": 3276.15,
+   "costs": 18.46
+  },
+  {
+   "symbol": "BAJAJ-AUTO",
+   "side": "sell",
+   "qty": 4,
+   "price": 10244.77,
+   "costs": 57.87
+  },
+  {
+   "symbol": "BLACKBUCK",
+   "side": "sell",
+   "qty": 9,
+   "price": 523.68,
+   "costs": 20.52
+  },
+  {
+   "symbol": "CARBORUNIV",
+   "side": "sell",
+   "qty": 3,
+   "price": 1041.4,
+   "costs": 18.46
+  },
+  {
+   "symbol": "COROMANDEL",
+   "side": "sell",
+   "qty": 24,
+   "price": 1968.55,
+   "costs": 64.11
+  },
+  {
+   "symbol": "EMCURE",
+   "side": "sell",
+   "qty": 1,
+   "price": 2206.7,
+   "costs": 17.42
+  },
+  {
+   "symbol": "GOODLUCK",
+   "side": "sell",
+   "qty": 6,
+   "price": 499.5,
+   "costs": 18.45
+  },
+  {
+   "symbol": "HONASA",
+   "side": "sell",
+   "qty": 6,
+   "price": 552.0,
+   "costs": 18.46
+  },
+  {
+   "symbol": "INDIANB",
+   "side": "sell",
+   "qty": 3,
+   "price": 928.59,
+   "costs": 18.44
+  },
+  {
+   "symbol": "IPCALAB",
+   "side": "sell",
+   "qty": 1,
+   "price": 1830.31,
+   "costs": 17.41
+  },
+  {
+   "symbol": "KPRMILL",
+   "side": "sell",
+   "qty": 2,
+   "price": 1248.32,
+   "costs": 17.43
+  },
+  {
+   "symbol": "LALPATHLAB",
+   "side": "sell",
+   "qty": 1,
+   "price": 2044.8,
+   "costs": 17.42
+  },
+  {
+   "symbol": "LGEINDIA",
+   "side": "sell",
+   "qty": 2,
+   "price": 1764.05,
+   "costs": 19.47
+  },
+  {
+   "symbol": "NAZARA",
+   "side": "sell",
+   "qty": 129,
+   "price": 379.7,
+   "costs": 66.17
+  },
+  {
+   "symbol": "PVRINOX",
+   "side": "sell",
+   "qty": 29,
+   "price": 1690.36,
+   "costs": 66.17
+  },
+  {
+   "symbol": "TATACOMM",
+   "side": "sell",
+   "qty": 28,
+   "price": 1762.68,
+   "costs": 66.19
+  },
+  {
+   "symbol": "THELEELA",
+   "side": "sell",
+   "qty": 4,
+   "price": 707.6,
+   "costs": 18.45
+  },
+  {
+   "symbol": "DIVISLAB",
+   "side": "buy",
+   "qty": 3,
+   "price": 12614.7,
+   "costs": 45.09
+  },
+  {
+   "symbol": "FSL",
+   "side": "buy",
+   "qty": 159,
+   "price": 298.18,
+   "costs": 55.89
+  },
+  {
+   "symbol": "GLAND",
+   "side": "buy",
+   "qty": 13,
+   "price": 3492.19,
+   "costs": 53.51
+  },
+  {
+   "symbol": "LENSKART",
+   "side": "buy",
+   "qty": 66,
+   "price": 718.59,
+   "costs": 55.89
+  },
+  {
+   "symbol": "MANKIND",
+   "side": "buy",
+   "qty": 17,
+   "price": 2759.07,
+   "costs": 55.79
+  },
+  {
+   "symbol": "POONAWALLA",
+   "side": "buy",
+   "qty": 95,
+   "price": 500.23,
+   "costs": 56.91
+  }
+ ],
+ "nav": 948067.2756513391
+}

@@ -1,0 +1,22 @@
+{
+ "decided_after_close_of": "2026-12-11",
+ "created_utc": "2027-01-01T07:04:17.791394+00:00",
+ "orders": {},
+ "fills_today": [
+  {
+   "symbol": "ADANIPOWER",
+   "side": "sell",
+   "qty": 244,
+   "price": 188.94,
+   "costs": 63.06
+  },
+  {
+   "symbol": "GMRINFRA",
+   "side": "buy",
+   "qty": 489,
+   "price": 96.04,
+   "costs": 55.8
+  }
+ ],
+ "nav": 1020258.4716247729
+}

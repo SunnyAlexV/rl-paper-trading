@@ -1,0 +1,187 @@
+{
+ "decided_after_close_of": "2026-12-24",
+ "created_utc": "2027-01-01T07:08:51.516622+00:00",
+ "orders": {
+  "63MOONS": 0.05,
+  "ADANIPORTS": 0.05,
+  "BALRAMCHIN": 0.05,
+  "BSOFT": 0.05,
+  "FILATEX": 0.0,
+  "GABRIEL": 0.05,
+  "GENUSPOWER": 0.05,
+  "GLAND": 0.05,
+  "HONASA": 0.0,
+  "ICICIBANK": 0.05,
+  "LEMONTREE": 0.0,
+  "PAYTM": 0.05,
+  "PVRINOX": 0.05,
+  "RATNAVEER": 0.05,
+  "SAMMAANCAP": 0.05,
+  "SHYAMMETL": 0.05,
+  "SSWL": 0.0,
+  "TATACOMM": 0.05,
+  "TFCILTD": 0.05,
+  "THELEELA": 0.05,
+  "TIPSMUSIC": 0.05,
+  "USHAMART": 0.05,
+  "WELSPUNLIV": 0.05,
+  "WHIRLPOOL": 0.05
+ },
+ "fills_today": [
+  {
+   "symbol": "ADANIPORTS",
+   "side": "sell",
+   "qty": 1,
+   "price": 1820.12,
+   "costs": 17.41
+  },
+  {
+   "symbol": "HINDUNILVR",
+   "side": "sell",
+   "qty": 21,
+   "price": 2179.3,
+   "costs": 63.05
+  },
+  {
+   "symbol": "HONASA",
+   "side": "sell",
+   "qty": 1,
+   "price": 579.7,
+   "costs": 16.36
+  },
+  {
+   "symbol": "LALPATHLAB",
+   "side": "sell",
+   "qty": 24,
+   "price": 1934.7,
+   "costs": 63.08
+  },
+  {
+   "symbol": "LEMONTREE",
+   "side": "sell",
+   "qty": 4,
+   "price": 114.54,
+   "costs": 15.36
+  },
+  {
+   "symbol": "MPHASIS",
+   "side": "sell",
+   "qty": 19,
+   "price": 2347.3,
+   "costs": 62.01
+  },
+  {
+   "symbol": "PVRINOX",
+   "side": "sell",
+   "qty": 1,
+   "price": 1695.53,
+   "costs": 17.4
+  },
+  {
+   "symbol": "TFCILTD",
+   "side": "sell",
+   "qty": 7,
+   "price": 160.86,
+   "costs": 16.38
+  },
+  {
+   "symbol": "TIPSMUSIC",
+   "side": "sell",
+   "qty": 2,
+   "price": 779.57,
+   "costs": 17.4
+  },
+  {
+   "symbol": "USHAMART",
+   "side": "sell",
+   "qty": 108,
+   "price": 432.46,
+   "costs": 64.09
+  },
+  {
+   "symbol": "WELSPUNLIV",
+   "side": "sell",
+   "qty": 180,
+   "price": 273.27,
+   "costs": 66.18
+  },
+  {
+   "symbol": "BALRAMCHIN",
+   "side": "buy",
+   "qty": 73,
+   "price": 646.26,
+   "costs": 55.84
+  },
+  {
+   "symbol": "BSOFT",
+   "side": "buy",
+   "qty": 179,
+   "price": 264.19,
+   "costs": 55.86
+  },
+  {
+   "symbol": "FILATEX",
+   "side": "buy",
+   "qty": 8,
+   "price": 101.73,
+   "costs": 1.15
+  },
+  {
+   "symbol": "GENUSPOWER",
+   "side": "buy",
+   "qty": 211,
+   "price": 224.19,
+   "costs": 55.87
+  },
+  {
+   "symbol": "GLAND",
+   "side": "buy",
+   "qty": 14,
+   "price": 3362.49,
+   "costs": 55.82
+  },
+  {
+   "symbol": "PAYTM",
+   "side": "buy",
+   "qty": 1,
+   "price": 1605.42,
+   "costs": 2.3
+  },
+  {
+   "symbol": "SAMMAANCAP",
+   "side": "buy",
+   "qty": 3,
+   "price": 118.75,
+   "costs": 0.07
+  },
+  {
+   "symbol": "SHYAMMETL",
+   "side": "buy",
+   "qty": 37,
+   "price": 1265.77,
+   "costs": 55.78
+  },
+  {
+   "symbol": "SSWL",
+   "side": "buy",
+   "qty": 3,
+   "price": 444.24,
+   "costs": 1.25
+  },
+  {
+   "symbol": "THELEELA",
+   "side": "buy",
+   "qty": 1,
+   "price": 765.75,
+   "costs": 1.14
+  },
+  {
+   "symbol": "WHIRLPOOL",
+   "side": "buy",
+   "qty": 1,
+   "price": 750.42,
+   "costs": 1.14
+  }
+ ],
+ "nav": 941840.8857027846
+}

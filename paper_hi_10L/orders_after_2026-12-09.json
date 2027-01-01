@@ -1,0 +1,20 @@
+{
+ "decided_after_close_of": "2026-12-09",
+ "created_utc": "2027-01-01T07:02:56.511577+00:00",
+ "orders": {
+  "63MOONS": 0.0,
+  "COROMANDEL": 0.0,
+  "DIVISLAB": 0.04275136548618552,
+  "FSL": 0.04275136548618552
+ },
+ "fills_today": [
+  {
+   "symbol": "ABDL",
+   "side": "buy",
+   "qty": 50,
+   "price": 875.99,
+   "costs": 52.21
+  }
+ ],
+ "nav": 1011992.579249616
+}

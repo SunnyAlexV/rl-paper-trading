@@ -1,0 +1,118 @@
+{
+ "decided_after_close_of": "2026-12-17",
+ "created_utc": "2027-01-01T07:06:18.466834+00:00",
+ "orders": {
+  "ABDL": 0.05,
+  "ADANIPORTS": 0.05,
+  "AFFLE": 0.05,
+  "CIPLA": 0.05,
+  "CONCOR": 0.0,
+  "EMCURE": 0.05,
+  "ENTERO": 0.05,
+  "FILATEX": 0.05,
+  "GLAND": 0.05,
+  "HONASA": 0.05,
+  "ICICIBANK": 0.0,
+  "IPCALAB": 0.0,
+  "KPRMILL": 0.05,
+  "LEMONTREE": 0.0,
+  "LGEINDIA": 0.05,
+  "ONESOURCE": 0.05,
+  "PRICOLLTD": 0.05,
+  "SHREEJISPG": 0.0,
+  "SHYAMMETL": 0.05,
+  "TFCILTD": 0.05,
+  "THELEELA": 0.05,
+  "TIPSMUSIC": 0.05,
+  "USHAMART": 0.05,
+  "VENUSPIPES": 0.05,
+  "WHIRLPOOL": 0.05
+ },
+ "fills_today": [
+  {
+   "symbol": "63MOONS",
+   "side": "sell",
+   "qty": 5,
+   "price": 912.31,
+   "costs": 20.51
+  },
+  {
+   "symbol": "BLACKBUCK",
+   "side": "sell",
+   "qty": 9,
+   "price": 511.7,
+   "costs": 20.51
+  },
+  {
+   "symbol": "GENUSPOWER",
+   "side": "sell",
+   "qty": 19,
+   "price": 242.8,
+   "costs": 20.51
+  },
+  {
+   "symbol": "NAZARA",
+   "side": "sell",
+   "qty": 12,
+   "price": 368.78,
+   "costs": 19.51
+  },
+  {
+   "symbol": "SHYAMMETL",
+   "side": "sell",
+   "qty": 3,
+   "price": 1305.75,
+   "costs": 19.49
+  },
+  {
+   "symbol": "USHAMART",
+   "side": "sell",
+   "qty": 10,
+   "price": 442.73,
+   "costs": 19.51
+  },
+  {
+   "symbol": "ENTERO",
+   "side": "buy",
+   "qty": 2,
+   "price": 1700.94,
+   "costs": 3.64
+  },
+  {
+   "symbol": "FILATEX",
+   "side": "buy",
+   "qty": 42,
+   "price": 109.55,
+   "costs": 5.86
+  },
+  {
+   "symbol": "ICICIBANK",
+   "side": "buy",
+   "qty": 2,
+   "price": 1639.32,
+   "costs": 3.61
+  },
+  {
+   "symbol": "SHREEJISPG",
+   "side": "buy",
+   "qty": 5,
+   "price": 885.79,
+   "costs": 4.83
+  },
+  {
+   "symbol": "TIPSMUSIC",
+   "side": "buy",
+   "qty": 6,
+   "price": 755.45,
+   "costs": 5.85
+  },
+  {
+   "symbol": "VENUSPIPES",
+   "side": "buy",
+   "qty": 2,
+   "price": 1681.83,
+   "costs": 3.63
+  }
+ ],
+ "nav": 94659.99290052464
+}

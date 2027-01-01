@@ -1,14 +1,50 @@
 {
  "decided_after_close_of": "2026-12-28",
- "created_utc": "2026-12-28T15:18:13.550553+00:00",
- "orders": {
-  "COROMANDEL": 0.0,
-  "INDGN": 0.0,
-  "INDIANB": 0.0,
-  "PAYTM": 0.05255101922198546,
-  "SAMMAANCAP": 0.05255101922198546,
-  "TFCILTD": 0.05255101922198546
- },
- "fills_today": [],
- "nav": 104100.21760989072
+ "created_utc": "2027-01-01T07:09:20.222258+00:00",
+ "orders": {},
+ "fills_today": [
+  {
+   "symbol": "INDGN",
+   "side": "sell",
+   "qty": 9,
+   "price": 705.74,
+   "costs": 21.58
+  },
+  {
+   "symbol": "LALPATHLAB",
+   "side": "sell",
+   "qty": 2,
+   "price": 1940.13,
+   "costs": 19.49
+  },
+  {
+   "symbol": "LGEINDIA",
+   "side": "sell",
+   "qty": 3,
+   "price": 1657.69,
+   "costs": 20.53
+  },
+  {
+   "symbol": "GABRIEL",
+   "side": "buy",
+   "qty": 3,
+   "price": 1406.81,
+   "costs": 4.79
+  },
+  {
+   "symbol": "GENUSPOWER",
+   "side": "buy",
+   "qty": 23,
+   "price": 220.19,
+   "costs": 5.95
+  },
+  {
+   "symbol": "PAYTM",
+   "side": "buy",
+   "qty": 3,
+   "price": 1605.93,
+   "costs": 5.9
+  }
+ ],
+ "nav": 104128.14097273475
 }

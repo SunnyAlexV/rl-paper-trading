@@ -1,6 +1,6 @@
 {
  "decided_after_close_of": "2026-12-30",
- "created_utc": "2026-12-30T15:18:39.606352+00:00",
+ "created_utc": "2027-01-01T07:10:26.009879+00:00",
  "orders": {
   "BALRAMCHIN": 0.05,
   "BSOFT": 0.05,
@@ -78,6 +78,13 @@
    "costs": 4.8
   },
   {
+   "symbol": "HONASA",
+   "side": "buy",
+   "qty": 1,
+   "price": 565.29,
+   "costs": 1.11
+  },
+  {
    "symbol": "ITCHOTELS",
    "side": "buy",
    "qty": 23,
@@ -87,16 +94,16 @@
   {
    "symbol": "LEMONTREE",
    "side": "buy",
-   "qty": 41,
+   "qty": 40,
    "price": 112.57,
-   "costs": 5.86
+   "costs": 5.84
   },
   {
    "symbol": "NCC",
    "side": "buy",
-   "qty": 42,
+   "qty": 41,
    "price": 111.12,
-   "costs": 5.87
+   "costs": 5.85
   },
   {
    "symbol": "RATNAVEER",
@@ -104,7 +111,21 @@
    "qty": 20,
    "price": 228.27,
    "costs": 5.86
+  },
+  {
+   "symbol": "TFCILTD",
+   "side": "buy",
+   "qty": 1,
+   "price": 156.51,
+   "costs": 0.03
+  },
+  {
+   "symbol": "TIPSMUSIC",
+   "side": "buy",
+   "qty": 1,
+   "price": 761.21,
+   "costs": 1.14
   }
  ],
- "nav": 92393.62742533146
+ "nav": 90508.2478608175
 }

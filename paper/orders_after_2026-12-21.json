@@ -1,0 +1,22 @@
+{
+ "decided_after_close_of": "2026-12-21",
+ "created_utc": "2027-01-01T07:07:16.562047+00:00",
+ "orders": {},
+ "fills_today": [
+  {
+   "symbol": "INDIANB",
+   "side": "sell",
+   "qty": 5,
+   "price": 924.74,
+   "costs": 20.51
+  },
+  {
+   "symbol": "TIPSMUSIC",
+   "side": "buy",
+   "qty": 6,
+   "price": 748.35,
+   "costs": 4.84
+  }
+ ],
+ "nav": 105170.1178996333
+}

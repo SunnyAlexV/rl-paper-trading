@@ -1,0 +1,31 @@
+{
+ "decided_after_close_of": "2026-12-17",
+ "created_utc": "2027-01-01T07:06:16.340012+00:00",
+ "orders": {
+  "AFFLE": 0.05470680580202503
+ },
+ "fills_today": [
+  {
+   "symbol": "CARBORUNIV",
+   "side": "sell",
+   "qty": 56,
+   "price": 1089.12,
+   "costs": 78.62
+  },
+  {
+   "symbol": "FSL",
+   "side": "sell",
+   "qty": 174,
+   "price": 299.76,
+   "costs": 69.29
+  },
+  {
+   "symbol": "FILATEX",
+   "side": "buy",
+   "qty": 523,
+   "price": 109.58,
+   "costs": 67.74
+  }
+ ],
+ "nav": 1038726.234386025
+}

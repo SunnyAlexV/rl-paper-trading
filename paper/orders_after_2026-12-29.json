@@ -1,50 +1,7 @@
 {
  "decided_after_close_of": "2026-12-29",
- "created_utc": "2026-12-29T15:18:19.278734+00:00",
+ "created_utc": "2027-01-01T07:09:51.232491+00:00",
  "orders": {},
- "fills_today": [
-  {
-   "symbol": "COROMANDEL",
-   "side": "sell",
-   "qty": 2,
-   "price": 2088.83,
-   "costs": 19.5
-  },
-  {
-   "symbol": "INDGN",
-   "side": "sell",
-   "qty": 9,
-   "price": 706.63,
-   "costs": 21.58
-  },
-  {
-   "symbol": "INDIANB",
-   "side": "sell",
-   "qty": 5,
-   "price": 871.75,
-   "costs": 19.5
-  },
-  {
-   "symbol": "PAYTM",
-   "side": "buy",
-   "qty": 3,
-   "price": 1611.33,
-   "costs": 5.91
-  },
-  {
-   "symbol": "SAMMAANCAP",
-   "side": "buy",
-   "qty": 46,
-   "price": 117.06,
-   "costs": 6.01
-  },
-  {
-   "symbol": "TFCILTD",
-   "side": "buy",
-   "qty": 33,
-   "price": 161.55,
-   "costs": 6.0
-  }
- ],
- "nav": 103850.84272083495
+ "fills_today": [],
+ "nav": 104318.39097273476
 }

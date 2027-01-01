@@ -1,0 +1,113 @@
+{
+ "decided_after_close_of": "2026-12-11",
+ "created_utc": "2027-01-01T07:04:09.606603+00:00",
+ "orders": {
+  "ADANIPORTS": 0.05,
+  "AFFLE": 0.05,
+  "BLACKBUCK": 0.05,
+  "CARBORUNIV": 0.05,
+  "EMCURE": 0.05,
+  "GABRIEL": 0.05,
+  "GLAND": 0.05,
+  "GOODLUCK": 0.0,
+  "HONASA": 0.05,
+  "IIFLCAPS": 0.0,
+  "INDIANB": 0.0,
+  "IPCALAB": 0.0,
+  "KPRMILL": 0.0,
+  "LALPATHLAB": 0.05,
+  "LEMONTREE": 0.05,
+  "LGEINDIA": 0.05,
+  "MANKIND": 0.05,
+  "NAZARA": 0.0,
+  "NCC": 0.05,
+  "POONAWALLA": 0.0,
+  "PVRINOX": 0.05,
+  "SAMMAANCAP": 0.05,
+  "SYNGENE": 0.05,
+  "TATACOMM": 0.05,
+  "THELEELA": 0.05,
+  "THERMAX": 0.05,
+  "UNITDSPR": 0.05
+ },
+ "fills_today": [
+  {
+   "symbol": "AJANTPHARM",
+   "side": "sell",
+   "qty": 1,
+   "price": 3313.12,
+   "costs": 18.46
+  },
+  {
+   "symbol": "BLACKBUCK",
+   "side": "sell",
+   "qty": 9,
+   "price": 519.69,
+   "costs": 20.51
+  },
+  {
+   "symbol": "FSL",
+   "side": "sell",
+   "qty": 15,
+   "price": 292.78,
+   "costs": 19.5
+  },
+  {
+   "symbol": "LENSKART",
+   "side": "sell",
+   "qty": 6,
+   "price": 707.7,
+   "costs": 19.5
+  },
+  {
+   "symbol": "SYNGENE",
+   "side": "sell",
+   "qty": 10,
+   "price": 453.68,
+   "costs": 20.51
+  },
+  {
+   "symbol": "IIFLCAPS",
+   "side": "buy",
+   "qty": 15,
+   "price": 312.18,
+   "costs": 5.88
+  },
+  {
+   "symbol": "NAZARA",
+   "side": "buy",
+   "qty": 12,
+   "price": 375.22,
+   "costs": 5.84
+  },
+  {
+   "symbol": "NCC",
+   "side": "buy",
+   "qty": 38,
+   "price": 122.07,
+   "costs": 5.87
+  },
+  {
+   "symbol": "SAMMAANCAP",
+   "side": "buy",
+   "qty": 37,
+   "price": 125.57,
+   "costs": 5.87
+  },
+  {
+   "symbol": "TATACOMM",
+   "side": "buy",
+   "qty": 2,
+   "price": 1735.88,
+   "costs": 3.65
+  },
+  {
+   "symbol": "UNITDSPR",
+   "side": "buy",
+   "qty": 3,
+   "price": 1432.79,
+   "costs": 4.81
+  }
+ ],
+ "nav": 93960.73336062877
+}

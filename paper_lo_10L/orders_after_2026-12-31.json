@@ -1,12 +1,20 @@
 {
  "decided_after_close_of": "2026-12-31",
- "created_utc": "2026-12-31T15:18:31.332385+00:00",
+ "created_utc": "2027-01-01T07:10:58.242696+00:00",
  "orders": {
   "INDGN": 0.0,
   "KPRMILL": 0.0,
-  "PAYTM": 0.06972392998534072,
-  "RATNAVEER": 0.06972392998534072
+  "PAYTM": 0.07003365156217706,
+  "RATNAVEER": 0.07003365156217706
  },
- "fills_today": [],
- "nav": 1012036.121332902
+ "fills_today": [
+  {
+   "symbol": "TFCILTD",
+   "side": "buy",
+   "qty": 572,
+   "price": 126.05,
+   "costs": 85.51
+  }
+ ],
+ "nav": 1006729.0186143381
 }

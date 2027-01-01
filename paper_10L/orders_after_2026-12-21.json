@@ -1,0 +1,29 @@
+{
+ "decided_after_close_of": "2026-12-21",
+ "created_utc": "2027-01-01T07:07:17.661054+00:00",
+ "orders": {},
+ "fills_today": [
+  {
+   "symbol": "INDIANB",
+   "side": "sell",
+   "qty": 53,
+   "price": 924.66,
+   "costs": 66.17
+  },
+  {
+   "symbol": "TIPSMUSIC",
+   "side": "buy",
+   "qty": 70,
+   "price": 748.52,
+   "costs": 61.82
+  },
+  {
+   "symbol": "WHIRLPOOL",
+   "side": "buy",
+   "qty": 66,
+   "price": 796.21,
+   "costs": 62.85
+  }
+ ],
+ "nav": 1038464.4264386398
+}

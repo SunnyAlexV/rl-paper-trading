@@ -1,0 +1,20 @@
+{
+ "decided_after_close_of": "2026-12-11",
+ "created_utc": "2027-01-01T07:04:12.677847+00:00",
+ "orders": {
+  "BAJAJ-AUTO": 0.0,
+  "DIVISLAB": 0.0,
+  "NCC": 0.04124335706882276,
+  "SYNGENE": 0.04124335706882276
+ },
+ "fills_today": [
+  {
+   "symbol": "SAMMAANCAP",
+   "side": "buy",
+   "qty": 51,
+   "price": 125.57,
+   "costs": 7.2
+  }
+ ],
+ "nav": 970600.7245039492
+}

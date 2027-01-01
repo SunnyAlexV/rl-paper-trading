@@ -1,0 +1,108 @@
+{
+ "decided_after_close_of": "2026-12-18",
+ "created_utc": "2027-01-01T07:06:49.744804+00:00",
+ "orders": {
+  "ABDL": 0.0,
+  "ADANIPORTS": 0.05,
+  "AFFLE": 0.05,
+  "CIPLA": 0.0,
+  "EMCURE": 0.0,
+  "ENTERO": 0.0,
+  "FILATEX": 0.05,
+  "GABRIEL": 0.05,
+  "GLAND": 0.05,
+  "HONASA": 0.05,
+  "ICICIBANK": 0.05,
+  "KPRMILL": 0.0,
+  "LGEINDIA": 0.0,
+  "MPHASIS": 0.05,
+  "ONESOURCE": 0.05,
+  "PAYTM": 0.05,
+  "PHOENIXLTD": 0.05,
+  "PRICOLLTD": 0.0,
+  "PVRINOX": 0.05,
+  "SHYAMMETL": 0.0,
+  "SSWL": 0.05,
+  "TFCILTD": 0.05,
+  "THELEELA": 0.05,
+  "TIPSMUSIC": 0.05,
+  "TRENT": 0.05,
+  "TVSMOTOR": 0.05,
+  "USHAMART": 0.05,
+  "VENUSPIPES": 0.0,
+  "WHIRLPOOL": 0.05
+ },
+ "fills_today": [
+  {
+   "symbol": "CONCOR",
+   "side": "sell",
+   "qty": 11,
+   "price": 406.27,
+   "costs": 19.51
+  },
+  {
+   "symbol": "ICICIBANK",
+   "side": "sell",
+   "qty": 2,
+   "price": 1659.07,
+   "costs": 18.46
+  },
+  {
+   "symbol": "IPCALAB",
+   "side": "sell",
+   "qty": 2,
+   "price": 1881.96,
+   "costs": 19.48
+  },
+  {
+   "symbol": "LEMONTREE",
+   "side": "sell",
+   "qty": 38,
+   "price": 123.43,
+   "costs": 20.52
+  },
+  {
+   "symbol": "SHREEJISPG",
+   "side": "sell",
+   "qty": 5,
+   "price": 923.19,
+   "costs": 20.51
+  },
+  {
+   "symbol": "CIPLA",
+   "side": "buy",
+   "qty": 3,
+   "price": 1520.92,
+   "costs": 5.86
+  },
+  {
+   "symbol": "PRICOLLTD",
+   "side": "buy",
+   "qty": 7,
+   "price": 628.68,
+   "costs": 4.82
+  },
+  {
+   "symbol": "SHYAMMETL",
+   "side": "buy",
+   "qty": 3,
+   "price": 1303.65,
+   "costs": 4.73
+  },
+  {
+   "symbol": "TFCILTD",
+   "side": "buy",
+   "qty": 28,
+   "price": 167.43,
+   "costs": 5.88
+  },
+  {
+   "symbol": "USHAMART",
+   "side": "buy",
+   "qty": 10,
+   "price": 450.33,
+   "costs": 5.84
+  }
+ ],
+ "nav": 94747.3905500832
+}

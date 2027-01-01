@@ -1,0 +1,61 @@
+{
+ "decided_after_close_of": "2026-12-24",
+ "created_utc": "2027-01-01T07:08:54.224669+00:00",
+ "orders": {
+  "63MOONS": 0.04169368074920299,
+  "GABRIEL": 0.04169368074920299,
+  "LALPATHLAB": 0.0
+ },
+ "fills_today": [
+  {
+   "symbol": "AFFLE",
+   "side": "sell",
+   "qty": 27,
+   "price": 1528.77,
+   "costs": 57.88
+  },
+  {
+   "symbol": "GRWRHITECH",
+   "side": "sell",
+   "qty": 5,
+   "price": 7181.03,
+   "costs": 52.68
+  },
+  {
+   "symbol": "INDGN",
+   "side": "sell",
+   "qty": 61,
+   "price": 720.63,
+   "costs": 60.98
+  },
+  {
+   "symbol": "PHOENIXLTD",
+   "side": "sell",
+   "qty": 18,
+   "price": 2282.16,
+   "costs": 57.88
+  },
+  {
+   "symbol": "BALRAMCHIN",
+   "side": "buy",
+   "qty": 63,
+   "price": 646.25,
+   "costs": 48.63
+  },
+  {
+   "symbol": "BSOFT",
+   "side": "buy",
+   "qty": 154,
+   "price": 264.18,
+   "costs": 48.62
+  },
+  {
+   "symbol": "GENUSPOWER",
+   "side": "buy",
+   "qty": 182,
+   "price": 224.19,
+   "costs": 48.65
+  }
+ ],
+ "nav": 975291.6689664926
+}

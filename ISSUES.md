@@ -23,6 +23,27 @@ Possible fixes (Sunny to decide; a fix to trading code is a separate dated commi
 trading days; or (b) only accept a factor that is confirmed by an NSE corporate-action record or is a large split-like
 jump. Next known risk date: any weekend special session announced by NSE.
 
+## 2. Missed daily runs, 7–24 Dec 2026 (found 28 Dec 2026; REPLAYED 1 Jan 2027)
+
+The daily run did not run for 14 sessions, and the 28 Dec run stepped each account once across the gap (late fills, no
+NAV rows, skipped corporate actions, e.g. the SBCL 2:1 bonus in the primary). Replaced by a day-by-day replay with no
+lookahead: see "Fix, 1 Jan 2027 (operations)" in PREREGISTRATION.md. Still open: why the job did not run, and there is
+no alert when it does not (monthly review 2026-12, proposal 3); `paper_trade.py` still applies corporate actions only on
+the day it processes, so any future multi-day step would skip them again (proposal 1).
+
+## 3. Renamed stocks lose their price 500 trading days after the rename (found 1 Jan 2027; OPEN)
+
+`alpha/bhav_panel.stitch_renames` keys a renamed stock by its OLD symbol while the 500-day window
+(`roll_window.py`) still contains a day under that name. When the window rolls past the last old-name file, the same
+stock reappears under its NEW symbol. A holding recorded under the old symbol then has no price: it is valued at zero
+(`p_close` falls back to 0), it is not counted as held by the band rules (so a replacement can be bought next to it),
+and orders for it cannot fill. It hit in December 2026 because two renames from December 2024 rolled out:
+IIFLSEC → IIFLCAPS (ISIN INE489L01022, last old-name file 2 Dec 2024), held by `paper_daily_10L` (150 shares),
+`paper_daily_1L` (14) and `paper_hi_10L` (117); and GMRINFRA → GMRAIRPORT (INE776C01039, last old-name file
+10 Dec 2024), bought by `paper_null_10L` (489 shares on 11 Dec 2026, zero from 18 Dec). This is what fails
+`check_integrity.py` and `tests/test_integrity.py` since 28 Dec. Possible fixes (Sunny to decide; a dated fix entry):
+key stocks by ISIN, or map held old symbols to the current symbol for the same ISIN before each run.
+
 ## Engine tests (added 27 Nov 2026)
 
 `tests/` (run: `python3 -m pytest -q tests`): costs (STT rounding, DP, stamp, ETF fees), tax (rates, exemption, set-off,

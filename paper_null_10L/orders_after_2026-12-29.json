@@ -1,41 +1,12 @@
 {
  "decided_after_close_of": "2026-12-29",
- "created_utc": "2026-12-29T15:18:40.320862+00:00",
+ "created_utc": "2027-01-01T07:09:58.678679+00:00",
  "orders": {
-  "ASHOKLEY": 0.05038404197022406,
+  "ADANIPORTS": 0.052143570630465985,
+  "ASHOKLEY": 0.052143570630465985,
   "CGPOWER": 0.0,
-  "DLF": 0.0,
-  "GMRAIRPORT": 0.05038404197022406
+  "DLF": 0.0
  },
- "fills_today": [
-  {
-   "symbol": "BHEL",
-   "side": "sell",
-   "qty": 116,
-   "price": 451.85,
-   "costs": 69.3
-  },
-  {
-   "symbol": "SBICARD",
-   "side": "sell",
-   "qty": 87,
-   "price": 529.29,
-   "costs": 63.06
-  },
-  {
-   "symbol": "ADANIPORTS",
-   "side": "buy",
-   "qty": 27,
-   "price": 1827.3,
-   "costs": 58.25
-  },
-  {
-   "symbol": "APLAPOLLO",
-   "side": "buy",
-   "qty": 30,
-   "price": 1595.5,
-   "costs": 56.97
-  }
- ],
- "nav": 992908.6857954344
+ "fills_today": [],
+ "nav": 948745.0601036396
 }

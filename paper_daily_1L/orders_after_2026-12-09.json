@@ -1,0 +1,105 @@
+{
+ "decided_after_close_of": "2026-12-09",
+ "created_utc": "2027-01-01T07:02:53.342171+00:00",
+ "orders": {
+  "ABDL": 0.0,
+  "ADANIPORTS": 0.05,
+  "AJANTPHARM": 0.05,
+  "BLACKBUCK": 0.05,
+  "CARBORUNIV": 0.05,
+  "COROMANDEL": 0.0,
+  "EMCURE": 0.05,
+  "FSL": 0.05,
+  "GLAND": 0.05,
+  "GOODLUCK": 0.05,
+  "HONASA": 0.05,
+  "IIFLSEC": 0.05,
+  "INDGN": 0.0,
+  "INDIANB": 0.05,
+  "IPCALAB": 0.05,
+  "KPRMILL": 0.05,
+  "LALPATHLAB": 0.05,
+  "LENSKART": 0.05,
+  "LGEINDIA": 0.05,
+  "MANKIND": 0.05,
+  "NAZARA": 0.0,
+  "POONAWALLA": 0.05,
+  "PVRINOX": 0.0,
+  "SYNGENE": 0.05,
+  "TATACOMM": 0.0,
+  "THELEELA": 0.05
+ },
+ "fills_today": [
+  {
+   "symbol": "EMAMILTD",
+   "side": "sell",
+   "qty": 11,
+   "price": 419.35,
+   "costs": 20.51
+  },
+  {
+   "symbol": "FSL",
+   "side": "sell",
+   "qty": 16,
+   "price": 295.83,
+   "costs": 20.52
+  },
+  {
+   "symbol": "KPRMILL",
+   "side": "sell",
+   "qty": 1,
+   "price": 1246.14,
+   "costs": 16.39
+  },
+  {
+   "symbol": "LENSKART",
+   "side": "sell",
+   "qty": 6,
+   "price": 720.75,
+   "costs": 19.5
+  },
+  {
+   "symbol": "SGLTL",
+   "side": "sell",
+   "qty": 11,
+   "price": 399.76,
+   "costs": 19.5
+  },
+  {
+   "symbol": "ABDL",
+   "side": "buy",
+   "qty": 5,
+   "price": 875.88,
+   "costs": 4.82
+  },
+  {
+   "symbol": "AJANTPHARM",
+   "side": "buy",
+   "qty": 1,
+   "price": 3271.85,
+   "costs": 3.61
+  },
+  {
+   "symbol": "GOODLUCK",
+   "side": "buy",
+   "qty": 1,
+   "price": 494.97,
+   "costs": 0.09
+  },
+  {
+   "symbol": "INDGN",
+   "side": "buy",
+   "qty": 7,
+   "price": 701.4,
+   "costs": 5.92
+  },
+  {
+   "symbol": "INDIANB",
+   "side": "buy",
+   "qty": 5,
+   "price": 924.26,
+   "costs": 5.87
+  }
+ ],
+ "nav": 98903.19674571854
+}

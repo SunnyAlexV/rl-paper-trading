@@ -1,50 +1,7 @@
 {
  "decided_after_close_of": "2026-12-29",
- "created_utc": "2026-12-29T15:18:22.564851+00:00",
+ "created_utc": "2027-01-01T07:09:52.281646+00:00",
  "orders": {},
- "fills_today": [
-  {
-   "symbol": "INDGN",
-   "side": "sell",
-   "qty": 76,
-   "price": 706.52,
-   "costs": 71.35
-  },
-  {
-   "symbol": "INDIANB",
-   "side": "sell",
-   "qty": 53,
-   "price": 871.67,
-   "costs": 63.07
-  },
-  {
-   "symbol": "JUBLFOOD",
-   "side": "sell",
-   "qty": 116,
-   "price": 408.73,
-   "costs": 64.11
-  },
-  {
-   "symbol": "PAYTM",
-   "side": "buy",
-   "qty": 30,
-   "price": 1611.4,
-   "costs": 57.06
-  },
-  {
-   "symbol": "SAMMAANCAP",
-   "side": "buy",
-   "qty": 420,
-   "price": 117.08,
-   "costs": 58.22
-  },
-  {
-   "symbol": "TFCILTD",
-   "side": "buy",
-   "qty": 304,
-   "price": 161.56,
-   "costs": 58.2
-  }
- ],
- "nav": 1019581.0885561479
+ "fills_today": [],
+ "nav": 1033430.2905638302
 }

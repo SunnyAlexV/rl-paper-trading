@@ -1,0 +1,14 @@
+{
+ "decided_after_close_of": "2026-12-28",
+ "created_utc": "2026-12-28T15:18:13.550553+00:00",
+ "orders": {
+  "COROMANDEL": 0.0,
+  "INDGN": 0.0,
+  "INDIANB": 0.0,
+  "PAYTM": 0.05255101922198546,
+  "SAMMAANCAP": 0.05255101922198546,
+  "TFCILTD": 0.05255101922198546
+ },
+ "fills_today": [],
+ "nav": 104100.21760989072
+}

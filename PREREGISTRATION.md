@@ -262,3 +262,31 @@ checks only), 12 months (late Nov 2027) and 24 months (late Nov 2028). The month
 primary against the Nifty 50 / Nifty 500 and the backtest's normal ranges, what the post-trade ledger learned, and what
 was and was not shown at the t >= 2.8 bar. After that, what happens next is Sunny's decision; nothing changes
 automatically, and real money stays off the table unless he decides otherwise.
+
+## Fix, 1 Jan 2027 (operations, decided by Sunny): day-by-day replay of the missed sessions 7–24 Dec 2026
+
+The daily run did not run from 7 to 24 Dec 2026 (14 NSE sessions). The 28 Dec run then stepped every account once, from
+its 4 Dec state to 28 Dec: orders written on 4 Dec were filled at the 28 Dec open, `nav.csv` had no rows for the gap, and
+corporate actions with ex-dates in the gap were skipped (the primary kept 49 SBCL shares after the 2:1 bonus of 24 Dec
+instead of 147). Sunny decided on 1 Jan 2027 to replace those records with what the unchanged engine would have done on
+each missed day.
+
+- **Method.** Starting from each account's committed 4 Dec state (commit `eb14e2b`), `alpha/paper_trade.py` was run with
+  `--no-download --date D` for every NSE session from 7 Dec to 31 Dec, in order, for all 11 accounts in `paper/fleet.json`.
+  For each day D the data folders (`data/bhav/raw`, `data/deliv`, `data/fo`) held exactly the 500 trading days of files
+  ending on D, as `roll_window.py` leaves them after a normal nightly run, and every cache was rebuilt, so no decision
+  could see data after D's close. Code, configs and rules are unchanged (the engine is the same as on 4 Dec).
+- **Check.** The same method, replaying 4 Dec from the committed 3 Dec state, reproduced all 11 accounts' 4 Dec
+  orders, fills, share counts, cash and NAV exactly.
+- **Records.** The replay's `state.json`, `nav.csv` and `orders_after_<date>.json` (7–31 Dec) replace the catch-up
+  records. The four catch-up order files (28–31 Dec) and the catch-up `state.json` / `nav.csv` are kept in
+  `<account>/superseded_2026-12-28/`. Their lines stay in `ledger.txt` as history, and the replay's lines are appended.
+  The replayed order files carry a `created_utc` of 1 Jan 2027: they were written then, from data up to each day's close.
+  Their orders were never seen by anyone before the replay.
+- **Effect (post-tax NAV on 31 Dec, catch-up → replay).** Primary `paper_mdeliv_10L`: Rs 10,06,927 → Rs 10,44,030
+  (+0.7% → +4.4% since start; the SBCL bonus is booked on 24 Dec). Max drawdown -3.5% (18 → 31 Dec), now observed
+  day by day. `paper_integ_10L` and `paper_mom_10L` are unchanged (no orders in the window). Others: `paper` +1.3%,
+  `paper_10L` +1.1%, `paper_timed_10L` +1.5%, `paper_hi_10L` +0.8%, `paper_lo_10L` -0.5%, `paper_daily_10L` -1.2%,
+  `paper_daily_1L` -2.3%, `paper_null_10L` -4.5% (partly the rename bug below, ISSUES.md #3).
+- **Not fixed here.** Holdings under retired symbols (ISSUES.md #3: IIFLSEC in three accounts, GMRINFRA in the null
+  control) are still valued at zero; the replay reproduces what the engine does, bug included.

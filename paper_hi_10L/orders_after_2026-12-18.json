@@ -1,0 +1,43 @@
+{
+ "decided_after_close_of": "2026-12-18",
+ "created_utc": "2027-01-01T07:06:51.202349+00:00",
+ "orders": {
+  "BLACKBUCK": 0.0,
+  "GRWRHITECH": 0.04102034233992565,
+  "ICICIBANK": 0.04102034233992565,
+  "IPCALAB": 0.0,
+  "PHOENIXLTD": 0.04102034233992565,
+  "VENUSPIPES": 0.0
+ },
+ "fills_today": [
+  {
+   "symbol": "NAZARA",
+   "side": "sell",
+   "qty": 93,
+   "price": 362.72,
+   "costs": 50.6
+  },
+  {
+   "symbol": "SHRIPISTON",
+   "side": "sell",
+   "qty": 8,
+   "price": 4519.51,
+   "costs": 52.69
+  },
+  {
+   "symbol": "TFCILTD",
+   "side": "buy",
+   "qty": 209,
+   "price": 167.44,
+   "costs": 41.56
+  },
+  {
+   "symbol": "VENUSPIPES",
+   "side": "buy",
+   "qty": 20,
+   "price": 1671.4,
+   "costs": 39.26
+  }
+ ],
+ "nav": 992361.9964597308
+}

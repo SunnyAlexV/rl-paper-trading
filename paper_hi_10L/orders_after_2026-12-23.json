@@ -1,0 +1,59 @@
+{
+ "decided_after_close_of": "2026-12-23",
+ "created_utc": "2027-01-01T07:08:22.451011+00:00",
+ "orders": {
+  "AFFLE": 0.0,
+  "BALRAMCHIN": 0.04157440238314128,
+  "BSOFT": 0.04157440238314128,
+  "GENUSPOWER": 0.04157440238314128,
+  "GRWRHITECH": 0.0,
+  "INDGN": 0.0,
+  "LEMONTREE": 0.04157440238314128,
+  "PHOENIXLTD": 0.0
+ },
+ "fills_today": [
+  {
+   "symbol": "ABDL",
+   "side": "sell",
+   "qty": 50,
+   "price": 802.99,
+   "costs": 56.84
+  },
+  {
+   "symbol": "KPRMILL",
+   "side": "sell",
+   "qty": 33,
+   "price": 1219.16,
+   "costs": 56.84
+  },
+  {
+   "symbol": "LGEINDIA",
+   "side": "sell",
+   "qty": 23,
+   "price": 1649.16,
+   "costs": 54.76
+  },
+  {
+   "symbol": "LALPATHLAB",
+   "side": "buy",
+   "qty": 21,
+   "price": 1938.48,
+   "costs": 48.63
+  },
+  {
+   "symbol": "SAMMAANCAP",
+   "side": "buy",
+   "qty": 354,
+   "price": 119.28,
+   "costs": 49.91
+  },
+  {
+   "symbol": "WELSPUNLIV",
+   "side": "buy",
+   "qty": 161,
+   "price": 261.37,
+   "costs": 49.89
+  }
+ ],
+ "nav": 984211.6076216901
+}

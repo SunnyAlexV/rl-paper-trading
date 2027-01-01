@@ -1,0 +1,139 @@
+{
+ "decided_after_close_of": "2026-12-10",
+ "created_utc": "2027-01-01T07:03:34.693138+00:00",
+ "orders": {
+  "ADANIPORTS": 0.05,
+  "AJANTPHARM": 0.0,
+  "BLACKBUCK": 0.0,
+  "CARBORUNIV": 0.05,
+  "EMCURE": 0.05,
+  "FSL": 0.0,
+  "GLAND": 0.05,
+  "GOODLUCK": 0.05,
+  "HONASA": 0.05,
+  "IIFLCAPS": 0.05,
+  "INDIANB": 0.05,
+  "IPCALAB": 0.05,
+  "KPRMILL": 0.05,
+  "LALPATHLAB": 0.05,
+  "LENSKART": 0.0,
+  "LGEINDIA": 0.05,
+  "MANKIND": 0.05,
+  "NAZARA": 0.05,
+  "NCC": 0.05,
+  "POONAWALLA": 0.05,
+  "SAMMAANCAP": 0.05,
+  "SYNGENE": 0.0,
+  "TATACOMM": 0.05,
+  "THELEELA": 0.05,
+  "UNITDSPR": 0.05
+ },
+ "fills_today": [
+  {
+   "symbol": "ABDL",
+   "side": "sell",
+   "qty": 5,
+   "price": 840.43,
+   "costs": 19.5
+  },
+  {
+   "symbol": "COROMANDEL",
+   "side": "sell",
+   "qty": 2,
+   "price": 1968.88,
+   "costs": 19.49
+  },
+  {
+   "symbol": "GOODLUCK",
+   "side": "sell",
+   "qty": 1,
+   "price": 499.53,
+   "costs": 15.36
+  },
+  {
+   "symbol": "HONASA",
+   "side": "sell",
+   "qty": 1,
+   "price": 552.01,
+   "costs": 16.36
+  },
+  {
+   "symbol": "INDGN",
+   "side": "sell",
+   "qty": 7,
+   "price": 689.61,
+   "costs": 20.52
+  },
+  {
+   "symbol": "NAZARA",
+   "side": "sell",
+   "qty": 12,
+   "price": 379.78,
+   "costs": 20.51
+  },
+  {
+   "symbol": "PVRINOX",
+   "side": "sell",
+   "qty": 2,
+   "price": 1690.52,
+   "costs": 18.47
+  },
+  {
+   "symbol": "TATACOMM",
+   "side": "sell",
+   "qty": 2,
+   "price": 1763.0,
+   "costs": 19.47
+  },
+  {
+   "symbol": "THELEELA",
+   "side": "sell",
+   "qty": 1,
+   "price": 707.62,
+   "costs": 16.37
+  },
+  {
+   "symbol": "FSL",
+   "side": "buy",
+   "qty": 15,
+   "price": 298.12,
+   "costs": 4.84
+  },
+  {
+   "symbol": "GLAND",
+   "side": "buy",
+   "qty": 1,
+   "price": 3491.8,
+   "costs": 3.65
+  },
+  {
+   "symbol": "LENSKART",
+   "side": "buy",
+   "qty": 6,
+   "price": 718.55,
+   "costs": 4.81
+  },
+  {
+   "symbol": "MANKIND",
+   "side": "buy",
+   "qty": 1,
+   "price": 2758.78,
+   "costs": 3.52
+  },
+  {
+   "symbol": "POONAWALLA",
+   "side": "buy",
+   "qty": 9,
+   "price": 500.17,
+   "costs": 5.84
+  },
+  {
+   "symbol": "SYNGENE",
+   "side": "buy",
+   "qty": 10,
+   "price": 452.96,
+   "costs": 5.85
+  }
+ ],
+ "nav": 93924.12370475277
+}

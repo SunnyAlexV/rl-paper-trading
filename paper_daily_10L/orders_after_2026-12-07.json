@@ -1,0 +1,123 @@
+{
+ "decided_after_close_of": "2026-12-07",
+ "created_utc": "2027-01-01T07:01:48.845409+00:00",
+ "orders": {
+  "ADANIPORTS": 0.05,
+  "BAJAJ-AUTO": 0.05,
+  "BLACKBUCK": 0.05,
+  "CARBORUNIV": 0.05,
+  "COROMANDEL": 0.0,
+  "EMAMILTD": 0.05,
+  "EMCURE": 0.05,
+  "FSL": 0.05,
+  "GABRIEL": 0.0,
+  "GOODLUCK": 0.05,
+  "HONASA": 0.05,
+  "IIFLSEC": 0.05,
+  "IPCALAB": 0.05,
+  "KPRMILL": 0.05,
+  "LALPATHLAB": 0.05,
+  "LENSKART": 0.05,
+  "LGEINDIA": 0.05,
+  "NAZARA": 0.05,
+  "PVRINOX": 0.05,
+  "SGLTL": 0.05,
+  "SYNGENE": 0.0,
+  "TATACOMM": 0.05,
+  "THELEELA": 0.05
+ },
+ "fills_today": [
+  {
+   "symbol": "ADANIPORTS",
+   "side": "sell",
+   "qty": 1,
+   "price": 1928.49,
+   "costs": 17.41
+  },
+  {
+   "symbol": "FSL",
+   "side": "sell",
+   "qty": 174,
+   "price": 293.72,
+   "costs": 68.25
+  },
+  {
+   "symbol": "GLAND",
+   "side": "sell",
+   "qty": 14,
+   "price": 3434.08,
+   "costs": 65.14
+  },
+  {
+   "symbol": "HONASA",
+   "side": "sell",
+   "qty": 2,
+   "price": 555.61,
+   "costs": 16.38
+  },
+  {
+   "symbol": "INDIANB",
+   "side": "sell",
+   "qty": 55,
+   "price": 913.07,
+   "costs": 67.22
+  },
+  {
+   "symbol": "THELEELA",
+   "side": "sell",
+   "qty": 2,
+   "price": 697.12,
+   "costs": 16.39
+  },
+  {
+   "symbol": "BAJAJ-AUTO",
+   "side": "buy",
+   "qty": 1,
+   "price": 10003.82,
+   "costs": 11.87
+  },
+  {
+   "symbol": "BLACKBUCK",
+   "side": "buy",
+   "qty": 1,
+   "price": 502.27,
+   "costs": 1.09
+  },
+  {
+   "symbol": "GABRIEL",
+   "side": "buy",
+   "qty": 34,
+   "price": 1453.09,
+   "costs": 58.26
+  },
+  {
+   "symbol": "GOODLUCK",
+   "side": "buy",
+   "qty": 1,
+   "price": 503.27,
+   "costs": 1.09
+  },
+  {
+   "symbol": "NAZARA",
+   "side": "buy",
+   "qty": 1,
+   "price": 387.1,
+   "costs": 0.07
+  },
+  {
+   "symbol": "SGLTL",
+   "side": "buy",
+   "qty": 120,
+   "price": 416.06,
+   "costs": 59.36
+  },
+  {
+   "symbol": "SYNGENE",
+   "side": "buy",
+   "qty": 111,
+   "price": 448.04,
+   "costs": 59.32
+  }
+ ],
+ "nav": 1000561.5567312168
+}

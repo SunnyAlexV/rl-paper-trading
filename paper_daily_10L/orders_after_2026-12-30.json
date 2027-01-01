@@ -1,6 +1,6 @@
 {
  "decided_after_close_of": "2026-12-30",
- "created_utc": "2026-12-30T15:18:36.798185+00:00",
+ "created_utc": "2027-01-01T07:10:24.984290+00:00",
  "orders": {
   "BALRAMCHIN": 0.05,
   "BSOFT": 0.05,
@@ -31,9 +31,16 @@
   {
    "symbol": "63MOONS",
    "side": "sell",
-   "qty": 57,
+   "qty": 56,
    "price": 836.3,
-   "costs": 65.12
+   "costs": 64.09
+  },
+  {
+   "symbol": "BALRAMCHIN",
+   "side": "sell",
+   "qty": 1,
+   "price": 642.56,
+   "costs": 16.36
   },
   {
    "symbol": "BSOFT",
@@ -45,9 +52,16 @@
   {
    "symbol": "GENUSPOWER",
    "side": "sell",
-   "qty": 218,
+   "qty": 216,
    "price": 220.1,
-   "costs": 65.13
+   "costs": 65.12
+  },
+  {
+   "symbol": "GLAND",
+   "side": "sell",
+   "qty": 1,
+   "price": 3340.09,
+   "costs": 18.46
   },
   {
    "symbol": "ICICIBANK",
@@ -59,9 +73,9 @@
   {
    "symbol": "IPCALAB",
    "side": "sell",
-   "qty": 26,
-   "price": 1798.68,
-   "costs": 64.09
+   "qty": 25,
+   "price": 1798.69,
+   "costs": 62.02
   },
   {
    "symbol": "PAYTM",
@@ -78,18 +92,11 @@
    "costs": 17.41
   },
   {
-   "symbol": "WHIRLPOOL",
-   "side": "sell",
-   "qty": 1,
-   "price": 751.75,
-   "costs": 16.37
-  },
-  {
    "symbol": "EMAMILTD",
    "side": "buy",
-   "qty": 110,
+   "qty": 109,
    "price": 427.48,
-   "costs": 55.81
+   "costs": 55.73
   },
   {
    "symbol": "HONASA",
@@ -101,52 +108,38 @@
   {
    "symbol": "ITCHOTELS",
    "side": "buy",
-   "qty": 239,
+   "qty": 236,
    "price": 197.61,
-   "costs": 55.85
+   "costs": 55.74
   },
   {
    "symbol": "LEMONTREE",
    "side": "buy",
-   "qty": 419,
+   "qty": 415,
    "price": 112.59,
-   "costs": 55.84
+   "costs": 55.76
   },
   {
    "symbol": "NCC",
    "side": "buy",
-   "qty": 425,
+   "qty": 421,
    "price": 111.15,
-   "costs": 55.85
+   "costs": 55.77
   },
   {
    "symbol": "RATNAVEER",
    "side": "buy",
-   "qty": 206,
+   "qty": 204,
    "price": 228.3,
-   "costs": 55.81
-  },
-  {
-   "symbol": "SHYAMMETL",
-   "side": "buy",
-   "qty": 1,
-   "price": 1235.97,
-   "costs": 1.23
+   "costs": 55.73
   },
   {
    "symbol": "TFCILTD",
    "side": "buy",
-   "qty": 8,
+   "qty": 9,
    "price": 156.51,
-   "costs": 1.23
-  },
-  {
-   "symbol": "TIPSMUSIC",
-   "side": "buy",
-   "qty": 1,
-   "price": 761.21,
-   "costs": 1.14
+   "costs": 1.26
   }
  ],
- "nav": 933296.4948649195
+ "nav": 923964.9254883265
 }

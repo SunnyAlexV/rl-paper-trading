@@ -1,0 +1,226 @@
+{
+ "decided_after_close_of": "2026-12-21",
+ "created_utc": "2027-01-01T07:07:18.759151+00:00",
+ "orders": {
+  "ADANIPORTS": 0.05,
+  "AFFLE": 0.0,
+  "FEDERALBNK": 0.05,
+  "FILATEX": 0.05,
+  "GABRIEL": 0.0,
+  "GENUSPOWER": 0.05,
+  "GLAND": 0.05,
+  "GRWRHITECH": 0.05,
+  "HONASA": 0.05,
+  "ICICIBANK": 0.05,
+  "LEMONTREE": 0.05,
+  "MPHASIS": 0.0,
+  "ONESOURCE": 0.0,
+  "OPTIEMUS": 0.05,
+  "PAYTM": 0.05,
+  "PHOENIXLTD": 0.0,
+  "PVRINOX": 0.05,
+  "SAMMAANCAP": 0.05,
+  "SSWL": 0.0,
+  "SYNGENE": 0.05,
+  "TATACOMM": 0.05,
+  "TFCILTD": 0.05,
+  "THELEELA": 0.05,
+  "TIPSMUSIC": 0.05,
+  "TRENT": 0.0,
+  "TVSMOTOR": 0.05,
+  "USHAMART": 0.0,
+  "WHIRLPOOL": 0.05
+ },
+ "fills_today": [
+  {
+   "symbol": "ABDL",
+   "side": "sell",
+   "qty": 59,
+   "price": 796.63,
+   "costs": 64.1
+  },
+  {
+   "symbol": "ADANIPORTS",
+   "side": "sell",
+   "qty": 1,
+   "price": 1859.11,
+   "costs": 17.41
+  },
+  {
+   "symbol": "AFFLE",
+   "side": "sell",
+   "qty": 1,
+   "price": 1469.65,
+   "costs": 16.39
+  },
+  {
+   "symbol": "CIPLA",
+   "side": "sell",
+   "qty": 31,
+   "price": 1569.47,
+   "costs": 66.16
+  },
+  {
+   "symbol": "EMCURE",
+   "side": "sell",
+   "qty": 21,
+   "price": 2313.35,
+   "costs": 66.16
+  },
+  {
+   "symbol": "ENTERO",
+   "side": "sell",
+   "qty": 27,
+   "price": 1717.35,
+   "costs": 63.07
+  },
+  {
+   "symbol": "HONASA",
+   "side": "sell",
+   "qty": 2,
+   "price": 573.4,
+   "costs": 16.38
+  },
+  {
+   "symbol": "KPRMILL",
+   "side": "sell",
+   "qty": 38,
+   "price": 1257.12,
+   "costs": 65.13
+  },
+  {
+   "symbol": "LGEINDIA",
+   "side": "sell",
+   "qty": 27,
+   "price": 1748.89,
+   "costs": 64.11
+  },
+  {
+   "symbol": "PRICOLLTD",
+   "side": "sell",
+   "qty": 76,
+   "price": 626.88,
+   "costs": 65.12
+  },
+  {
+   "symbol": "SHYAMMETL",
+   "side": "sell",
+   "qty": 37,
+   "price": 1269.02,
+   "costs": 64.1
+  },
+  {
+   "symbol": "TFCILTD",
+   "side": "sell",
+   "qty": 1,
+   "price": 167.84,
+   "costs": 15.35
+  },
+  {
+   "symbol": "THELEELA",
+   "side": "sell",
+   "qty": 2,
+   "price": 804.57,
+   "costs": 17.4
+  },
+  {
+   "symbol": "VENUSPIPES",
+   "side": "sell",
+   "qty": 28,
+   "price": 1773.43,
+   "costs": 67.2
+  },
+  {
+   "symbol": "FILATEX",
+   "side": "buy",
+   "qty": 13,
+   "price": 108.3,
+   "costs": 1.26
+  },
+  {
+   "symbol": "GABRIEL",
+   "side": "buy",
+   "qty": 31,
+   "price": 1529.12,
+   "costs": 55.88
+  },
+  {
+   "symbol": "GRWRHITECH",
+   "side": "buy",
+   "qty": 6,
+   "price": 7031.53,
+   "costs": 49.91
+  },
+  {
+   "symbol": "ICICIBANK",
+   "side": "buy",
+   "qty": 29,
+   "price": 1641.56,
+   "costs": 56.92
+  },
+  {
+   "symbol": "MPHASIS",
+   "side": "buy",
+   "qty": 19,
+   "price": 2411.12,
+   "costs": 54.59
+  },
+  {
+   "symbol": "PAYTM",
+   "side": "buy",
+   "qty": 28,
+   "price": 1672.01,
+   "costs": 55.77
+  },
+  {
+   "symbol": "PHOENIXLTD",
+   "side": "buy",
+   "qty": 21,
+   "price": 2216.72,
+   "costs": 55.72
+  },
+  {
+   "symbol": "PVRINOX",
+   "side": "buy",
+   "qty": 28,
+   "price": 1704.75,
+   "costs": 56.95
+  },
+  {
+   "symbol": "SSWL",
+   "side": "buy",
+   "qty": 100,
+   "price": 480.37,
+   "costs": 57.0
+  },
+  {
+   "symbol": "TIPSMUSIC",
+   "side": "buy",
+   "qty": 2,
+   "price": 748.32,
+   "costs": 1.28
+  },
+  {
+   "symbol": "TRENT",
+   "side": "buy",
+   "qty": 15,
+   "price": 3198.08,
+   "costs": 56.99
+  },
+  {
+   "symbol": "USHAMART",
+   "side": "buy",
+   "qty": 3,
+   "price": 435.69,
+   "costs": 1.24
+  },
+  {
+   "symbol": "WHIRLPOOL",
+   "side": "buy",
+   "qty": 1,
+   "price": 795.89,
+   "costs": 1.15
+  }
+ ],
+ "nav": 955220.4121746398
+}

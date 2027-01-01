@@ -1,0 +1,153 @@
+{
+ "decided_after_close_of": "2026-12-23",
+ "created_utc": "2027-01-01T07:08:20.989745+00:00",
+ "orders": {
+  "63MOONS": 0.05,
+  "ADANIPORTS": 0.05,
+  "BALRAMCHIN": 0.05,
+  "BSOFT": 0.05,
+  "FILATEX": 0.05,
+  "GENUSPOWER": 0.05,
+  "GLAND": 0.05,
+  "HINDUNILVR": 0.0,
+  "HONASA": 0.05,
+  "ICICIBANK": 0.05,
+  "LALPATHLAB": 0.0,
+  "LEMONTREE": 0.05,
+  "MPHASIS": 0.0,
+  "PAYTM": 0.05,
+  "PVRINOX": 0.05,
+  "SAMMAANCAP": 0.05,
+  "SHYAMMETL": 0.05,
+  "SSWL": 0.05,
+  "TATACOMM": 0.05,
+  "TFCILTD": 0.05,
+  "THELEELA": 0.05,
+  "TIPSMUSIC": 0.05,
+  "USHAMART": 0.0,
+  "WELSPUNLIV": 0.0,
+  "WHIRLPOOL": 0.05
+ },
+ "fills_today": [
+  {
+   "symbol": "FEDERALBNK",
+   "side": "sell",
+   "qty": 13,
+   "price": 336.51,
+   "costs": 19.5
+  },
+  {
+   "symbol": "GENUSPOWER",
+   "side": "sell",
+   "qty": 20,
+   "price": 225.06,
+   "costs": 20.51
+  },
+  {
+   "symbol": "GLAND",
+   "side": "sell",
+   "qty": 1,
+   "price": 3328.1,
+   "costs": 18.46
+  },
+  {
+   "symbol": "ONESOURCE",
+   "side": "sell",
+   "qty": 3,
+   "price": 1319.15,
+   "costs": 19.49
+  },
+  {
+   "symbol": "OPTIEMUS",
+   "side": "sell",
+   "qty": 6,
+   "price": 718.09,
+   "costs": 19.5
+  },
+  {
+   "symbol": "SYNGENE",
+   "side": "sell",
+   "qty": 10,
+   "price": 427.4,
+   "costs": 19.5
+  },
+  {
+   "symbol": "TVSMOTOR",
+   "side": "sell",
+   "qty": 1,
+   "price": 4248.84,
+   "costs": 19.5
+  },
+  {
+   "symbol": "63MOONS",
+   "side": "buy",
+   "qty": 5,
+   "price": 868.17,
+   "costs": 4.81
+  },
+  {
+   "symbol": "FILATEX",
+   "side": "buy",
+   "qty": 1,
+   "price": 102.95,
+   "costs": 0.02
+  },
+  {
+   "symbol": "HINDUNILVR",
+   "side": "buy",
+   "qty": 2,
+   "price": 2147.88,
+   "costs": 4.81
+  },
+  {
+   "symbol": "LALPATHLAB",
+   "side": "buy",
+   "qty": 2,
+   "price": 1938.26,
+   "costs": 4.73
+  },
+  {
+   "symbol": "MPHASIS",
+   "side": "buy",
+   "qty": 1,
+   "price": 2390.75,
+   "costs": 2.45
+  },
+  {
+   "symbol": "SAMMAANCAP",
+   "side": "buy",
+   "qty": 1,
+   "price": 119.26,
+   "costs": 0.02
+  },
+  {
+   "symbol": "SSWL",
+   "side": "buy",
+   "qty": 10,
+   "price": 454.76,
+   "costs": 5.85
+  },
+  {
+   "symbol": "TFCILTD",
+   "side": "buy",
+   "qty": 2,
+   "price": 157.04,
+   "costs": 0.06
+  },
+  {
+   "symbol": "USHAMART",
+   "side": "buy",
+   "qty": 10,
+   "price": 432.76,
+   "costs": 4.81
+  },
+  {
+   "symbol": "WELSPUNLIV",
+   "side": "buy",
+   "qty": 17,
+   "price": 261.34,
+   "costs": 4.83
+  }
+ ],
+ "nav": 92835.02637337414
+}

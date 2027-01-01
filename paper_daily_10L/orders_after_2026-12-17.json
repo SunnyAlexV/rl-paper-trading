@@ -1,0 +1,174 @@
+{
+ "decided_after_close_of": "2026-12-17",
+ "created_utc": "2027-01-01T07:06:17.421540+00:00",
+ "orders": {
+  "ABDL": 0.05,
+  "ADANIPORTS": 0.05,
+  "AFFLE": 0.05,
+  "CIPLA": 0.05,
+  "CONCOR": 0.0,
+  "EMCURE": 0.05,
+  "ENTERO": 0.05,
+  "FILATEX": 0.05,
+  "GLAND": 0.05,
+  "HONASA": 0.05,
+  "ICICIBANK": 0.0,
+  "IPCALAB": 0.0,
+  "KPRMILL": 0.05,
+  "LEMONTREE": 0.0,
+  "LGEINDIA": 0.05,
+  "ONESOURCE": 0.05,
+  "PRICOLLTD": 0.05,
+  "SHREEJISPG": 0.0,
+  "SHYAMMETL": 0.05,
+  "TFCILTD": 0.05,
+  "THELEELA": 0.05,
+  "TIPSMUSIC": 0.05,
+  "USHAMART": 0.05,
+  "VENUSPIPES": 0.05,
+  "WHIRLPOOL": 0.05
+ },
+ "fills_today": [
+  {
+   "symbol": "63MOONS",
+   "side": "sell",
+   "qty": 51,
+   "price": 912.11,
+   "costs": 64.08
+  },
+  {
+   "symbol": "ABDL",
+   "side": "sell",
+   "qty": 2,
+   "price": 833.45,
+   "costs": 17.4
+  },
+  {
+   "symbol": "ADANIPORTS",
+   "side": "sell",
+   "qty": 1,
+   "price": 1836.71,
+   "costs": 17.41
+  },
+  {
+   "symbol": "BLACKBUCK",
+   "side": "sell",
+   "qty": 93,
+   "price": 511.6,
+   "costs": 65.12
+  },
+  {
+   "symbol": "CONCOR",
+   "side": "sell",
+   "qty": 1,
+   "price": 402.89,
+   "costs": 15.36
+  },
+  {
+   "symbol": "GENUSPOWER",
+   "side": "sell",
+   "qty": 195,
+   "price": 242.74,
+   "costs": 64.11
+  },
+  {
+   "symbol": "HONASA",
+   "side": "sell",
+   "qty": 1,
+   "price": 529.72,
+   "costs": 16.36
+  },
+  {
+   "symbol": "SHRIPISTON",
+   "side": "sell",
+   "qty": 10,
+   "price": 4529.3,
+   "costs": 62.03
+  },
+  {
+   "symbol": "SHYAMMETL",
+   "side": "sell",
+   "qty": 36,
+   "price": 1305.51,
+   "costs": 64.1
+  },
+  {
+   "symbol": "THELEELA",
+   "side": "sell",
+   "qty": 2,
+   "price": 770.73,
+   "costs": 17.4
+  },
+  {
+   "symbol": "USHAMART",
+   "side": "sell",
+   "qty": 111,
+   "price": 442.6,
+   "costs": 66.18
+  },
+  {
+   "symbol": "AFFLE",
+   "side": "buy",
+   "qty": 1,
+   "price": 1456.54,
+   "costs": 1.27
+  },
+  {
+   "symbol": "ENTERO",
+   "side": "buy",
+   "qty": 28,
+   "price": 1701.33,
+   "costs": 56.93
+  },
+  {
+   "symbol": "FILATEX",
+   "side": "buy",
+   "qty": 435,
+   "price": 109.57,
+   "costs": 56.93
+  },
+  {
+   "symbol": "ICICIBANK",
+   "side": "buy",
+   "qty": 29,
+   "price": 1639.36,
+   "costs": 56.91
+  },
+  {
+   "symbol": "LEMONTREE",
+   "side": "buy",
+   "qty": 4,
+   "price": 122.06,
+   "costs": 0.09
+  },
+  {
+   "symbol": "ONESOURCE",
+   "side": "buy",
+   "qty": 1,
+   "price": 1394.46,
+   "costs": 1.26
+  },
+  {
+   "symbol": "SHREEJISPG",
+   "side": "buy",
+   "qty": 53,
+   "price": 885.89,
+   "costs": 55.8
+  },
+  {
+   "symbol": "TIPSMUSIC",
+   "side": "buy",
+   "qty": 63,
+   "price": 755.61,
+   "costs": 56.92
+  },
+  {
+   "symbol": "VENUSPIPES",
+   "side": "buy",
+   "qty": 28,
+   "price": 1682.33,
+   "costs": 55.83
+  }
+ ],
+ "nav": 961570.8200003402
+}

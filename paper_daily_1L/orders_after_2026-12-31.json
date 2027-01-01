@@ -1,6 +1,6 @@
 {
  "decided_after_close_of": "2026-12-31",
- "created_utc": "2026-12-31T15:18:25.146359+00:00",
+ "created_utc": "2027-01-01T07:10:55.751224+00:00",
  "orders": {
   "BALRAMCHIN": 0.0,
   "BSOFT": 0.0,
@@ -30,6 +30,13 @@
   "WHIRLPOOL": 0.05
  },
  "fills_today": [
+  {
+   "symbol": "BALRAMCHIN",
+   "side": "sell",
+   "qty": 1,
+   "price": 645.11,
+   "costs": 16.36
+  },
   {
    "symbol": "CYIENTDLM",
    "side": "sell",
@@ -66,10 +73,10 @@
    "costs": 18.46
   },
   {
-   "symbol": "THELEELA",
+   "symbol": "TIPSMUSIC",
    "side": "sell",
    "qty": 1,
-   "price": 774.59,
+   "price": 759.59,
    "costs": 16.37
   },
   {
@@ -87,18 +94,18 @@
    "costs": 3.61
   },
   {
+   "symbol": "NCC",
+   "side": "buy",
+   "qty": 1,
+   "price": 107.48,
+   "costs": 0.02
+  },
+  {
    "symbol": "PAYTM",
    "side": "buy",
    "qty": 2,
    "price": 1688.45,
    "costs": 3.63
-  },
-  {
-   "symbol": "RATNAVEER",
-   "side": "buy",
-   "qty": 1,
-   "price": 216.86,
-   "costs": 0.04
   },
   {
    "symbol": "TATACONSUM",
@@ -110,10 +117,10 @@
   {
    "symbol": "TFCILTD",
    "side": "buy",
-   "qty": 7,
+   "qty": 6,
    "price": 126.03,
-   "costs": 1.17
+   "costs": 1.14
   }
  ],
- "nav": 91632.71306140609
+ "nav": 89705.19895332427
 }

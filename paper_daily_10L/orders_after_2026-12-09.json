@@ -1,0 +1,140 @@
+{
+ "decided_after_close_of": "2026-12-09",
+ "created_utc": "2027-01-01T07:02:50.713109+00:00",
+ "orders": {
+  "ABDL": 0.0,
+  "ADANIPORTS": 0.05,
+  "AJANTPHARM": 0.05,
+  "BAJAJ-AUTO": 0.0,
+  "BLACKBUCK": 0.05,
+  "CARBORUNIV": 0.05,
+  "COROMANDEL": 0.0,
+  "DIVISLAB": 0.05,
+  "EMCURE": 0.05,
+  "FSL": 0.05,
+  "GLAND": 0.05,
+  "GOODLUCK": 0.05,
+  "HONASA": 0.05,
+  "IIFLSEC": 0.05,
+  "INDIANB": 0.05,
+  "IPCALAB": 0.05,
+  "KPRMILL": 0.05,
+  "LALPATHLAB": 0.05,
+  "LENSKART": 0.05,
+  "LGEINDIA": 0.05,
+  "MANKIND": 0.05,
+  "NAZARA": 0.0,
+  "POONAWALLA": 0.05,
+  "PVRINOX": 0.0,
+  "TATACOMM": 0.0,
+  "THELEELA": 0.05
+ },
+ "fills_today": [
+  {
+   "symbol": "CARBORUNIV",
+   "side": "sell",
+   "qty": 1,
+   "price": 1024.54,
+   "costs": 16.38
+  },
+  {
+   "symbol": "EMAMILTD",
+   "side": "sell",
+   "qty": 119,
+   "price": 419.25,
+   "costs": 67.21
+  },
+  {
+   "symbol": "FSL",
+   "side": "sell",
+   "qty": 169,
+   "price": 295.77,
+   "costs": 67.21
+  },
+  {
+   "symbol": "IPCALAB",
+   "side": "sell",
+   "qty": 1,
+   "price": 1853.0,
+   "costs": 17.41
+  },
+  {
+   "symbol": "KPRMILL",
+   "side": "sell",
+   "qty": 1,
+   "price": 1246.14,
+   "costs": 16.39
+  },
+  {
+   "symbol": "LENSKART",
+   "side": "sell",
+   "qty": 69,
+   "price": 720.71,
+   "costs": 67.2
+  },
+  {
+   "symbol": "SGLTL",
+   "side": "sell",
+   "qty": 120,
+   "price": 399.66,
+   "costs": 65.13
+  },
+  {
+   "symbol": "ABDL",
+   "side": "buy",
+   "qty": 57,
+   "price": 876.0,
+   "costs": 59.36
+  },
+  {
+   "symbol": "AJANTPHARM",
+   "side": "buy",
+   "qty": 15,
+   "price": 3272.45,
+   "costs": 58.2
+  },
+  {
+   "symbol": "COROMANDEL",
+   "side": "buy",
+   "qty": 24,
+   "price": 2001.25,
+   "costs": 57.0
+  },
+  {
+   "symbol": "GOODLUCK",
+   "side": "buy",
+   "qty": 2,
+   "price": 494.97,
+   "costs": 1.19
+  },
+  {
+   "symbol": "IIFLSEC",
+   "side": "buy",
+   "qty": 3,
+   "price": 332.18,
+   "costs": 1.19
+  },
+  {
+   "symbol": "INDIANB",
+   "side": "buy",
+   "qty": 54,
+   "price": 924.33,
+   "costs": 59.35
+  },
+  {
+   "symbol": "NAZARA",
+   "side": "buy",
+   "qty": 1,
+   "price": 385.2,
+   "costs": 0.07
+  },
+  {
+   "symbol": "THELEELA",
+   "side": "buy",
+   "qty": 1,
+   "price": 702.37,
+   "costs": 1.13
+  }
+ ],
+ "nav": 1000993.8853954772
+}

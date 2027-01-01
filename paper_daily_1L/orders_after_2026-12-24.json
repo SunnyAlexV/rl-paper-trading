@@ -1,0 +1,138 @@
+{
+ "decided_after_close_of": "2026-12-24",
+ "created_utc": "2027-01-01T07:08:52.726076+00:00",
+ "orders": {
+  "63MOONS": 0.05,
+  "ADANIPORTS": 0.05,
+  "BALRAMCHIN": 0.05,
+  "BSOFT": 0.05,
+  "FILATEX": 0.0,
+  "GABRIEL": 0.05,
+  "GENUSPOWER": 0.05,
+  "GLAND": 0.05,
+  "HONASA": 0.0,
+  "ICICIBANK": 0.05,
+  "LEMONTREE": 0.0,
+  "PAYTM": 0.05,
+  "PVRINOX": 0.05,
+  "RATNAVEER": 0.05,
+  "SAMMAANCAP": 0.05,
+  "SHYAMMETL": 0.05,
+  "SSWL": 0.0,
+  "TATACOMM": 0.05,
+  "TFCILTD": 0.05,
+  "THELEELA": 0.05,
+  "TIPSMUSIC": 0.05,
+  "USHAMART": 0.05,
+  "WELSPUNLIV": 0.05,
+  "WHIRLPOOL": 0.05
+ },
+ "fills_today": [
+  {
+   "symbol": "HINDUNILVR",
+   "side": "sell",
+   "qty": 2,
+   "price": 2179.41,
+   "costs": 19.5
+  },
+  {
+   "symbol": "LALPATHLAB",
+   "side": "sell",
+   "qty": 2,
+   "price": 1934.94,
+   "costs": 19.48
+  },
+  {
+   "symbol": "MPHASIS",
+   "side": "sell",
+   "qty": 1,
+   "price": 2347.46,
+   "costs": 17.43
+  },
+  {
+   "symbol": "TFCILTD",
+   "side": "sell",
+   "qty": 1,
+   "price": 160.86,
+   "costs": 15.35
+  },
+  {
+   "symbol": "TIPSMUSIC",
+   "side": "sell",
+   "qty": 1,
+   "price": 779.58,
+   "costs": 16.37
+  },
+  {
+   "symbol": "USHAMART",
+   "side": "sell",
+   "qty": 10,
+   "price": 432.57,
+   "costs": 19.5
+  },
+  {
+   "symbol": "WELSPUNLIV",
+   "side": "sell",
+   "qty": 17,
+   "price": 273.3,
+   "costs": 20.51
+  },
+  {
+   "symbol": "BALRAMCHIN",
+   "side": "buy",
+   "qty": 7,
+   "price": 646.17,
+   "costs": 5.85
+  },
+  {
+   "symbol": "BSOFT",
+   "side": "buy",
+   "qty": 17,
+   "price": 264.15,
+   "costs": 4.84
+  },
+  {
+   "symbol": "FILATEX",
+   "side": "buy",
+   "qty": 1,
+   "price": 101.73,
+   "costs": 0.02
+  },
+  {
+   "symbol": "GENUSPOWER",
+   "side": "buy",
+   "qty": 20,
+   "price": 224.14,
+   "costs": 4.84
+  },
+  {
+   "symbol": "GLAND",
+   "side": "buy",
+   "qty": 1,
+   "price": 3362.12,
+   "costs": 3.63
+  },
+  {
+   "symbol": "SAMMAANCAP",
+   "side": "buy",
+   "qty": 1,
+   "price": 118.75,
+   "costs": 0.02
+  },
+  {
+   "symbol": "SHYAMMETL",
+   "side": "buy",
+   "qty": 3,
+   "price": 1265.53,
+   "costs": 4.71
+  },
+  {
+   "symbol": "THELEELA",
+   "side": "buy",
+   "qty": 1,
+   "price": 765.75,
+   "costs": 1.14
+  }
+ ],
+ "nav": 92407.26968497116
+}

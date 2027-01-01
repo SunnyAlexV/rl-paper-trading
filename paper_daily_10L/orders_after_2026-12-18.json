@@ -1,0 +1,164 @@
+{
+ "decided_after_close_of": "2026-12-18",
+ "created_utc": "2027-01-01T07:06:48.629198+00:00",
+ "orders": {
+  "ABDL": 0.0,
+  "ADANIPORTS": 0.05,
+  "AFFLE": 0.05,
+  "CIPLA": 0.0,
+  "EMCURE": 0.0,
+  "ENTERO": 0.0,
+  "FILATEX": 0.05,
+  "GABRIEL": 0.05,
+  "GLAND": 0.05,
+  "GRWRHITECH": 0.05,
+  "HONASA": 0.05,
+  "ICICIBANK": 0.05,
+  "KPRMILL": 0.0,
+  "LGEINDIA": 0.0,
+  "MPHASIS": 0.05,
+  "ONESOURCE": 0.05,
+  "PAYTM": 0.05,
+  "PHOENIXLTD": 0.05,
+  "PRICOLLTD": 0.0,
+  "PVRINOX": 0.05,
+  "SHYAMMETL": 0.0,
+  "SSWL": 0.05,
+  "TFCILTD": 0.05,
+  "THELEELA": 0.05,
+  "TIPSMUSIC": 0.05,
+  "TRENT": 0.05,
+  "USHAMART": 0.05,
+  "VENUSPIPES": 0.0,
+  "WHIRLPOOL": 0.05
+ },
+ "fills_today": [
+  {
+   "symbol": "CONCOR",
+   "side": "sell",
+   "qty": 118,
+   "price": 406.22,
+   "costs": 65.13
+  },
+  {
+   "symbol": "ENTERO",
+   "side": "sell",
+   "qty": 1,
+   "price": 1728.17,
+   "costs": 17.4
+  },
+  {
+   "symbol": "FILATEX",
+   "side": "sell",
+   "qty": 3,
+   "price": 111.29,
+   "costs": 15.35
+  },
+  {
+   "symbol": "HONASA",
+   "side": "sell",
+   "qty": 3,
+   "price": 558.55,
+   "costs": 17.4
+  },
+  {
+   "symbol": "ICICIBANK",
+   "side": "sell",
+   "qty": 29,
+   "price": 1659.04,
+   "costs": 65.14
+  },
+  {
+   "symbol": "IPCALAB",
+   "side": "sell",
+   "qty": 26,
+   "price": 1881.71,
+   "costs": 66.17
+  },
+  {
+   "symbol": "LEMONTREE",
+   "side": "sell",
+   "qty": 390,
+   "price": 123.41,
+   "costs": 65.14
+  },
+  {
+   "symbol": "SHREEJISPG",
+   "side": "sell",
+   "qty": 53,
+   "price": 923.08,
+   "costs": 66.17
+  },
+  {
+   "symbol": "TIPSMUSIC",
+   "side": "sell",
+   "qty": 1,
+   "price": 765.59,
+   "costs": 16.37
+  },
+  {
+   "symbol": "ABDL",
+   "side": "buy",
+   "qty": 2,
+   "price": 810.44,
+   "costs": 2.3
+  },
+  {
+   "symbol": "ADANIPORTS",
+   "side": "buy",
+   "qty": 1,
+   "price": 1853.29,
+   "costs": 2.35
+  },
+  {
+   "symbol": "AFFLE",
+   "side": "buy",
+   "qty": 1,
+   "price": 1462.05,
+   "costs": 1.27
+  },
+  {
+   "symbol": "CIPLA",
+   "side": "buy",
+   "qty": 31,
+   "price": 1521.01,
+   "costs": 55.84
+  },
+  {
+   "symbol": "LGEINDIA",
+   "side": "buy",
+   "qty": 1,
+   "price": 1775.93,
+   "costs": 2.33
+  },
+  {
+   "symbol": "PRICOLLTD",
+   "side": "buy",
+   "qty": 76,
+   "price": 628.82,
+   "costs": 56.96
+  },
+  {
+   "symbol": "SHYAMMETL",
+   "side": "buy",
+   "qty": 37,
+   "price": 1303.9,
+   "costs": 57.04
+  },
+  {
+   "symbol": "TFCILTD",
+   "side": "buy",
+   "qty": 288,
+   "price": 167.44,
+   "costs": 57.04
+  },
+  {
+   "symbol": "USHAMART",
+   "side": "buy",
+   "qty": 107,
+   "price": 450.44,
+   "costs": 57.03
+  }
+ ],
+ "nav": 963174.8391711438
+}

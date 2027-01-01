@@ -1,0 +1,25 @@
+{
+ "decided_after_close_of": "2026-12-30",
+ "created_utc": "2026-12-30T15:18:42.707542+00:00",
+ "orders": {
+  "ADANIPORTS": 0.0,
+  "AJANTPHARM": 0.0,
+  "CYIENTDLM": 0.0,
+  "ICICIBANK": 0.04019832657975388,
+  "KPRMILL": 0.0,
+  "NCC": 0.04019832657975388,
+  "RATNAVEER": 0.04019832657975388,
+  "SAILIFE": 0.04019832657975388,
+  "TATACONSUM": 0.04019832657975388
+ },
+ "fills_today": [
+  {
+   "symbol": "IPCALAB",
+   "side": "sell",
+   "qty": 23,
+   "price": 1798.71,
+   "costs": 57.89
+  }
+ ],
+ "nav": 955713.6839134659
+}

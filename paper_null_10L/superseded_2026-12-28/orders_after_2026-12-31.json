@@ -1,0 +1,18 @@
+{
+ "decided_after_close_of": "2026-12-31",
+ "created_utc": "2026-12-31T15:18:34.123225+00:00",
+ "orders": {
+  "LTF": 0.0,
+  "POWERGRID": 0.047039791803508924
+ },
+ "fills_today": [
+  {
+   "symbol": "GMRAIRPORT",
+   "side": "buy",
+   "qty": 546,
+   "price": 91.18,
+   "costs": 59.33
+  }
+ ],
+ "nav": 996154.7626385931
+}

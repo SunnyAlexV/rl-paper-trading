@@ -1,0 +1,31 @@
+{
+ "decided_after_close_of": "2026-12-30",
+ "created_utc": "2026-12-30T15:18:49.367683+00:00",
+ "orders": {
+  "GMRAIRPORT": 0.05055361964486116
+ },
+ "fills_today": [
+  {
+   "symbol": "CGPOWER",
+   "side": "sell",
+   "qty": 61,
+   "price": 775.43,
+   "costs": 64.11
+  },
+  {
+   "symbol": "DLF",
+   "side": "sell",
+   "qty": 66,
+   "price": 780.21,
+   "costs": 68.27
+  },
+  {
+   "symbol": "ASHOKLEY",
+   "side": "buy",
+   "qty": 370,
+   "price": 135.16,
+   "costs": 59.37
+  }
+ ],
+ "nav": 986103.3433502547
+}

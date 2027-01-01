@@ -1,0 +1,148 @@
+{
+ "decided_after_close_of": "2026-12-22",
+ "created_utc": "2027-01-01T07:07:50.222644+00:00",
+ "orders": {
+  "63MOONS": 0.05,
+  "ADANIPORTS": 0.05,
+  "FEDERALBNK": 0.0,
+  "FILATEX": 0.05,
+  "GENUSPOWER": 0.0,
+  "GLAND": 0.0,
+  "HINDUNILVR": 0.05,
+  "HONASA": 0.05,
+  "ICICIBANK": 0.05,
+  "LALPATHLAB": 0.05,
+  "LEMONTREE": 0.05,
+  "MPHASIS": 0.05,
+  "ONESOURCE": 0.0,
+  "OPTIEMUS": 0.0,
+  "PAYTM": 0.05,
+  "PVRINOX": 0.05,
+  "SAMMAANCAP": 0.05,
+  "SSWL": 0.05,
+  "SYNGENE": 0.0,
+  "TATACOMM": 0.05,
+  "TFCILTD": 0.05,
+  "THELEELA": 0.05,
+  "TIPSMUSIC": 0.05,
+  "TVSMOTOR": 0.0,
+  "USHAMART": 0.05,
+  "WELSPUNLIV": 0.05,
+  "WHIRLPOOL": 0.05
+ },
+ "fills_today": [
+  {
+   "symbol": "AFFLE",
+   "side": "sell",
+   "qty": 3,
+   "price": 1562.28,
+   "costs": 20.52
+  },
+  {
+   "symbol": "GABRIEL",
+   "side": "sell",
+   "qty": 3,
+   "price": 1473.15,
+   "costs": 19.51
+  },
+  {
+   "symbol": "MPHASIS",
+   "side": "sell",
+   "qty": 1,
+   "price": 2409.35,
+   "costs": 17.43
+  },
+  {
+   "symbol": "PHOENIXLTD",
+   "side": "sell",
+   "qty": 2,
+   "price": 2215.36,
+   "costs": 19.51
+  },
+  {
+   "symbol": "SSWL",
+   "side": "sell",
+   "qty": 9,
+   "price": 471.73,
+   "costs": 19.5
+  },
+  {
+   "symbol": "TFCILTD",
+   "side": "sell",
+   "qty": 1,
+   "price": 168.76,
+   "costs": 15.35
+  },
+  {
+   "symbol": "TRENT",
+   "side": "sell",
+   "qty": 1,
+   "price": 3225.12,
+   "costs": 18.46
+  },
+  {
+   "symbol": "USHAMART",
+   "side": "sell",
+   "qty": 10,
+   "price": 441.83,
+   "costs": 19.51
+  },
+  {
+   "symbol": "FEDERALBNK",
+   "side": "buy",
+   "qty": 13,
+   "price": 336.99,
+   "costs": 4.82
+  },
+  {
+   "symbol": "GENUSPOWER",
+   "side": "buy",
+   "qty": 20,
+   "price": 230.24,
+   "costs": 5.86
+  },
+  {
+   "symbol": "LEMONTREE",
+   "side": "buy",
+   "qty": 40,
+   "price": 115.97,
+   "costs": 5.87
+  },
+  {
+   "symbol": "OPTIEMUS",
+   "side": "buy",
+   "qty": 6,
+   "price": 706.41,
+   "costs": 4.79
+  },
+  {
+   "symbol": "SAMMAANCAP",
+   "side": "buy",
+   "qty": 37,
+   "price": 124.08,
+   "costs": 5.86
+  },
+  {
+   "symbol": "SYNGENE",
+   "side": "buy",
+   "qty": 10,
+   "price": 428.25,
+   "costs": 4.8
+  },
+  {
+   "symbol": "TATACOMM",
+   "side": "buy",
+   "qty": 2,
+   "price": 1754.49,
+   "costs": 4.66
+  },
+  {
+   "symbol": "WHIRLPOOL",
+   "side": "buy",
+   "qty": 1,
+   "price": 782.18,
+   "costs": 1.15
+  }
+ ],
+ "nav": 92545.25504966796
+}

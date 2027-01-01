@@ -1,0 +1,50 @@
+{
+ "decided_after_close_of": "2026-12-21",
+ "created_utc": "2027-01-01T07:07:20.922804+00:00",
+ "orders": {},
+ "fills_today": [
+  {
+   "symbol": "BLACKBUCK",
+   "side": "sell",
+   "qty": 80,
+   "price": 535.08,
+   "costs": 59.94
+  },
+  {
+   "symbol": "IPCALAB",
+   "side": "sell",
+   "qty": 23,
+   "price": 1871.83,
+   "costs": 59.95
+  },
+  {
+   "symbol": "VENUSPIPES",
+   "side": "sell",
+   "qty": 20,
+   "price": 1773.53,
+   "costs": 51.67
+  },
+  {
+   "symbol": "GRWRHITECH",
+   "side": "buy",
+   "qty": 5,
+   "price": 7031.35,
+   "costs": 41.59
+  },
+  {
+   "symbol": "ICICIBANK",
+   "side": "buy",
+   "qty": 24,
+   "price": 1641.55,
+   "costs": 46.38
+  },
+  {
+   "symbol": "PHOENIXLTD",
+   "side": "buy",
+   "qty": 18,
+   "price": 2216.7,
+   "costs": 47.48
+  }
+ ],
+ "nav": 983611.170463042
+}

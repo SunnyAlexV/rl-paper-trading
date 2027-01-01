@@ -1,0 +1,37 @@
+{
+ "decided_after_close_of": "2026-12-24",
+ "created_utc": "2027-01-01T07:08:50.425023+00:00",
+ "orders": {
+  "GABRIEL": 0.0489740098596427,
+  "GENUSPOWER": 0.0489740098596427,
+  "INDGN": 0.0,
+  "LALPATHLAB": 0.0,
+  "LGEINDIA": 0.0,
+  "SAMMAANCAP": 0.0489740098596427,
+  "TFCILTD": 0.0489740098596427
+ },
+ "fills_today": [
+  {
+   "symbol": "CIPLA",
+   "side": "sell",
+   "qty": 35,
+   "price": 1549.47,
+   "costs": 71.37
+  },
+  {
+   "symbol": "KPRMILL",
+   "side": "sell",
+   "qty": 42,
+   "price": 1253.0,
+   "costs": 70.31
+  },
+  {
+   "symbol": "BSOFT",
+   "side": "buy",
+   "qty": 204,
+   "price": 264.19,
+   "costs": 64.1
+  }
+ ],
+ "nav": 1031620.5623720819
+}

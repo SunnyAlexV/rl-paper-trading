@@ -1,0 +1,15 @@
+{
+ "decided_after_close_of": "2026-12-15",
+ "created_utc": "2027-01-01T07:05:15.675978+00:00",
+ "orders": {},
+ "fills_today": [
+  {
+   "symbol": "PAYTM",
+   "side": "buy",
+   "qty": 32,
+   "price": 1654.71,
+   "costs": 62.92
+  }
+ ],
+ "nav": 1026870.17881838
+}

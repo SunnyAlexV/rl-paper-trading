@@ -1,0 +1,71 @@
+{
+ "decided_after_close_of": "2026-12-15",
+ "created_utc": "2027-01-01T07:05:19.097184+00:00",
+ "orders": {
+  "AFFLE": 0.04200441494694063,
+  "CARBORUNIV": 0.0,
+  "LALPATHLAB": 0.0,
+  "SHRIPISTON": 0.04200441494694063,
+  "SYNGENE": 0.0,
+  "WHIRLPOOL": 0.04200441494694063
+ },
+ "fills_today": [
+  {
+   "symbol": "AJANTPHARM",
+   "side": "sell",
+   "qty": 11,
+   "price": 3343.36,
+   "costs": 53.72
+  },
+  {
+   "symbol": "CIPLA",
+   "side": "sell",
+   "qty": 28,
+   "price": 1519.6,
+   "costs": 59.93
+  },
+  {
+   "symbol": "FSL",
+   "side": "sell",
+   "qty": 139,
+   "price": 293.92,
+   "costs": 57.87
+  },
+  {
+   "symbol": "GOODLUCK",
+   "side": "sell",
+   "qty": 79,
+   "price": 512.29,
+   "costs": 56.85
+  },
+  {
+   "symbol": "ONESOURCE",
+   "side": "buy",
+   "qty": 28,
+   "price": 1417.04,
+   "costs": 47.44
+  },
+  {
+   "symbol": "PAYTM",
+   "side": "buy",
+   "qty": 24,
+   "price": 1654.7,
+   "costs": 47.44
+  },
+  {
+   "symbol": "SHYAMMETL",
+   "side": "buy",
+   "qty": 30,
+   "price": 1320.97,
+   "costs": 47.43
+  },
+  {
+   "symbol": "USHAMART",
+   "side": "buy",
+   "qty": 92,
+   "price": 436.38,
+   "costs": 47.52
+  }
+ ],
+ "nav": 976650.6585612257
+}

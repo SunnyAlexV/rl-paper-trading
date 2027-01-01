@@ -1,0 +1,45 @@
+{
+ "decided_after_close_of": "2026-12-14",
+ "created_utc": "2027-01-01T07:04:51.866264+00:00",
+ "orders": {
+  "AJANTPHARM": 0.0,
+  "CIPLA": 0.0,
+  "FSL": 0.0,
+  "GOODLUCK": 0.0,
+  "ONESOURCE": 0.04086786404442752,
+  "PAYTM": 0.04086786404442752,
+  "SHYAMMETL": 0.04086786404442752,
+  "USHAMART": 0.04086786404442752
+ },
+ "fills_today": [
+  {
+   "symbol": "BAJAJ-AUTO",
+   "side": "sell",
+   "qty": 4,
+   "price": 10446.71,
+   "costs": 58.9
+  },
+  {
+   "symbol": "DIVISLAB",
+   "side": "sell",
+   "qty": 3,
+   "price": 12796.23,
+   "costs": 54.78
+  },
+  {
+   "symbol": "NCC",
+   "side": "buy",
+   "qty": 330,
+   "price": 121.66,
+   "costs": 47.52
+  },
+  {
+   "symbol": "SYNGENE",
+   "side": "buy",
+   "qty": 89,
+   "price": 447.78,
+   "costs": 47.47
+  }
+ ],
+ "nav": 979270.158860265
+}

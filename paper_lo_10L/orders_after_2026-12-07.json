@@ -1,0 +1,22 @@
+{
+ "decided_after_close_of": "2026-12-07",
+ "created_utc": "2027-01-01T07:01:52.456228+00:00",
+ "orders": {},
+ "fills_today": [
+  {
+   "symbol": "SGMART",
+   "side": "sell",
+   "qty": 68,
+   "price": 804.48,
+   "costs": 72.39
+  },
+  {
+   "symbol": "EMCURE",
+   "side": "buy",
+   "qty": 25,
+   "price": 2211.55,
+   "costs": 65.36
+  }
+ ],
+ "nav": 1019370.1938377972
+}

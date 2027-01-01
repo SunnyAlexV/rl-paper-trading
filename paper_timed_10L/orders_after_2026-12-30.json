@@ -1,18 +1,12 @@
 {
  "decided_after_close_of": "2026-12-30",
- "created_utc": "2026-12-30T15:18:53.448791+00:00",
+ "created_utc": "2027-01-01T07:10:31.958620+00:00",
  "orders": {
   "AJANTPHARM": 0.0,
-  "ICICIBANK": 0.04772683195779581,
-  "KPRMILL": 0.0,
-  "LALPATHLAB": 0.0,
-  "LGEINDIA": 0.0,
-  "RATNAVEER": 0.04772683195779581,
-  "SAILIFE": 0.04772683195779581,
-  "WHIRLPOOL": 0.04772683195779581
+  "RATNAVEER": 0.04608280492823691
  },
  "fills_today": [],
- "nav": 1007558.5628711605,
+ "nav": 1022898.7956618118,
  "exposure": 1.0,
  "timing": {
   "u": 1.4772405378321263,

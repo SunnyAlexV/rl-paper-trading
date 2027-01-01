@@ -1,0 +1,41 @@
+{
+ "decided_after_close_of": "2026-12-17",
+ "created_utc": "2027-01-01T07:06:19.911591+00:00",
+ "orders": {
+  "NAZARA": 0.0,
+  "SHRIPISTON": 0.0,
+  "TFCILTD": 0.03535386532528284,
+  "VENUSPIPES": 0.03535386532528284
+ },
+ "fills_today": [
+  {
+   "symbol": "INDIANB",
+   "side": "sell",
+   "qty": 42,
+   "price": 895.68,
+   "costs": 54.75
+  },
+  {
+   "symbol": "SAMMAANCAP",
+   "side": "sell",
+   "qty": 51,
+   "price": 127.85,
+   "costs": 22.58
+  },
+  {
+   "symbol": "FILATEX",
+   "side": "buy",
+   "qty": 216,
+   "price": 109.56,
+   "costs": 28.44
+  },
+  {
+   "symbol": "TIPSMUSIC",
+   "side": "buy",
+   "qty": 31,
+   "price": 755.54,
+   "costs": 27.39
+  }
+ ],
+ "nav": 986620.959024938
+}

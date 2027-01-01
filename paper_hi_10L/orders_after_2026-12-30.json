@@ -1,25 +1,21 @@
 {
  "decided_after_close_of": "2026-12-30",
- "created_utc": "2026-12-30T15:18:42.707542+00:00",
+ "created_utc": "2027-01-01T07:10:27.464870+00:00",
  "orders": {
   "ADANIPORTS": 0.0,
-  "AJANTPHARM": 0.0,
-  "CYIENTDLM": 0.0,
-  "ICICIBANK": 0.04019832657975388,
-  "KPRMILL": 0.0,
-  "NCC": 0.04019832657975388,
-  "RATNAVEER": 0.04019832657975388,
-  "SAILIFE": 0.04019832657975388,
-  "TATACONSUM": 0.04019832657975388
+  "CARBORUNIV": 0.04154685143099383,
+  "RATNAVEER": 0.04154685143099383,
+  "SAILIFE": 0.04154685143099383,
+  "WELSPUNLIV": 0.0
  },
  "fills_today": [
   {
-   "symbol": "IPCALAB",
+   "symbol": "USHAMART",
    "side": "sell",
-   "qty": 23,
-   "price": 1798.71,
-   "costs": 57.89
+   "qty": 92,
+   "price": 436.52,
+   "costs": 56.84
   }
  ],
- "nav": 955713.6839134659
+ "nav": 965609.6979878888
 }

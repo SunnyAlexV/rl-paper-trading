@@ -1,0 +1,36 @@
+{
+ "decided_after_close_of": "2026-12-17",
+ "created_utc": "2027-01-01T07:06:14.857748+00:00",
+ "orders": {},
+ "fills_today": [
+  {
+   "symbol": "CARBORUNIV",
+   "side": "sell",
+   "qty": 4,
+   "price": 1089.37,
+   "costs": 19.5
+  },
+  {
+   "symbol": "FSL",
+   "side": "sell",
+   "qty": 69,
+   "price": 299.79,
+   "costs": 37.11
+  },
+  {
+   "symbol": "FILATEX",
+   "side": "buy",
+   "qty": 114,
+   "price": 109.56,
+   "costs": 14.34
+  },
+  {
+   "symbol": "WHIRLPOOL",
+   "side": "buy",
+   "qty": 15,
+   "price": 804.13,
+   "costs": 14.26
+  }
+ ],
+ "nav": 105949.388505845
+}

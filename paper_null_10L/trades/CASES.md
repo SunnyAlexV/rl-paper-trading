@@ -16,18 +16,32 @@ _Newest first. Symptoms are percentiles in the universe (0 = lowest, 100 = highe
 - **What changed by the exit:** lower wick 28 -> 97; return 20d 88 -> 51; delivery trend 46 -> 78.
 - **Diagnosis:** winner.
 
-## BHEL: 2026-11-17 -> 2026-12-29 (42 days), +5.3% (market -2.1%, excess +7.4%), Rs +2,633
+## HCLTECH: 2026-11-17 -> 2026-12-23 (36 days), +4.4% (market -0.8%, excess +5.2%), Rs +2,179
 
-- **History (why bought):** momentum 89, delivery 27, delivery trend 44, lower wick 82, volatility 44, size 93.
-- **Course:** worst point -4.0%, best point +5.8%.
-- **What changed by the exit:** return 20d 38 -> 84; lower wick 82 -> 59; delivery trend 44 -> 62.
+- **History (why bought):** momentum 27, delivery 66, delivery trend 97, lower wick 84, volatility 2, size 94.
+- **Course:** worst point -1.7%, best point +18.4%.
+- **What changed by the exit:** volatility 2 -> 87; delivery trend 97 -> 22; lower wick 84 -> 53.
 - **Diagnosis:** winner.
 
-## SBICARD: 2026-11-17 -> 2026-12-29 (42 days), -7.9% (market -2.1%, excess -5.8%), Rs -3,959
+## ADANIPOWER: 2026-11-17 -> 2026-12-11 (24 days), -8.0% (market +0.6%, excess -8.6%), Rs -4,009
+
+- **History (why bought):** momentum 68, delivery 23, delivery trend 60, lower wick 86, volatility 20, size 94.
+- **Course:** worst point -10.8%, best point +1.9%.
+- **What changed by the exit:** return 20d 61 -> 15; lower wick 86 -> 57; volatility 20 -> 36.
+- **Diagnosis:** stock-specific drift.
+
+## BHEL: 2026-11-17 -> 2026-12-08 (21 days), +1.1% (market +1.3%, excess -0.2%), Rs +566
+
+- **History (why bought):** momentum 89, delivery 27, delivery trend 44, lower wick 82, volatility 44, size 93.
+- **Course:** worst point -4.0%, best point +3.7%.
+- **What changed by the exit:** delivery trend 44 -> 67; return 20d 38 -> 59; lower wick 82 -> 90.
+- **Diagnosis:** market-driven.
+
+## SBICARD: 2026-11-17 -> 2026-12-08 (21 days), -2.3% (market +1.3%, excess -3.6%), Rs -1,134
 
 - **History (why bought):** momentum 5, delivery 57, delivery trend 17, lower wick 53, volatility 37, size 57.
-- **Course:** worst point -7.8%, best point +2.5%.
-- **What changed by the exit:** delivery trend 17 -> 75; volatility 37 -> 18; lower wick 53 -> 71.
+- **Course:** worst point -2.9%, best point +2.5%.
+- **What changed by the exit:** lower wick 53 -> 83; volatility 37 -> 17; return 20d 42 -> 25.
 - **Diagnosis:** stock-specific drift.
 
 ## INDUSINDBK: 2026-11-17 -> 2026-12-03 (16 days), +2.5% (market +0.4%, excess +2.1%), Rs +1,235

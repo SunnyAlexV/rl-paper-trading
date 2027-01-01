@@ -2,11 +2,25 @@
 
 _Newest first. Symptoms are percentiles in the universe (0 = lowest, 100 = highest), read at the close before each decision._
 
-## SGMART: 2026-11-17 -> 2026-12-28 (41 days), -18.4% (market -1.7%, excess -16.7%), Rs -12,265
+## AFFLE: 2026-12-18 -> 2026-12-29 (11 days), +5.1% (market -2.7%, excess +7.8%), Rs +3,479
+
+- **History (why bought):** momentum 38, delivery 59, delivery trend 85, lower wick 75, volatility 20, size 5.
+- **Course:** worst point +0.0%, best point +10.1%.
+- **What changed by the exit:** volatility 20 -> 84; delivery trend 85 -> 29; return 20d 15 -> 30.
+- **Diagnosis:** winner.
+
+## SAGILITY: 2026-11-17 -> 2026-12-16 (29 days), +1.5% (market -0.3%, excess +1.8%), Rs +975
+
+- **History (why bought):** momentum 31, delivery 46, delivery trend 97, lower wick 80, volatility 39, size 50.
+- **Course:** worst point -0.8%, best point +7.3%.
+- **What changed by the exit:** return 20d 23 -> 61; volatility 39 -> 61; delivery 46 -> 56.
+- **Diagnosis:** stock-specific drift.
+
+## SGMART: 2026-11-17 -> 2026-12-07 (20 days), -18.1% (market +0.8%, excess -18.9%), Rs -12,069
 
 - **History (why bought):** momentum 95, delivery 66, delivery trend 77, lower wick 26, volatility 75, size 2.
 - **Course:** worst point -25.1%, best point +8.0%; **a stock-specific crash day** while the market was calm.
-- **What changed by the exit:** return 20d 99 -> 18; delivery trend 77 -> 8; lower wick 26 -> 63.
+- **What changed by the exit:** return 20d 99 -> 7; delivery trend 77 -> 2; volatility 75 -> 100.
 - **Diagnosis:** stock-specific crash.
 
 ## KRN: 2026-11-17 -> 2026-12-03 (16 days), +5.3% (market +0.4%, excess +4.9%), Rs +3,543

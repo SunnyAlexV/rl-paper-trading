@@ -1,0 +1,118 @@
+{
+ "decided_after_close_of": "2026-12-28",
+ "created_utc": "2026-12-28T15:18:17.717852+00:00",
+ "orders": {
+  "63MOONS": 0.05,
+  "ADANIPORTS": 0.0,
+  "BALRAMCHIN": 0.05,
+  "BLACKBUCK": 0.0,
+  "BSOFT": 0.05,
+  "CARBORUNIV": 0.0,
+  "COROMANDEL": 0.0,
+  "CYIENTDLM": 0.05,
+  "EMCURE": 0.0,
+  "GABRIEL": 0.0,
+  "GENUSPOWER": 0.05,
+  "GLAND": 0.05,
+  "GOODLUCK": 0.0,
+  "HONASA": 0.05,
+  "ICICIBANK": 0.05,
+  "IPCALAB": 0.05,
+  "KPRMILL": 0.0,
+  "LALPATHLAB": 0.0,
+  "LGEINDIA": 0.0,
+  "NAZARA": 0.05,
+  "PAYTM": 0.05,
+  "PVRINOX": 0.05,
+  "SAILIFE": 0.05,
+  "SAMMAANCAP": 0.05,
+  "SGLTL": 0.0,
+  "SHYAMMETL": 0.05,
+  "SYNGENE": 0.0,
+  "TATACOMM": 0.05,
+  "TFCILTD": 0.05,
+  "THELEELA": 0.05,
+  "TIPSMUSIC": 0.05,
+  "WHIRLPOOL": 0.05
+ },
+ "fills_today": [
+  {
+   "symbol": "AJANTPHARM",
+   "side": "sell",
+   "qty": 1,
+   "price": 3310.9,
+   "costs": 18.46
+  },
+  {
+   "symbol": "BLACKBUCK",
+   "side": "sell",
+   "qty": 1,
+   "price": 523.31,
+   "costs": 16.36
+  },
+  {
+   "symbol": "FSL",
+   "side": "sell",
+   "qty": 17,
+   "price": 292.72,
+   "costs": 20.53
+  },
+  {
+   "symbol": "GOODLUCK",
+   "side": "sell",
+   "qty": 1,
+   "price": 529.45,
+   "costs": 16.36
+  },
+  {
+   "symbol": "HONASA",
+   "side": "sell",
+   "qty": 1,
+   "price": 576.4,
+   "costs": 16.36
+  },
+  {
+   "symbol": "INDIANB",
+   "side": "sell",
+   "qty": 5,
+   "price": 868.75,
+   "costs": 19.5
+  },
+  {
+   "symbol": "KPRMILL",
+   "side": "sell",
+   "qty": 1,
+   "price": 1229.64,
+   "costs": 16.39
+  },
+  {
+   "symbol": "THELEELA",
+   "side": "sell",
+   "qty": 1,
+   "price": 742.21,
+   "costs": 16.37
+  },
+  {
+   "symbol": "GABRIEL",
+   "side": "buy",
+   "qty": 3,
+   "price": 1406.81,
+   "costs": 4.79
+  },
+  {
+   "symbol": "SGLTL",
+   "side": "buy",
+   "qty": 8,
+   "price": 569.33,
+   "costs": 5.85
+  },
+  {
+   "symbol": "SYNGENE",
+   "side": "buy",
+   "qty": 10,
+   "price": 447.86,
+   "costs": 4.84
+  }
+ ],
+ "nav": 94067.93943758214
+}

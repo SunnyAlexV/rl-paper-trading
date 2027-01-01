@@ -1,20 +1,7 @@
 {
  "decided_after_close_of": "2026-12-28",
- "created_utc": "2026-12-28T15:18:22.725575+00:00",
- "orders": {
-  "ADANIPORTS": 0.04970120716522408,
-  "APLAPOLLO": 0.04970120716522408,
-  "BHEL": 0.0,
-  "SBICARD": 0.0
- },
- "fills_today": [
-  {
-   "symbol": "UNIONBANK",
-   "side": "buy",
-   "qty": 261,
-   "price": 195.07,
-   "costs": 60.54
-  }
- ],
- "nav": 995110.0183482307
+ "created_utc": "2027-01-01T07:09:27.414156+00:00",
+ "orders": {},
+ "fills_today": [],
+ "nav": 948934.1901036394
 }

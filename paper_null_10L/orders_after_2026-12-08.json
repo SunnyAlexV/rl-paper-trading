@@ -1,0 +1,36 @@
+{
+ "decided_after_close_of": "2026-12-08",
+ "created_utc": "2027-01-01T07:02:21.946545+00:00",
+ "orders": {},
+ "fills_today": [
+  {
+   "symbol": "BHEL",
+   "side": "sell",
+   "qty": 116,
+   "price": 434.01,
+   "costs": 67.22
+  },
+  {
+   "symbol": "SBICARD",
+   "side": "sell",
+   "qty": 87,
+   "price": 561.8,
+   "costs": 66.17
+  },
+  {
+   "symbol": "APLAPOLLO",
+   "side": "buy",
+   "qty": 31,
+   "price": 1568.5,
+   "costs": 58.11
+  },
+  {
+   "symbol": "POLICYBZR",
+   "side": "buy",
+   "qty": 41,
+   "price": 1203.48,
+   "costs": 58.25
+  }
+ ],
+ "nav": 1004953.918363191
+}
